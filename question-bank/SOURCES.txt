@@ -1,0 +1,26 @@
+教学题库来源与许可
+==================
+
+本题库由以下开放数据筛选并转换为本应用 XML 格式。改动限于字段映射、显式选项前缀清理、分级归组、稳定 ID 命名，以及为可安全使用的 SVG 补全固有尺寸；所有导入题均标记 review="unchecked"，尚未逐题人工核实。
+
+1. K12 题库工厂（小学语文、数学、英语；本次新增一年级、二年级英语）
+   来源：https://github.com/mtvtopcom/k12-question-bank
+   许可：CC BY 4.0（署名 4.0 国际）
+   署名：本题库含取自「K12 题库工厂」（https://github.com/mtvtopcom/k12-question-bank）的题目，按 CC BY 4.0 许可使用。
+
+2. 小马错题本共享题库 / taxonomy（小学语文、数学、英语、科学）
+   来源：https://github.com/margrop/wrong-notebook-question-bank
+   上游题库来源：https://github.com/xiaoyang111222/cn-math-taxonomy
+   许可：CC BY-NC 4.0；仅限非商业使用，商业用途需另行取得授权。
+   导入的科学题包含上游安全检查通过的 SVG 配图，文件位于 img/。本次另选取 11 道原库标注为三年级、基础难度的小学英语题作为一年级、二年级启蒙拓展；XML 题目以 sourceGrade="3" 明示源年级，逐题许可仍为 CC BY-NC 4.0。
+
+3. 独立数学应用题（侧载数据）
+   来源：小马错题本共享题库 / taxonomy（小学数学）及小马错题本共享题库·AI数学思维。
+   上游来源：https://github.com/margrop/wrong-notebook-question-bank ；https://github.com/xiaoyang111222/cn-math-taxonomy
+   许可：CC BY-NC 4.0；仅限非商业使用，商业用途需另行取得授权。
+   数据文件：`question-bank/application-problems.json`。现收录 597 题：原“主观解答题”206 题，以及从“填空题”中筛选的情境应用题 391 题（1–6 年级分别为 85、78、66、44、48、70）。填空题保留原标注年级；其中 388 题来自常规共享题库，3 题来自明确标注为应用/经济问题的 AI 数学思维来源。纯计算、数序/规律、图形性质记忆及多数奥数推理题不纳入，继续留在审阅清单。
+   此侧载数据保持独立，不写入 `g{年级}-math.xml`、`progress-index.xml` 或教学进度；不参与总进度、掌握计数及宝石奖励。每题保留来源文件和许可字段。
+
+重要：当前 XML 与独立应用题侧载数据含 CC BY 4.0 与 CC BY-NC 4.0 内容。整合分发时必须保留本说明和对应题目来源/许可信息；由于含 CC BY-NC 4.0 题目，整合题库应按非商业用途处理，未经授权不得用于商业用途。
+
+题库由自动格式筛选生成，不代表题目内容、答案或解析已由教师审定。人工审阅前不要把 review="unchecked" 改成已核验状态。当前未导入题目及原因见项目目录「题库导入审阅/待审阅题目-最新版.jsonl」；导入前原始审阅清单保留为「待审阅题目.jsonl」。

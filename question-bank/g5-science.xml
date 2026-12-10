@@ -1,0 +1,1932 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bank format="1" subject="science" grade="5" textbook="多来源综合题库">
+  <book term="up" title="五年级上册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-c9dcbacbb4566c" name="微生物与人类" qcount="4">
+        <q id="xiaoma-cns_p143_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p143_q1" license="CC-BY-NC-4.0">
+          <stem>做面包、蒸馒头要用到哪种微生物？</stem>
+          <o>酵母菌</o>
+          <o>病毒</o>
+          <o>蚯蚓</o>
+          <o>草履虫</o>
+          <note>酵母菌使面团发起来。</note>
+        </q>
+        <q id="xiaoma-cns_p143_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p143_q2" license="CC-BY-NC-4.0">
+          <stem>制作酸奶用到的微生物是什么？</stem>
+          <o>酵母菌</o>
+          <o>乳酸菌</o>
+          <o>霉菌</o>
+          <o>病毒</o>
+          <note>乳酸菌把牛奶变成酸奶。</note>
+        </q>
+        <q id="xiaoma-cns_p143_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p143_q3" license="CC-BY-NC-4.0">
+          <stem>面包放久了长出的「毛」是什么？</stem>
+          <o>面粉</o>
+          <o>细胞壁</o>
+          <o>霉菌</o>
+          <o>盐</o>
+          <note>霉菌在潮湿温暖处容易繁殖。</note>
+        </q>
+        <q id="xiaoma-cns_p143_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p143_q4" license="CC-BY-NC-4.0">
+          <stem>饭前便后要洗手，主要是为了什么？</stem>
+          <o>让手变白</o>
+          <o>让手变香</o>
+          <o>没有原因</o>
+          <o>减少有害病菌进入身体</o>
+          <note>洗手能除去大部分病菌。</note>
+        </q>
+      </topic>
+      <topic id="T-5e651c817f8fe8" name="怎样放得更大" qcount="4">
+        <q id="xiaoma-cns_p139_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p139_q1" license="CC-BY-NC-4.0">
+          <stem>凸透镜越凸，放大倍数怎样？</stem>
+          <o>越大</o>
+          <o>越小</o>
+          <o>不变</o>
+          <o>变成零</o>
+          <note>镜片越凸，放大作用越强。</note>
+        </q>
+        <q id="xiaoma-cns_p139_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p139_q2" license="CC-BY-NC-4.0">
+          <stem>把两个放大镜适当组合起来观察，会怎样？</stem>
+          <o>变成缩小</o>
+          <o>能放得更大</o>
+          <o>什么都看不见</o>
+          <o>和一个放大镜一样</o>
+          <note>两个凸透镜组合可以进一步放大，这是显微镜的原理。</note>
+        </q>
+        <q id="xiaoma-cns_p139_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p139_q3" license="CC-BY-NC-4.0">
+          <stem>放大镜下看到的物体比实际大，物体本身变大了吗？</stem>
+          <o>变大了</o>
+          <o>变小了</o>
+          <o>没有，只是看到的像变大了</o>
+          <o>颜色变了</o>
+          <note>放大的是像，不是物体本身。</note>
+        </q>
+        <q id="xiaoma-cns_p139_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p139_q4" license="CC-BY-NC-4.0">
+          <stem>用 10 倍放大镜看一只 2 毫米长的蚂蚁，看起来大约有多长？</stem>
+          <o>约 2 毫米</o>
+          <o>约 12 毫米</o>
+          <o>约 200 毫米</o>
+          <o>约 20 毫米</o>
+          <note>2 × 10 = 20 毫米。</note>
+        </q>
+      </topic>
+      <topic id="T-42c0a511f2654a" name="用光学显微镜观察" qcount="4">
+        <q id="xiaoma-cns_p140_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p140_q1" license="CC-BY-NC-4.0">
+          <stem>显微镜里，眼睛靠近观察的镜头叫什么？</stem>
+          <o>物镜</o>
+          <o>目镜</o>
+          <o>反光镜</o>
+          <o>载物台</o>
+          <note>目镜靠近眼睛，物镜靠近标本。</note>
+        </q>
+        <q id="xiaoma-cns_p140_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p140_q2" license="CC-BY-NC-4.0">
+          <stem>目镜是 10 倍、物镜是 10 倍，显微镜总共放大多少倍？</stem>
+          <o>20 倍</o>
+          <o>10 倍</o>
+          <o>100 倍</o>
+          <o>1000 倍</o>
+          <note>放大倍数＝目镜倍数 × 物镜倍数。</note>
+        </q>
+        <q id="xiaoma-cns_p140_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p140_q3" license="CC-BY-NC-4.0">
+          <stem>显微镜中放标本的地方叫什么？</stem>
+          <o>镜筒</o>
+          <o>镜臂</o>
+          <o>目镜</o>
+          <o>载物台</o>
+          <note>玻片放在载物台上。</note>
+        </q>
+        <q id="xiaoma-cns_p140_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p140_q4" license="CC-BY-NC-4.0">
+          <stem>如图，显微镜视野里的物像在左下方，要把它移到中央，玻片应向哪个方向移动？</stem>
+          <img src="img/afc9c464dfa6bbbd5ca9.svg" />
+          <o>左下方</o>
+          <o>右上方</o>
+          <o>左上方</o>
+          <o>右下方</o>
+          <note>显微镜成倒像，物像在哪就往哪边移玻片。</note>
+        </q>
+      </topic>
+      <topic id="T-d67a08f75ec1fc" name="用简易显微镜观察" qcount="4">
+        <q id="xiaoma-cns_p234_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p234_q1" license="CC-BY-NC-4.0">
+          <stem>简易显微镜主要用来观察什么？</stem>
+          <o>远处的高山</o>
+          <o>很响的声音</o>
+          <o>整栋大楼</o>
+          <o>肉眼看不清的微小物体</o>
+          <note>简易显微镜帮助我们看清微小物体。</note>
+        </q>
+        <q id="xiaoma-cns_p234_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p234_q2" license="CC-BY-NC-4.0">
+          <stem>和光学显微镜相比，简易显微镜通常怎样？</stem>
+          <o>更简单，也能帮助看清微小物体</o>
+          <o>只能看很大的物体</o>
+          <o>只能听声音</o>
+          <o>不能用来观察</o>
+          <note>简易显微镜比光学显微镜更简易，同样用来观察微小物体。</note>
+        </q>
+        <q id="xiaoma-cns_p234_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p234_q3" license="CC-BY-NC-4.0">
+          <stem>用简易显微镜观察的主要目的是什么？</stem>
+          <o>把物体变重</o>
+          <o>把微小物体看得更清楚</o>
+          <o>把物体变冷</o>
+          <o>让物体发出声音</o>
+          <note>观察时是为了看清微小的东西。</note>
+        </q>
+        <q id="xiaoma-cns_p234_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p234_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一种观察更适合使用简易显微镜？</stem>
+          <o>看操场上的一棵大树</o>
+          <o>听远处的铃声</o>
+          <o>看肉眼难以看清的细小物体</o>
+          <o>闻花朵的气味</o>
+          <note>简易显微镜适合观察细小物体。</note>
+        </q>
+      </topic>
+      <topic id="T-46535822199082" name="研究放大镜" qcount="4">
+        <q id="xiaoma-cns_p138_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p138_q1" license="CC-BY-NC-4.0">
+          <stem>放大镜的镜片有什么特点？</stem>
+          <o>中间薄、边缘厚</o>
+          <o>完全平的</o>
+          <o>不透明</o>
+          <o>中间厚、边缘薄、透明</o>
+          <note>放大镜是凸透镜。</note>
+        </q>
+        <q id="xiaoma-cns_p138_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p138_q2" license="CC-BY-NC-4.0">
+          <stem>使用放大镜观察时，正确的方法是？</stem>
+          <o>放大镜靠近眼睛，移动物体直到看清</o>
+          <o>把放大镜放在离眼睛一米外</o>
+          <o>对着太阳看</o>
+          <o>闭眼看</o>
+          <note>调整物体与镜片的距离，直到图像清晰。</note>
+        </q>
+        <q id="xiaoma-cns_p138_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p138_q3" license="CC-BY-NC-4.0">
+          <stem>为什么绝对不能用放大镜看太阳？</stem>
+          <o>会看不清</o>
+          <o>会聚的强光会灼伤眼睛</o>
+          <o>镜片会碎</o>
+          <o>太阳会变小</o>
+          <note>凸透镜会聚阳光，非常危险。</note>
+        </q>
+        <q id="xiaoma-cns_p138_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p138_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪样东西也能起到放大作用？</stem>
+          <o>一块木板</o>
+          <o>一张白纸</o>
+          <o>装满水的圆形透明玻璃杯</o>
+          <o>一面平面镜</o>
+          <note>装水的圆形杯子中间厚边缘薄，相当于凸透镜。</note>
+        </q>
+      </topic>
+      <topic id="T-d51756f4911d66" name="观察水中的微小生物" qcount="4">
+        <q id="xiaoma-cns_p142_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p142_q1" license="CC-BY-NC-4.0">
+          <stem>池塘水里用显微镜能看到下面哪种生物？</stem>
+          <o>金鱼</o>
+          <o>青蛙</o>
+          <o>荷叶</o>
+          <o>草履虫</o>
+          <note>草履虫只有一个细胞，肉眼几乎看不见。</note>
+        </q>
+        <q id="xiaoma-cns_p142_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p142_q2" license="CC-BY-NC-4.0">
+          <stem>草履虫由多少个细胞组成？</stem>
+          <o>一个</o>
+          <o>两个</o>
+          <o>成千上万个</o>
+          <o>没有细胞</o>
+          <note>草履虫是单细胞生物。</note>
+        </q>
+        <q id="xiaoma-cns_p142_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p142_q3" license="CC-BY-NC-4.0">
+          <stem>取池塘水观察时，应从哪里取水样更容易找到微小生物？</stem>
+          <o>水最深处的清水</o>
+          <o>靠近水草的水面附近</o>
+          <o>自来水管里</o>
+          <o>刚烧开的水</o>
+          <note>水草附近微小生物多。</note>
+        </q>
+        <q id="xiaoma-cns_p142_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p142_q4" license="CC-BY-NC-4.0">
+          <stem>观察草履虫时，在载玻片上放几丝棉纤维，目的是？</stem>
+          <o>给它吃</o>
+          <o>让水变干净</o>
+          <o>限制它游动，便于观察</o>
+          <o>让视野更亮</o>
+          <note>草履虫游得快，棉丝能减慢它的运动。</note>
+        </q>
+      </topic>
+      <topic id="T-51720674c5a5d9" name="观察细胞" qcount="4">
+        <q id="xiaoma-cns_p141_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p141_q1" license="CC-BY-NC-4.0">
+          <stem>生物体基本的结构单位是什么？</stem>
+          <o>原子</o>
+          <o>叶子</o>
+          <o>细胞</o>
+          <o>骨骼</o>
+          <note>除病毒外，生物都由细胞构成。</note>
+        </q>
+        <q id="xiaoma-cns_p141_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p141_q2" license="CC-BY-NC-4.0">
+          <stem>观察洋葱表皮细胞时，常滴加什么让细胞更清楚？</stem>
+          <o>盐水</o>
+          <o>糖水</o>
+          <o>墨水</o>
+          <o>碘液</o>
+          <note>碘液能把细胞核染色。</note>
+        </q>
+        <q id="xiaoma-cns_p141_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p141_q3" license="CC-BY-NC-4.0">
+          <stem>洋葱表皮细胞看起来像什么？</stem>
+          <o>一个个排列整齐的小格子</o>
+          <o>一团圆圆的棉花</o>
+          <o>一根长长的线</o>
+          <o>透明的水泡乱糟糟</o>
+          <note>植物细胞有细胞壁，形状较规则。</note>
+        </q>
+        <q id="xiaoma-cns_p141_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p141_q4" license="CC-BY-NC-4.0">
+          <stem>最早用自制显微镜观察到软木中「细胞」的科学家是谁？</stem>
+          <o>牛顿</o>
+          <o>胡克</o>
+          <o>爱迪生</o>
+          <o>达尔文</o>
+          <note>1665 年英国科学家胡克提出「细胞」一词。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-94a747ee2fd1e5" name="制作独轮车" qcount="4">
+        <q id="xiaoma-cns_p235_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p235_q1" license="CC-BY-NC-4.0">
+          <stem>制作独轮车时，主要应依据什么来做？</stem>
+          <o>省力的道理</o>
+          <o>只追求外形好看</o>
+          <o>做得越重越好</o>
+          <o>不必考虑是否省力</o>
+          <note>制作时要按省力的道理来做。</note>
+        </q>
+        <q id="xiaoma-cns_p235_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p235_q2" license="CC-BY-NC-4.0">
+          <stem>独轮车做完以后，怎样知道它省不省力？</stem>
+          <o>只看颜色好不好看</o>
+          <o>试一试，比较用它搬运和直接搬哪个更省力</o>
+          <o>只听别人说</o>
+          <o>只看它能不能站稳</o>
+          <note>做完要亲自试一试，才能判断是否省力。</note>
+        </q>
+        <q id="xiaoma-cns_p235_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p235_q3" license="CC-BY-NC-4.0">
+          <stem>试的时候发现用它并不省力，接下来比较合适的做法是？</stem>
+          <o>不再改动</o>
+          <o>只把车涂得更漂亮</o>
+          <o>按省力的道理调整后再试</o>
+          <o>把货物再加重一倍</o>
+          <note>发现不省力，就按省力的道理改进后再试。</note>
+        </q>
+        <q id="xiaoma-cns_p235_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p235_q4" license="CC-BY-NC-4.0">
+          <stem>制作独轮车这节课主要要完成什么？</stem>
+          <o>只背诵几个名词</o>
+          <o>只画一张示意图</o>
+          <o>把做好的车拆掉不用</o>
+          <o>做出一辆独轮车，并检验它是否省力</o>
+          <note>既要按省力的道理做出来，也要试一试是否省力。</note>
+        </q>
+      </topic>
+      <topic id="T-39fa651c8d2190" name="各种各样的工具" qcount="4">
+        <q id="xiaoma-cns_p144_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p144_q1" license="CC-BY-NC-4.0">
+          <stem>拧螺丝最适合用哪种工具？</stem>
+          <o>锤子</o>
+          <o>螺丝刀</o>
+          <o>剪刀</o>
+          <o>尺子</o>
+          <note>螺丝刀专门用来拧螺丝。</note>
+        </q>
+        <q id="xiaoma-cns_p144_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p144_q2" license="CC-BY-NC-4.0">
+          <stem>人们使用工具的主要目的是什么？</stem>
+          <o>让工作更难</o>
+          <o>为了好看</o>
+          <o>让工作更省力、更方便、更精确</o>
+          <o>没有目的</o>
+          <note>工具帮助人们更好地完成任务。</note>
+        </q>
+        <q id="xiaoma-cns_p144_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p144_q3" license="CC-BY-NC-4.0">
+          <stem>拔出木板上的钉子，最合适的是？</stem>
+          <o>螺丝刀</o>
+          <o>扳手</o>
+          <o>剪刀</o>
+          <o>羊角锤</o>
+          <note>羊角锤的羊角部分可以撬出钉子。</note>
+        </q>
+        <q id="xiaoma-cns_p144_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p144_q4" license="CC-BY-NC-4.0">
+          <stem>筷子、剪刀、镊子都属于哪种简单机械？</stem>
+          <o>杠杆</o>
+          <o>滑轮</o>
+          <o>斜面</o>
+          <o>齿轮</o>
+          <note>它们都绕一个支点转动工作。</note>
+        </q>
+      </topic>
+      <topic id="T-bc5662eb003873" name="妙用滑轮" qcount="4">
+        <q id="xiaoma-cns_p147_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p147_q1" license="CC-BY-NC-4.0">
+          <stem>旗杆顶上的滑轮是什么滑轮？</stem>
+          <o>定滑轮</o>
+          <o>动滑轮</o>
+          <o>滑轮组</o>
+          <o>齿轮</o>
+          <note>旗杆顶的滑轮固定不动。</note>
+        </q>
+        <q id="xiaoma-cns_p147_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p147_q2" license="CC-BY-NC-4.0">
+          <stem>定滑轮的主要作用是什么？</stem>
+          <o>省一半力</o>
+          <o>改变用力方向</o>
+          <o>增加速度</o>
+          <o>储存能量</o>
+          <note>定滑轮不省力，但能改变用力方向。</note>
+        </q>
+        <q id="xiaoma-cns_p147_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p147_q3" license="CC-BY-NC-4.0">
+          <stem>如图，这种随重物一起移动的动滑轮有什么特点？</stem>
+          <img src="img/d9a5fc37eac5a1b05ee1.svg" />
+          <o>只能改变方向</o>
+          <o>费力</o>
+          <o>能省力，但不能改变用力方向</o>
+          <o>不能转</o>
+          <note>动滑轮随物体一起移动，能省力。</note>
+        </q>
+        <q id="xiaoma-cns_p147_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p147_q4" license="CC-BY-NC-4.0">
+          <stem>想既省力又改变用力方向，应该用什么？</stem>
+          <o>一个定滑轮</o>
+          <o>一根绳子</o>
+          <o>一个斜面</o>
+          <o>滑轮组</o>
+          <note>滑轮组由定滑轮和动滑轮组成。</note>
+        </q>
+      </topic>
+      <topic id="T-514cc6a45849b2" name="巧用斜面" qcount="4">
+        <q id="xiaoma-cns_p146_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p146_q1" license="CC-BY-NC-4.0">
+          <stem>把重物推上车，用木板搭成斜坡，这利用了什么？</stem>
+          <o>杠杆</o>
+          <o>滑轮</o>
+          <o>轮轴</o>
+          <o>斜面</o>
+          <note>斜面能省力。</note>
+        </q>
+        <q id="xiaoma-cns_p146_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p146_q2" license="CC-BY-NC-4.0">
+          <stem>如图，甲、乙两个斜面一样高，把同一个物体拉上去，哪个更省力？</stem>
+          <img src="img/f41577298c1a3f82c530.svg" />
+          <o>乙（斜面更长、坡度更小）</o>
+          <o>甲（斜面更短、更陡）</o>
+          <o>一样省力</o>
+          <o>都不能省力</o>
+          <note>坡度越小越省力，但路程更长。</note>
+        </q>
+        <q id="xiaoma-cns_p146_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p146_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪样东西应用了斜面原理？</stem>
+          <o>跷跷板</o>
+          <o>盘山公路</o>
+          <o>旗杆顶的滑轮</o>
+          <o>门把手</o>
+          <note>盘山公路像缠绕在山上的斜面。</note>
+        </q>
+        <q id="xiaoma-cns_p146_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p146_q4" license="CC-BY-NC-4.0">
+          <stem>螺丝钉上的螺纹相当于什么简单机械？</stem>
+          <o>杠杆</o>
+          <o>滑轮</o>
+          <o>绕在圆柱上的斜面</o>
+          <o>齿轮</o>
+          <note>螺纹是斜面的变形，能省力。</note>
+        </q>
+      </topic>
+      <topic id="T-bee518c10f14a9" name="独轮车省力的秘密" qcount="4">
+        <q id="xiaoma-cns_p145_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p145_q1" license="CC-BY-NC-4.0">
+          <stem>杠杆上起支撑作用、固定不动的点叫什么？</stem>
+          <o>用力点</o>
+          <o>阻力点</o>
+          <o>支点</o>
+          <o>终点</o>
+          <note>杠杆绕支点转动。</note>
+        </q>
+        <q id="xiaoma-cns_p145_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p145_q2" license="CC-BY-NC-4.0">
+          <stem>独轮车的支点在哪里？</stem>
+          <o>车把</o>
+          <o>车厢里的货物</o>
+          <o>人的脚</o>
+          <o>车轮的轴</o>
+          <note>独轮车绕车轮轴转动。</note>
+        </q>
+        <q id="xiaoma-cns_p145_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p145_q3" license="CC-BY-NC-4.0">
+          <stem>用力点到支点的距离大于阻力点到支点的距离时，杠杆怎样？</stem>
+          <o>省力</o>
+          <o>费力</o>
+          <o>不省力也不费力</o>
+          <o>无法使用</o>
+          <note>用力点离支点越远越省力。</note>
+        </q>
+        <q id="xiaoma-cns_p145_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p145_q4" license="CC-BY-NC-4.0">
+          <stem>如图，用撬棍撬石头，手握在 A、B、C 哪一点最省力？</stem>
+          <img src="img/e7eb3d4bce28cde67718.svg" />
+          <o>A 点</o>
+          <o>C 点（离支点最远）</o>
+          <o>B 点</o>
+          <o>握在支点上</o>
+          <note>用力点离支点越远，越省力。</note>
+        </q>
+      </topic>
+      <topic id="T-739948bfebf7bd" name="社会发展与工具和技术" qcount="4">
+        <q id="xiaoma-cns_p149_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p149_q1" license="CC-BY-NC-4.0">
+          <stem>我国古代的四大发明不包括下面哪一项？</stem>
+          <o>造纸术</o>
+          <o>指南针</o>
+          <o>电灯</o>
+          <o>印刷术</o>
+          <note>四大发明是造纸术、印刷术、火药、指南针。</note>
+        </q>
+        <q id="xiaoma-cns_p149_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p149_q2" license="CC-BY-NC-4.0">
+          <stem>从用手搬运到用起重机，体现了什么？</stem>
+          <o>人变懒了</o>
+          <o>工具越来越没用</o>
+          <o>什么都没变</o>
+          <o>技术进步使工作更高效</o>
+          <note>技术发展让生产效率提高。</note>
+        </q>
+        <q id="xiaoma-cns_p149_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p149_q3" license="CC-BY-NC-4.0">
+          <stem>技术发展有时也会带来问题，下面哪一项是例子？</stem>
+          <o>电子垃圾污染环境</o>
+          <o>手机让通信更方便</o>
+          <o>汽车让出行更快</o>
+          <o>电灯让夜晚明亮</o>
+          <note>技术也有负面影响，要合理使用。</note>
+        </q>
+        <q id="xiaoma-cns_p149_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p149_q4" license="CC-BY-NC-4.0">
+          <stem>古代人用桔槔从井里提水，桔槔利用了什么原理？</stem>
+          <o>轮轴</o>
+          <o>杠杆</o>
+          <o>滑轮组</o>
+          <o>斜面</o>
+          <note>桔槔是一根绕支点转动的长杆。</note>
+        </q>
+      </topic>
+      <topic id="T-6165bf97bd6c08" name="给小车安装方向盘" qcount="4">
+        <q id="xiaoma-cns_p148_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p148_q1" license="CC-BY-NC-4.0">
+          <stem>方向盘属于哪种简单机械？</stem>
+          <o>杠杆</o>
+          <o>轮轴</o>
+          <o>斜面</o>
+          <o>滑轮</o>
+          <note>方向盘由大轮和中间的轴组成。</note>
+        </q>
+        <q id="xiaoma-cns_p148_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p148_q2" license="CC-BY-NC-4.0">
+          <stem>在轮上用力时，轮越大怎样？</stem>
+          <o>越费力</o>
+          <o>一样</o>
+          <o>越省力</o>
+          <o>转不动</o>
+          <note>轮相对轴越大，越省力。</note>
+        </q>
+        <q id="xiaoma-cns_p148_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p148_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪样东西应用了轮轴？</stem>
+          <o>钉子</o>
+          <o>盘山公路</o>
+          <o>筷子</o>
+          <o>门把手</o>
+          <note>门把手是轮，连着的杆是轴。</note>
+        </q>
+        <q id="xiaoma-cns_p148_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p148_q4" license="CC-BY-NC-4.0">
+          <stem>拧水龙头时，握住把手比捏住中间的轴更容易，原因是？</stem>
+          <o>在轮上用力比在轴上省力</o>
+          <o>把手更光滑</o>
+          <o>轴太烫</o>
+          <o>没有原因</o>
+          <note>力作用在轮上能省力。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-dfb7913cfa655d" name="制作「月球小车」" qcount="4">
+        <q id="xiaoma-cns_p155_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p155_q1" license="CC-BY-NC-4.0">
+          <stem>设计「月球小车」时，最先要做的是什么？</stem>
+          <o>明确小车要完成的任务和限制条件</o>
+          <o>马上动手粘</o>
+          <o>先涂颜色</o>
+          <o>先比赛</o>
+          <note>工程设计先明确问题。</note>
+        </q>
+        <q id="xiaoma-cns_p155_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p155_q2" license="CC-BY-NC-4.0">
+          <stem>模拟月面是松软的沙土，小车轮子做成什么样更好？</stem>
+          <o>细窄光滑</o>
+          <o>宽大且有花纹</o>
+          <o>方形</o>
+          <o>越小越好</o>
+          <note>宽大有花纹的轮子不易陷，抓地好。</note>
+        </q>
+        <q id="xiaoma-cns_p155_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p155_q3" license="CC-BY-NC-4.0">
+          <stem>制作「月球小车」时，车架、车轮和车轴应该怎样连接？</stem>
+          <o>只粘住不让轮子转</o>
+          <o>零件散开放着</o>
+          <o>连接牢固，轮子能绕车轴转动</o>
+          <o>把轮子粘死在车架上</o>
+          <note>制作时要连得牢，轮子又能转动，小车才能行驶。</note>
+        </q>
+        <q id="xiaoma-cns_p155_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p155_q4" license="CC-BY-NC-4.0">
+          <stem>要让做好的「月球小车」在模拟场地上自己行驶，需要给它装上什么？</stem>
+          <o>只涂漂亮颜色</o>
+          <o>只写上车名</o>
+          <o>只加装饰物</o>
+          <o>能驱动小车前进的动力装置</o>
+          <note>能行驶的小车要有动力才能动起来。</note>
+        </q>
+      </topic>
+      <topic id="T-48ac184d489035" name="拆解我的小车模型" qcount="4">
+        <q id="xiaoma-cns_p150_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p150_q1" license="CC-BY-NC-4.0">
+          <stem>小车的车轮通常装在什么上转动？</stem>
+          <o>车顶</o>
+          <o>车窗</o>
+          <o>方向灯</o>
+          <o>车轴</o>
+          <note>车轮绕车轴转动。</note>
+        </q>
+        <q id="xiaoma-cns_p150_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p150_q2" license="CC-BY-NC-4.0">
+          <stem>让小车动起来需要什么？</stem>
+          <o>力</o>
+          <o>颜色</o>
+          <o>名字</o>
+          <o>光线</o>
+          <note>物体运动状态的改变需要力。</note>
+        </q>
+        <q id="xiaoma-cns_p150_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p150_q3" license="CC-BY-NC-4.0">
+          <stem>车架的主要作用是什么？</stem>
+          <o>产生动力</o>
+          <o>支撑和连接各个部件</o>
+          <o>发出声音</o>
+          <o>照明</o>
+          <note>车架是小车的骨架。</note>
+        </q>
+        <q id="xiaoma-cns_p150_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p150_q4" license="CC-BY-NC-4.0">
+          <stem>小车的轮子总是歪着走，最可能的原因是？</stem>
+          <o>小车颜色不对</o>
+          <o>地面太平</o>
+          <o>车轴装歪了或轮子没装正</o>
+          <o>车太新</o>
+          <note>车轴不平行或轮子歪，小车会跑偏。</note>
+        </q>
+      </topic>
+      <topic id="T-0cd925427ab402" name="摩擦力的比较" qcount="4">
+        <q id="xiaoma-cns_p154_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p154_q1" license="CC-BY-NC-4.0">
+          <stem>在冰面上走路容易滑倒，是因为什么？</stem>
+          <o>冰面摩擦力很大</o>
+          <o>冰很冷</o>
+          <o>冰太硬</o>
+          <o>冰面光滑，摩擦力小</o>
+          <note>接触面越光滑，摩擦力越小。</note>
+        </q>
+        <q id="xiaoma-cns_p154_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p154_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法是增大摩擦力？</stem>
+          <o>鞋底刻上花纹</o>
+          <o>给自行车链条加油</o>
+          <o>在冰面上撒水</o>
+          <o>把地面拖得更光滑</o>
+          <note>花纹使接触面更粗糙。</note>
+        </q>
+        <q id="xiaoma-cns_p154_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p154_q3" license="CC-BY-NC-4.0">
+          <stem>拉同一个木块，在木块上再放一本书，摩擦力会怎样？</stem>
+          <o>变小</o>
+          <o>变大</o>
+          <o>不变</o>
+          <o>变为零</o>
+          <note>压力越大，摩擦力越大。</note>
+        </q>
+        <q id="xiaoma-cns_p154_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p154_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪个例子是减小摩擦力？</stem>
+          <o>雪天给车轮装防滑链</o>
+          <o>运动员手上擦镁粉</o>
+          <o>在轴承里加润滑油、装滚珠</o>
+          <o>拔河时穿花纹鞋</o>
+          <note>加润滑油、变滑动为滚动都能减小摩擦。</note>
+        </q>
+      </topic>
+      <topic id="T-0bd20671a5c08b" name="测量力的大小" qcount="4">
+        <q id="xiaoma-cns_p153_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p153_q1" license="CC-BY-NC-4.0">
+          <stem>力的单位是什么？</stem>
+          <o>千克</o>
+          <o>米</o>
+          <o>牛顿（牛）</o>
+          <o>秒</o>
+          <note>力的单位是牛顿，简称牛，符号 N。</note>
+        </q>
+        <q id="xiaoma-cns_p153_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p153_q2" license="CC-BY-NC-4.0">
+          <stem>测量力的大小，常用什么工具？</stem>
+          <o>天平</o>
+          <o>温度计</o>
+          <o>量筒</o>
+          <o>弹簧测力计</o>
+          <note>弹簧测力计利用弹簧伸长测力。</note>
+        </q>
+        <q id="xiaoma-cns_p153_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p153_q3" license="CC-BY-NC-4.0">
+          <stem>使用弹簧测力计前，第一步要做什么？</stem>
+          <o>检查指针是否指在零刻度</o>
+          <o>直接挂重物</o>
+          <o>用力拉到最大</o>
+          <o>把弹簧拆下来</o>
+          <note>先校零，读数才准确。</note>
+        </q>
+        <q id="xiaoma-cns_p153_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p153_q4" license="CC-BY-NC-4.0">
+          <stem>弹簧测力计的量程是 5 牛，挂上一个约 8 牛的物体会怎样？</stem>
+          <o>读数 8 牛很准</o>
+          <o>超过量程，可能损坏测力计</o>
+          <o>弹簧变短</o>
+          <o>读数为 0</o>
+          <note>不能超过量程使用。</note>
+        </q>
+      </topic>
+      <topic id="T-d7fbed5c7e5506" name="用弹力驱动小车" qcount="4">
+        <q id="xiaoma-cns_p152_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p152_q1" license="CC-BY-NC-4.0">
+          <stem>橡皮筋被拉长后想恢复原状，产生的力叫什么？</stem>
+          <o>重力</o>
+          <o>弹力</o>
+          <o>摩擦力</o>
+          <o>浮力</o>
+          <note>形变的物体恢复原状产生弹力。</note>
+        </q>
+        <q id="xiaoma-cns_p152_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p152_q2" license="CC-BY-NC-4.0">
+          <stem>橡皮筋缠绕的圈数越多，小车会怎样？</stem>
+          <o>跑得越近</o>
+          <o>不动</o>
+          <o>跑得越远</o>
+          <o>倒退</o>
+          <note>形变越大，弹力越大。</note>
+        </q>
+        <q id="xiaoma-cns_p152_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p152_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪样东西利用了弹力？</stem>
+          <o>铁锤</o>
+          <o>木头桌</o>
+          <o>石块</o>
+          <o>弹簧床垫</o>
+          <note>弹簧被压缩后产生弹力。</note>
+        </q>
+        <q id="xiaoma-cns_p152_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p152_q4" license="CC-BY-NC-4.0">
+          <stem>一根橡皮筋拉得太长断掉了，说明什么？</stem>
+          <o>物体的形变有一定限度</o>
+          <o>弹力无限大</o>
+          <o>橡皮筋越拉越结实</o>
+          <o>橡皮筋没有弹性</o>
+          <note>超过限度，物体会损坏或失去弹性。</note>
+        </q>
+      </topic>
+      <topic id="T-4c4d4a9f846bbc" name="用重物驱动小车" qcount="4">
+        <q id="xiaoma-cns_p151_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p151_q1" license="CC-BY-NC-4.0">
+          <stem>地球对物体的吸引力叫什么？</stem>
+          <o>重力</o>
+          <o>弹力</o>
+          <o>摩擦力</o>
+          <o>磁力</o>
+          <note>重力使物体向下落。</note>
+        </q>
+        <q id="xiaoma-cns_p151_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p151_q2" license="CC-BY-NC-4.0">
+          <stem>重力的方向是怎样的？</stem>
+          <o>水平向前</o>
+          <o>竖直向下</o>
+          <o>竖直向上</o>
+          <o>随便哪个方向</o>
+          <note>重力总是竖直向下。</note>
+        </q>
+        <q id="xiaoma-cns_p151_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p151_q3" license="CC-BY-NC-4.0">
+          <stem>用垂在桌边的重物通过绳子拉小车，重物越重，小车怎样？</stem>
+          <o>运动越慢</o>
+          <o>一动不动</o>
+          <o>运动越快</o>
+          <o>向后退</o>
+          <note>拉力越大，小车速度越快。</note>
+        </q>
+        <q id="xiaoma-cns_p151_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p151_q4" license="CC-BY-NC-4.0">
+          <stem>研究「拉力大小对小车运动的影响」，应该改变什么、不变什么？</stem>
+          <o>同时换小车和重物</o>
+          <o>只换路面</o>
+          <o>什么都改变</o>
+          <o>只改变重物多少，小车和路面都不变</o>
+          <note>对比实验只改变一个条件。</note>
+        </q>
+      </topic>
+      <topic id="T-f73abbec72d945" name="评价「月球小车」" qcount="4">
+        <q id="xiaoma-cns_p236_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p236_q1" license="CC-BY-NC-4.0">
+          <stem>测试小车时，小车总在斜坡上打滑，可以怎样改进？</stem>
+          <o>把车轮涂上油</o>
+          <o>增大车轮的摩擦，如加花纹或换材料</o>
+          <o>去掉动力</o>
+          <o>让坡更陡</o>
+          <note>增大摩擦能防止打滑。</note>
+        </q>
+        <q id="xiaoma-cns_p236_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p236_q2" license="CC-BY-NC-4.0">
+          <stem>评价各组的小车，下面哪种方法最合理？</stem>
+          <o>看谁的颜色最好看</o>
+          <o>看谁的组人多</o>
+          <o>按事先定好的标准逐项打分</o>
+          <o>看谁说话声音大</o>
+          <note>用统一标准评价才公平。</note>
+        </q>
+        <q id="xiaoma-cns_p236_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p236_q3" license="CC-BY-NC-4.0">
+          <stem>测试「月球小车」后，发现它在模拟场地上走不远，下一步最合适的是什么？</stem>
+          <o>只改车的颜色</o>
+          <o>扔掉测试记录</o>
+          <o>按人数决定好坏</o>
+          <o>根据测试结果找出原因并提出改进</o>
+          <note>评价要依据测试中看到的问题，再考虑怎样改进。</note>
+        </q>
+        <q id="xiaoma-cns_p236_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p236_q4" license="CC-BY-NC-4.0">
+          <stem>评价「月球小车」时，应主要看什么？</stem>
+          <o>小车是否达到事先定好的行驶任务要求</o>
+          <o>谁的装饰最多</o>
+          <o>谁做的时间最短就最好</o>
+          <o>谁的发言最长</o>
+          <note>评价要对照事先定好的任务要求。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第4单元" type="单元">
+      <topic id="T-0380c818d99909" name="地球的表面" qcount="4">
+        <q id="xiaoma-cns_p156_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p156_q1" license="CC-BY-NC-4.0">
+          <stem>地面平坦、面积广阔、海拔较低的地形叫什么？</stem>
+          <o>高原</o>
+          <o>平原</o>
+          <o>山地</o>
+          <o>盆地</o>
+          <note>平原平坦低矮。</note>
+        </q>
+        <q id="xiaoma-cns_p156_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p156_q2" license="CC-BY-NC-4.0">
+          <stem>四周高、中间低的地形叫什么？</stem>
+          <o>平原</o>
+          <o>高原</o>
+          <o>盆地</o>
+          <o>丘陵</o>
+          <note>盆地像一个大盆。</note>
+        </q>
+        <q id="xiaoma-cns_p156_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p156_q3" license="CC-BY-NC-4.0">
+          <stem>世界上最高的高原是哪个？</stem>
+          <o>黄土高原</o>
+          <o>内蒙古高原</o>
+          <o>云贵高原</o>
+          <o>青藏高原</o>
+          <note>青藏高原平均海拔 4000 米以上。</note>
+        </q>
+        <q id="xiaoma-cns_p156_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p156_q4" license="CC-BY-NC-4.0">
+          <stem>在地形图上，常用什么颜色表示海拔较低的平原？</stem>
+          <o>绿色</o>
+          <o>褐色</o>
+          <o>白色</o>
+          <o>红色</o>
+          <note>分层设色地形图中，绿色多表示平原。</note>
+        </q>
+      </topic>
+      <topic id="T-bd9bc7d07d01a2" name="地球表面的岩石" qcount="4">
+        <q id="xiaoma-cns_p159_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p159_q1" license="CC-BY-NC-4.0">
+          <stem>建造纪念碑、台阶常用哪种坚硬的岩石？</stem>
+          <o>花岗岩</o>
+          <o>页岩</o>
+          <o>砂岩</o>
+          <o>滑石</o>
+          <note>花岗岩坚硬耐磨。</note>
+        </q>
+        <q id="xiaoma-cns_p159_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p159_q2" license="CC-BY-NC-4.0">
+          <stem>可以做雕塑和地板装饰的、有漂亮花纹的岩石是什么？</stem>
+          <o>页岩</o>
+          <o>大理岩</o>
+          <o>砾岩</o>
+          <o>煤</o>
+          <note>大理岩花纹美观。</note>
+        </q>
+        <q id="xiaoma-cns_p159_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p159_q3" license="CC-BY-NC-4.0">
+          <stem>地壳主要由什么组成？</stem>
+          <o>水</o>
+          <o>空气</o>
+          <o>岩石</o>
+          <o>冰</o>
+          <note>地壳是由岩石组成的。</note>
+        </q>
+        <q id="xiaoma-cns_p159_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p159_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种岩石上最可能找到化石？</stem>
+          <o>花岗岩</o>
+          <o>玄武岩</o>
+          <o>金属矿石</o>
+          <o>石灰岩或页岩等沉积岩</o>
+          <note>化石常保存在沉积岩中。</note>
+        </q>
+      </topic>
+      <topic id="T-c1e1cd1c933cda" name="地震对地表的作用" qcount="4">
+        <q id="xiaoma-cns_p158_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p158_q1" license="CC-BY-NC-4.0">
+          <stem>地震是由什么引起的？</stem>
+          <o>大风</o>
+          <o>下大雨</o>
+          <o>人跑步</o>
+          <o>地球内部岩层断裂、运动</o>
+          <note>地震来自地球内部。</note>
+        </q>
+        <q id="xiaoma-cns_p158_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p158_q2" license="CC-BY-NC-4.0">
+          <stem>在教室里发生地震，正确做法是？</stem>
+          <o>迅速躲到课桌下，护住头部</o>
+          <o>跳窗逃跑</o>
+          <o>乘电梯</o>
+          <o>站在窗边看</o>
+          <note>就近躲避，护住头部，震后有序撤离。</note>
+        </q>
+        <q id="xiaoma-cns_p158_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p158_q3" license="CC-BY-NC-4.0">
+          <stem>地震可能对地表造成什么影响？</stem>
+          <o>形成彩虹</o>
+          <o>出现裂缝、山体滑坡</o>
+          <o>让河水变清</o>
+          <o>长出新树</o>
+          <note>地震会使地面开裂、山体崩塌。</note>
+        </q>
+        <q id="xiaoma-cns_p158_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p158_q4" license="CC-BY-NC-4.0">
+          <stem>地震后撤离教学楼，不能做什么？</stem>
+          <o>走楼梯</o>
+          <o>听老师指挥</o>
+          <o>乘坐电梯</o>
+          <o>护住头部</o>
+          <note>地震时电梯可能停运或损坏。</note>
+        </q>
+      </topic>
+      <topic id="T-2bd24b9ee2f39a" name="岩石的类别与变化" qcount="4">
+        <q id="xiaoma-cns_p160_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p160_q1" license="CC-BY-NC-4.0">
+          <stem>岩浆冷却凝固形成的岩石叫什么？</stem>
+          <o>沉积岩</o>
+          <o>岩浆岩</o>
+          <o>变质岩</o>
+          <o>化石</o>
+          <note>花岗岩、玄武岩是岩浆岩。</note>
+        </q>
+        <q id="xiaoma-cns_p160_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p160_q2" license="CC-BY-NC-4.0">
+          <stem>一层层泥沙堆积压实形成的岩石叫什么？</stem>
+          <o>岩浆岩</o>
+          <o>变质岩</o>
+          <o>沉积岩</o>
+          <o>陨石</o>
+          <note>砂岩、页岩是沉积岩。</note>
+        </q>
+        <q id="xiaoma-cns_p160_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p160_q3" license="CC-BY-NC-4.0">
+          <stem>石灰岩在高温高压下变成大理岩，大理岩属于哪一类？</stem>
+          <o>沉积岩</o>
+          <o>岩浆岩</o>
+          <o>土壤</o>
+          <o>变质岩</o>
+          <note>原有岩石在高温高压下变化形成变质岩。</note>
+        </q>
+        <q id="xiaoma-cns_p160_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p160_q4" license="CC-BY-NC-4.0">
+          <stem>岩石在风吹日晒、冷热交替下慢慢破碎的过程叫什么？</stem>
+          <o>风化</o>
+          <o>熔化</o>
+          <o>蒸发</o>
+          <o>凝结</o>
+          <note>风化使岩石变成碎石、沙和土。</note>
+        </q>
+      </topic>
+      <topic id="T-0042ba5ea987aa" name="水对地表的作用" qcount="4">
+        <q id="xiaoma-cns_p161_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p161_q1" license="CC-BY-NC-4.0">
+          <stem>河流入海口常形成三角洲，主要是什么作用？</stem>
+          <o>风的侵蚀</o>
+          <o>火山喷发</o>
+          <o>流水沉积</o>
+          <o>地震</o>
+          <note>河水流速变慢，泥沙沉积下来。</note>
+        </q>
+        <q id="xiaoma-cns_p161_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p161_q2" license="CC-BY-NC-4.0">
+          <stem>河水把上游的泥沙带到下游，这主要是流水的什么作用？</stem>
+          <o>沉积</o>
+          <o>风化</o>
+          <o>地震</o>
+          <o>搬运</o>
+          <note>流水把泥沙从一处带到另一处，是搬运作用。</note>
+        </q>
+        <q id="xiaoma-cns_p161_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p161_q3" license="CC-BY-NC-4.0">
+          <stem>在土堆上用洒水壶模拟下雨，坡度越大，冲走的泥土会怎样？</stem>
+          <o>越多</o>
+          <o>越少</o>
+          <o>不变</o>
+          <o>一点也不冲走</o>
+          <note>坡度越大，流水侵蚀越强。</note>
+        </q>
+        <q id="xiaoma-cns_p161_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p161_q4" license="CC-BY-NC-4.0">
+          <stem>防止水土流失，最有效的方法之一是什么？</stem>
+          <o>大量开荒</o>
+          <o>植树种草</o>
+          <o>砍伐森林</o>
+          <o>清除所有植被</o>
+          <note>植物的根能固定土壤。</note>
+        </q>
+      </topic>
+      <topic id="T-c177e580389347" name="火山喷发对地表的作用" qcount="4">
+        <q id="xiaoma-cns_p157_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p157_q1" license="CC-BY-NC-4.0">
+          <stem>火山喷发出来的炽热液体叫什么？</stem>
+          <o>泥浆水</o>
+          <o>石油</o>
+          <o>岩浆（熔岩）</o>
+          <o>雪水</o>
+          <note>地下高温的岩浆喷出地表叫熔岩。</note>
+        </q>
+        <q id="xiaoma-cns_p157_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p157_q2" license="CC-BY-NC-4.0">
+          <stem>火山喷发是地球什么力量的表现？</stem>
+          <o>风的力量</o>
+          <o>流水的力量</o>
+          <o>人类的力量</o>
+          <o>内部的力量</o>
+          <note>火山、地震都来自地球内部。</note>
+        </q>
+        <q id="xiaoma-cns_p157_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p157_q3" license="CC-BY-NC-4.0">
+          <stem>火山喷发对地表可能造成什么改变？</stem>
+          <o>形成新的山、岛屿或岩石</o>
+          <o>让地表变成平原</o>
+          <o>让海水变淡</o>
+          <o>没有改变</o>
+          <note>喷出的熔岩冷却后形成新的地貌。</note>
+        </q>
+        <q id="xiaoma-cns_p157_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p157_q4" license="CC-BY-NC-4.0">
+          <stem>用番茄酱和土豆泥模拟火山喷发，番茄酱代表什么？</stem>
+          <o>地壳</o>
+          <o>岩浆</o>
+          <o>火山口外的树</o>
+          <o>云</o>
+          <note>番茄酱受热冒出，模拟岩浆喷出。</note>
+        </q>
+      </topic>
+      <topic id="T-3e49a33ee1ceff" name="风对地表的作用" qcount="4">
+        <q id="xiaoma-cns_p237_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p237_q1" license="CC-BY-NC-4.0">
+          <stem>沙漠里的蘑菇石主要是怎样形成的？</stem>
+          <o>流水沉积</o>
+          <o>冰川冻结</o>
+          <o>风沙侵蚀</o>
+          <o>人工雕刻</o>
+          <note>风携带沙子磨蚀岩石，下部磨得更多。</note>
+        </q>
+        <q id="xiaoma-cns_p237_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p237_q2" license="CC-BY-NC-4.0">
+          <stem>风把沙尘从一个地方吹到另一个地方，这主要是风的什么作用？</stem>
+          <o>沉积</o>
+          <o>地震</o>
+          <o>火山喷发</o>
+          <o>搬运</o>
+          <note>风把沙尘带走，是搬运作用。</note>
+        </q>
+        <q id="xiaoma-cns_p237_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p237_q3" license="CC-BY-NC-4.0">
+          <stem>沙漠中的沙丘主要是怎样形成的？</stem>
+          <o>风把沙子堆积起来</o>
+          <o>流水沉积</o>
+          <o>火山喷发</o>
+          <o>人工堆砌</o>
+          <note>被风搬运的沙子停下来堆积，形成沙丘。</note>
+        </q>
+        <q id="xiaoma-cns_p237_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p237_q4" license="CC-BY-NC-4.0">
+          <stem>岩石长期被风沙磨蚀，地表会出现什么？</stem>
+          <o>三角洲</o>
+          <o>风蚀地貌</o>
+          <o>火山岛</o>
+          <o>地震裂缝</o>
+          <note>风沙磨蚀岩石，形成风蚀地貌。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+  <book term="down" title="五年级下册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-5a6625199d3e92" name="当环境改变了" qcount="4">
+        <q id="xiaoma-cns_p166_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p166_q1" license="CC-BY-NC-4.0">
+          <stem>北极熊有厚厚的皮毛和脂肪，这适应了什么环境？</stem>
+          <o>炎热</o>
+          <o>干旱</o>
+          <o>水下</o>
+          <o>寒冷</o>
+          <note>厚皮毛和脂肪能保暖。</note>
+        </q>
+        <q id="xiaoma-cns_p166_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p166_q2" license="CC-BY-NC-4.0">
+          <stem>仙人掌的叶子变成刺，有利于什么？</stem>
+          <o>减少水分蒸发</o>
+          <o>吸收更多阳光</o>
+          <o>飞得更远</o>
+          <o>长得更快</o>
+          <note>刺状叶能减少水分散失。</note>
+        </q>
+        <q id="xiaoma-cns_p166_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p166_q3" license="CC-BY-NC-4.0">
+          <stem>森林被大面积砍伐后，林中动物会怎样？</stem>
+          <o>数量大增</o>
+          <o>失去家园，数量减少</o>
+          <o>毫无影响</o>
+          <o>全部变成植物</o>
+          <note>环境改变会影响生物生存。</note>
+        </q>
+        <q id="xiaoma-cns_p166_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p166_q4" license="CC-BY-NC-4.0">
+          <stem>变色龙能根据周围环境改变体色，这有什么好处？</stem>
+          <o>让自己更显眼</o>
+          <o>能吃得更多</o>
+          <o>不容易被天敌发现</o>
+          <o>能飞起来</o>
+          <note>保护色帮助它躲避天敌、捕捉猎物。</note>
+        </q>
+      </topic>
+      <topic id="T-72de89577c6835" name="比较种子发芽实验" qcount="4">
+        <q id="xiaoma-cns_p163_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p163_q1" license="CC-BY-NC-4.0">
+          <stem>把绿豆种子分别放在明亮处和黑暗处（水分、温度相同），结果都发芽了，说明什么？</stem>
+          <o>绿豆发芽不需要阳光</o>
+          <o>绿豆发芽需要阳光</o>
+          <o>黑暗处不会发芽</o>
+          <o>实验失败</o>
+          <note>两组都发芽，说明光不是必要条件。</note>
+        </q>
+        <q id="xiaoma-cns_p163_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p163_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一项不是种子发芽所必需的条件？</stem>
+          <o>适量的水</o>
+          <o>肥沃的土壤</o>
+          <o>适宜的温度</o>
+          <o>充足的空气</o>
+          <note>很多种子在湿纸巾上也能发芽。</note>
+        </q>
+        <q id="xiaoma-cns_p163_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p163_q3" license="CC-BY-NC-4.0">
+          <stem>把泡过水的种子放进冰箱冷藏，几天后没发芽，最可能缺少什么？</stem>
+          <o>水</o>
+          <o>空气</o>
+          <o>适宜的温度</o>
+          <o>种子</o>
+          <note>温度太低，种子难以萌发。</note>
+        </q>
+        <q id="xiaoma-cns_p163_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p163_q4" license="CC-BY-NC-4.0">
+          <stem>把种子完全浸没在水里，一直不发芽，最可能缺少什么？</stem>
+          <o>水</o>
+          <o>温度</o>
+          <o>阳光</o>
+          <o>空气</o>
+          <note>浸在水中缺少空气。</note>
+        </q>
+      </topic>
+      <topic id="T-cbbb4bb31b3482" name="种子发芽实验" qcount="4">
+        <q id="xiaoma-cns_p162_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p162_q1" license="CC-BY-NC-4.0">
+          <stem>研究「水对种子发芽的影响」，两组实验中唯一不同的应该是什么？</stem>
+          <o>种子数量</o>
+          <o>温度</o>
+          <o>放的位置</o>
+          <o>有没有水</o>
+          <note>对比实验只改变一个条件。</note>
+        </q>
+        <q id="xiaoma-cns_p162_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p162_q2" license="CC-BY-NC-4.0">
+          <stem>为什么每组实验要用好几粒种子，而不是一粒？</stem>
+          <o>避免偶然因素，结果更可靠</o>
+          <o>种子太便宜</o>
+          <o>看起来好看</o>
+          <o>一粒种子不会发芽</o>
+          <note>多粒种子能减少偶然误差。</note>
+        </q>
+        <q id="xiaoma-cns_p162_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p162_q3" license="CC-BY-NC-4.0">
+          <stem>一组种子有水、一组没有水，结果只有有水的发芽了，说明什么？</stem>
+          <o>种子发芽不需要水</o>
+          <o>种子发芽需要水</o>
+          <o>种子发芽需要阳光</o>
+          <o>水会让种子死</o>
+          <note>这是从对比中得出的结论。</note>
+        </q>
+        <q id="xiaoma-cns_p162_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p162_q4" license="CC-BY-NC-4.0">
+          <stem>10 粒种子有 8 粒发芽，发芽的种子占总数的几分之几？</stem>
+          <o>八分之一</o>
+          <o>五分之一</o>
+          <o>五分之四</o>
+          <o>十分之二</o>
+          <note>8 ÷ 10 = 8/10 = 4/5。百分数要到六年级数学才学，这里用分数表示。</note>
+        </q>
+      </topic>
+      <topic id="T-dbdc8e01672bca" name="绿豆苗的生长" qcount="4">
+        <q id="xiaoma-cns_p164_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p164_q1" license="CC-BY-NC-4.0">
+          <stem>放在黑暗处的绿豆苗长期生长，叶子会怎样？</stem>
+          <o>更绿</o>
+          <o>发黄</o>
+          <o>变红</o>
+          <o>不变</o>
+          <note>没有阳光，叶子不能变绿。</note>
+        </q>
+        <q id="xiaoma-cns_p164_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p164_q2" license="CC-BY-NC-4.0">
+          <stem>绿色植物生长需要阳光，主要是因为什么？</stem>
+          <o>阳光让土变硬</o>
+          <o>阳光让根变短</o>
+          <o>叶子要利用阳光制造养料</o>
+          <o>阳光能驱赶虫子</o>
+          <note>光合作用需要光。</note>
+        </q>
+        <q id="xiaoma-cns_p164_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p164_q3" license="CC-BY-NC-4.0">
+          <stem>把绿豆苗放在只有一侧有光的纸盒里，过几天苗会怎样？</stem>
+          <o>弯向黑暗的一侧</o>
+          <o>一直直立</o>
+          <o>停止生长</o>
+          <o>弯向有光的一侧</o>
+          <note>植物有向光性。</note>
+        </q>
+        <q id="xiaoma-cns_p164_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p164_q4" license="CC-BY-NC-4.0">
+          <stem>比较两组绿豆苗，一组有光一组无光，其他条件应该怎样？</stem>
+          <o>完全相同</o>
+          <o>无光组多浇水</o>
+          <o>有光组多施肥</o>
+          <o>放在不同温度</o>
+          <note>只改变光照一个条件。</note>
+        </q>
+      </topic>
+      <topic id="T-05ec8a56356aae" name="蚯蚓的选择" qcount="4">
+        <q id="xiaoma-cns_p165_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p165_q1" license="CC-BY-NC-4.0">
+          <stem>蚯蚓喜欢什么样的环境？</stem>
+          <o>明亮、干燥</o>
+          <o>炎热、干燥</o>
+          <o>阴暗、潮湿</o>
+          <o>明亮、寒冷</o>
+          <note>蚯蚓生活在潮湿的土壤里。</note>
+        </q>
+        <q id="xiaoma-cns_p165_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p165_q2" license="CC-BY-NC-4.0">
+          <stem>下大雨后，蚯蚓常常爬到地面上，主要是为什么？</stem>
+          <o>出来晒太阳</o>
+          <o>找朋友玩</o>
+          <o>地面更舒服</o>
+          <o>土里积水，缺少空气</o>
+          <note>蚯蚓靠湿润的体表呼吸，土壤积水缺氧。</note>
+        </q>
+        <q id="xiaoma-cns_p165_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p165_q3" license="CC-BY-NC-4.0">
+          <stem>研究蚯蚓对光的选择，盒子一边应该怎样设置？</stem>
+          <o>一边遮光、一边透光，土壤湿度相同</o>
+          <o>一边干一边湿</o>
+          <o>一边有光又干燥</o>
+          <o>两边都透光</o>
+          <note>只改变光照这一条件。</note>
+        </q>
+        <q id="xiaoma-cns_p165_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p165_q4" license="CC-BY-NC-4.0">
+          <stem>实验结束后，应该怎样处理蚯蚓？</stem>
+          <o>扔进垃圾桶</o>
+          <o>放回适合它生活的土壤中</o>
+          <o>放在太阳下晒</o>
+          <o>带回家玩</o>
+          <note>要爱护实验动物。</note>
+        </q>
+      </topic>
+      <topic id="T-e90131e4b0afd8" name="设计和制作生态瓶" qcount="4">
+        <q id="xiaoma-cns_p168_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p168_q1" license="CC-BY-NC-4.0">
+          <stem>生态瓶里必须有什么才能为小鱼提供氧气？</stem>
+          <o>小石子</o>
+          <o>水草等绿色植物</o>
+          <o>塑料花</o>
+          <o>只放鱼</o>
+          <note>水草在光下能产生氧气。</note>
+        </q>
+        <q id="xiaoma-cns_p168_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p168_q2" license="CC-BY-NC-4.0">
+          <stem>生态瓶应该放在哪里？</stem>
+          <o>阳光暴晒的窗台</o>
+          <o>黑暗的柜子里</o>
+          <o>明亮但不被阳光直晒的地方</o>
+          <o>冰箱里</o>
+          <note>植物需要光，暴晒会让水温过高。</note>
+        </q>
+        <q id="xiaoma-cns_p168_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p168_q3" license="CC-BY-NC-4.0">
+          <stem>生态瓶里放入的小鱼太多，可能会怎样？</stem>
+          <o>鱼长得更快</o>
+          <o>水更清</o>
+          <o>没有影响</o>
+          <o>缺氧，鱼会死亡</o>
+          <note>动物太多，氧气和食物不够。</note>
+        </q>
+        <q id="xiaoma-cns_p168_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p168_q4" license="CC-BY-NC-4.0">
+          <stem>观察生态瓶一段时间后，水变浑浊、发臭，应该怎么做？</stem>
+          <o>分析原因，调整生物数量或换部分水</o>
+          <o>继续放着不管</o>
+          <o>再多放几条鱼</o>
+          <o>把瓶口封死</o>
+          <note>发现问题要调整生态瓶中的生物与环境。</note>
+        </q>
+      </topic>
+      <topic id="T-e0ea035f891d24" name="食物链和食物网" qcount="4">
+        <q id="xiaoma-cns_p167_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p167_q1" license="CC-BY-NC-4.0">
+          <stem>食物链一般从什么开始？</stem>
+          <o>绿色植物</o>
+          <o>老虎</o>
+          <o>蘑菇</o>
+          <o>岩石</o>
+          <note>绿色植物自己制造养料，是生产者。</note>
+        </q>
+        <q id="xiaoma-cns_p167_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p167_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪条食物链写法正确？</stem>
+          <o>狐→兔→草</o>
+          <o>草→兔→狐</o>
+          <o>兔→草→狐</o>
+          <o>阳光→草→兔→狐</o>
+          <note>箭头指向吃的一方，从植物开始。</note>
+        </q>
+        <q id="xiaoma-cns_p167_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p167_q3" license="CC-BY-NC-4.0">
+          <stem>许多条食物链交织在一起，形成什么？</stem>
+          <o>食物圈</o>
+          <o>生物链条</o>
+          <o>食物网</o>
+          <o>生态瓶</o>
+          <note>食物链相互交错成食物网。</note>
+        </q>
+        <q id="xiaoma-cns_p167_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p167_q4" license="CC-BY-NC-4.0">
+          <stem>如图的食物链「草→蝗虫→青蛙→蛇」中，如果青蛙被大量捕杀，蝗虫数量短期内会怎样？</stem>
+          <img src="img/b90b1d5ba9eff621ccbe.svg" />
+          <o>减少</o>
+          <o>不变</o>
+          <o>全部消失</o>
+          <o>增加</o>
+          <note>天敌减少，蝗虫会增多。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-9f290274408837" name="制作与测试我们的小船" qcount="4">
+        <q id="xiaoma-cns_p238_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p238_q1" license="CC-BY-NC-4.0">
+          <stem>制作小船时，主要依据什么？</stem>
+          <o>随便找来的样子</o>
+          <o>只看颜色好不好看</o>
+          <o>别人的船名叫什么</o>
+          <o>事先确定的设计方案</o>
+          <note>制作是把设计方案做出来。</note>
+        </q>
+        <q id="xiaoma-cns_p238_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p238_q2" license="CC-BY-NC-4.0">
+          <stem>测试小船时，为什么要在同样的水槽、同样的条件下测？</stem>
+          <o>这样结果才能比较</o>
+          <o>为了省水</o>
+          <o>因为只有一个水槽</o>
+          <o>没有原因</o>
+          <note>条件相同，测试结果才可比。</note>
+        </q>
+        <q id="xiaoma-cns_p238_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p238_q3" license="CC-BY-NC-4.0">
+          <stem>测试发现小船容易翻，下面哪种改进最合理？</stem>
+          <o>把重物放高处</o>
+          <o>降低重心，加宽船底</o>
+          <o>把船做得更窄更高</o>
+          <o>去掉船底</o>
+          <note>重心低、底面宽，船更稳。</note>
+        </q>
+        <q id="xiaoma-cns_p238_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p238_q4" license="CC-BY-NC-4.0">
+          <stem>测试后发现小船没有达到要求，接下来应该怎样？</stem>
+          <o>立刻结束，不再改</o>
+          <o>把测试结果藏起来</o>
+          <o>找出原因，改进后再测试</o>
+          <o>换成一个无关的要求</o>
+          <note>测试之后要根据结果改进，再进行测试。</note>
+        </q>
+      </topic>
+      <topic id="T-d844748477bd9b" name="增加船的载重量" qcount="4">
+        <q id="xiaoma-cns_p172_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p172_q1" license="CC-BY-NC-4.0">
+          <stem>船的载重量与什么关系最大？</stem>
+          <o>船的颜色</o>
+          <o>船排开水的体积</o>
+          <o>船的名字</o>
+          <o>船员的人数</o>
+          <note>排开的水越多，浮力越大。</note>
+        </q>
+        <q id="xiaoma-cns_p172_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p172_q2" license="CC-BY-NC-4.0">
+          <stem>往小船里放垫圈，放到什么时候就是最大载重量？</stem>
+          <o>放第一个时</o>
+          <o>随便放多少</o>
+          <o>再放一个就会进水下沉之前</o>
+          <o>船倾斜一点时</o>
+          <note>船即将沉没前的承载量是最大载重量。</note>
+        </q>
+        <q id="xiaoma-cns_p172_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p172_q3" license="CC-BY-NC-4.0">
+          <stem>放垫圈时，应该怎样放？</stem>
+          <o>全部堆在一侧</o>
+          <o>从高处扔进去</o>
+          <o>只放在船头</o>
+          <o>均匀分散地放</o>
+          <note>均匀放置船更稳定。</note>
+        </q>
+        <q id="xiaoma-cns_p172_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p172_q4" license="CC-BY-NC-4.0">
+          <stem>两只同样的铝箔船，一只船舷 2 厘米高，另一只 4 厘米高，哪只能装更多垫圈？</stem>
+          <o>4 厘米高的</o>
+          <o>2 厘米高的</o>
+          <o>一样多</o>
+          <o>都装不了</o>
+          <note>船舷高，船能下沉更深而不进水，排开的水更多。</note>
+        </q>
+      </topic>
+      <topic id="T-688069668f7a0d" name="用沉的材料造船" qcount="4">
+        <q id="xiaoma-cns_p171_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p171_q1" license="CC-BY-NC-4.0">
+          <stem>一块橡皮泥放进水中会沉，把它捏成什么形状就能浮起来？</stem>
+          <o>空心的小船形</o>
+          <o>实心的球</o>
+          <o>一根细条</o>
+          <o>一块实心的方块</o>
+          <note>空心船形排开更多的水，浮力增大。</note>
+        </q>
+        <q id="xiaoma-cns_p171_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p171_q2" license="CC-BY-NC-4.0">
+          <stem>钢铁很重，为什么钢铁做的轮船能浮在水面？</stem>
+          <o>钢铁比水轻</o>
+          <o>船是空心的，排开的水很多</o>
+          <o>船上有魔法</o>
+          <o>钢铁遇水会变轻</o>
+          <note>空心结构让船排开足够多的水。</note>
+        </q>
+        <q id="xiaoma-cns_p171_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p171_q3" license="CC-BY-NC-4.0">
+          <stem>同样多的橡皮泥，做成哪种船载重量更大？</stem>
+          <o>底面很小的船</o>
+          <o>实心球形</o>
+          <o>底面更大、船舷适当高的船</o>
+          <o>细长的条形实心块</o>
+          <note>船的体积越大，能排开的水越多。</note>
+        </q>
+        <q id="xiaoma-cns_p171_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p171_q4" license="CC-BY-NC-4.0">
+          <stem>船身破了一个洞会进水下沉，现代船常用什么设计防止整船沉没？</stem>
+          <o>把船涂成红色</o>
+          <o>去掉所有船舱</o>
+          <o>让船更重</o>
+          <o>分隔成多个密封舱（水密隔舱）</o>
+          <note>水密隔舱让一个舱进水不至于整船沉没。</note>
+        </q>
+      </topic>
+      <topic id="T-5ef788b58c19a2" name="用浮的材料造船" qcount="4">
+        <q id="xiaoma-cns_p170_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p170_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种材料在水中会浮？</stem>
+          <o>铁块</o>
+          <o>石头</o>
+          <o>铜球</o>
+          <o>泡沫塑料</o>
+          <note>泡沫塑料比水轻。</note>
+        </q>
+        <q id="xiaoma-cns_p170_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p170_q2" license="CC-BY-NC-4.0">
+          <stem>用竹筒做竹筏，竹筒越多，竹筏能载的东西会怎样？</stem>
+          <o>越多</o>
+          <o>越少</o>
+          <o>不变</o>
+          <o>立刻沉没</o>
+          <note>体积越大，浮力越大，载重越多。</note>
+        </q>
+        <q id="xiaoma-cns_p170_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p170_q3" license="CC-BY-NC-4.0">
+          <stem>把泡沫块放入水中，用手往下按，感觉到什么？</stem>
+          <o>什么也没有</o>
+          <o>有一个向上的力推手</o>
+          <o>被往下拉</o>
+          <o>泡沫变重</o>
+          <note>水对浸入的物体有向上的浮力。</note>
+        </q>
+        <q id="xiaoma-cns_p170_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p170_q4" license="CC-BY-NC-4.0">
+          <stem>竹筏总是向一边倾斜，可以怎样改进？</stem>
+          <o>把竹筒全部拆掉</o>
+          <o>只在倾斜的一侧放货物</o>
+          <o>让货物均匀分布或在轻的一侧加竹筒</o>
+          <o>在竹筏上开洞</o>
+          <note>受力平衡，竹筏才平稳。</note>
+        </q>
+      </topic>
+      <topic id="T-482fbe94f04b4e" name="给船装上动力" qcount="4">
+        <q id="xiaoma-cns_p173_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p173_q1" license="CC-BY-NC-4.0">
+          <stem>帆船靠什么向前行驶？</stem>
+          <o>水对帆的推力</o>
+          <o>船上的灯</o>
+          <o>风对帆的推力</o>
+          <o>船的颜色</o>
+          <note>风吹帆产生推力。</note>
+        </q>
+        <q id="xiaoma-cns_p173_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p173_q2" license="CC-BY-NC-4.0">
+          <stem>用橡皮筋驱动船桨，橡皮筋拧得越紧，船会怎样？</stem>
+          <o>行驶得越近</o>
+          <o>停在原地</o>
+          <o>向下沉</o>
+          <o>行驶得越远</o>
+          <note>弹力越大，驱动越久。</note>
+        </q>
+        <q id="xiaoma-cns_p173_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p173_q3" license="CC-BY-NC-4.0">
+          <stem>想让帆船行驶得更快，可以怎样做？</stem>
+          <o>适当增大帆的面积</o>
+          <o>把帆剪小</o>
+          <o>去掉帆</o>
+          <o>让风从侧面完全挡住</o>
+          <note>帆面积大，受到的风力大。</note>
+        </q>
+        <q id="xiaoma-cns_p173_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p173_q4" license="CC-BY-NC-4.0">
+          <stem>小船装上动力后总在水面打转，可能是什么原因？</stem>
+          <o>船太轻</o>
+          <o>动力装置装偏了，推力不在船的中线上</o>
+          <o>水太清</o>
+          <o>帆太漂亮</o>
+          <note>推力偏向一侧，船会转圈。</note>
+        </q>
+      </topic>
+      <topic id="T-c1ddc1242aa675" name="船的历史" qcount="4">
+        <q id="xiaoma-cns_p169_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p169_q1" license="CC-BY-NC-4.0">
+          <stem>人类最早使用的船之一是什么？</stem>
+          <o>航空母舰</o>
+          <o>核潜艇</o>
+          <o>独木舟或竹筏</o>
+          <o>游轮</o>
+          <note>早期人类用独木舟、竹筏渡水。</note>
+        </q>
+        <q id="xiaoma-cns_p169_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p169_q2" license="CC-BY-NC-4.0">
+          <stem>船的发展从利用人力划桨，后来出现了利用什么的帆船？</stem>
+          <o>电力</o>
+          <o>核能</o>
+          <o>太阳能电池</o>
+          <o>风力</o>
+          <note>帆船利用风力航行。</note>
+        </q>
+        <q id="xiaoma-cns_p169_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p169_q3" license="CC-BY-NC-4.0">
+          <stem>现代大型轮船一般用什么材料建造？</stem>
+          <o>钢铁</o>
+          <o>木头</o>
+          <o>竹子</o>
+          <o>纸</o>
+          <note>钢铁坚固，适合造大船。</note>
+        </q>
+        <q id="xiaoma-cns_p169_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p169_q4" license="CC-BY-NC-4.0">
+          <stem>独木舟变成多块木板拼成的木船，主要解决了什么问题？</stem>
+          <o>让船沉得更快</o>
+          <o>能造得更大，装更多东西</o>
+          <o>让船更难划</o>
+          <o>没有区别</o>
+          <note>木板拼接可以造出更大的船。</note>
+        </q>
+      </topic>
+      <topic id="T-9de6a9e5502309" name="设计我们的小船" qcount="4">
+        <q id="xiaoma-cns_p174_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p174_q1" license="CC-BY-NC-4.0">
+          <stem>设计小船之前，最先要明确什么？</stem>
+          <o>船涂什么颜色</o>
+          <o>船叫什么名字</o>
+          <o>比赛谁先完成</o>
+          <o>小船要达到的要求（载重、速度、稳定等）</o>
+          <note>工程设计先明确任务要求。</note>
+        </q>
+        <q id="xiaoma-cns_p174_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p174_q2" license="CC-BY-NC-4.0">
+          <stem>设计阶段最主要完成什么？</stem>
+          <o>想出并确定符合要求的小船方案</o>
+          <o>立刻比谁的船最快</o>
+          <o>只给船起一个名字</o>
+          <o>只挑选好看的颜色</o>
+          <note>设计是先把符合要求的方案定下来。</note>
+        </q>
+        <q id="xiaoma-cns_p174_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p174_q3" license="CC-BY-NC-4.0">
+          <stem>设计要求既要载重又要稳定，方案应怎样考虑？</stem>
+          <o>只把船设计得尽量窄</o>
+          <o>同时兼顾载重和稳定</o>
+          <o>只考虑颜色是否好看</o>
+          <o>不看要求随便画</o>
+          <note>设计要对照各项要求，不能只顾其中一项。</note>
+        </q>
+        <q id="xiaoma-cns_p174_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p174_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是工程设计正确的过程？</stem>
+          <o>制作→设计→问题→测试</o>
+          <o>测试→制作→改进→设计</o>
+          <o>明确问题→设计→制作→测试→改进</o>
+          <o>设计→比赛→结束</o>
+          <note>工程设计是一个不断改进的循环。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-33731c8a2d86cb" name="分析一个实际的环境问题" qcount="4">
+        <q id="xiaoma-cns_p240_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p240_q1" license="CC-BY-NC-4.0">
+          <stem>分析一个实际的环境问题，第一步通常要做什么？</stem>
+          <o>先随便找一个人责备</o>
+          <o>弄清问题是什么、发生在哪里</o>
+          <o>先编一组没有依据的数据</o>
+          <o>先宣布问题已经解决</o>
+          <note>先把问题本身说清楚，后面才能查原因、想办法。</note>
+        </q>
+        <q id="xiaoma-cns_p240_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p240_q2" license="CC-BY-NC-4.0">
+          <stem>查找环境问题的原因时，比较合理的做法是什么？</stem>
+          <o>只凭一次猜测下结论</o>
+          <o>不看现场只看心情</o>
+          <o>观察现象，收集相关事实再判断</o>
+          <o>把原因写成与问题无关的事</o>
+          <note>原因要依据观察到的事实来找。</note>
+        </q>
+        <q id="xiaoma-cns_p240_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p240_q3" license="CC-BY-NC-4.0">
+          <stem>针对一个环境问题提出办法时，要注意什么？</stem>
+          <o>办法与原因完全无关</o>
+          <o>只说以后再说</o>
+          <o>提出无法做到的空话</o>
+          <o>办法要针对查到的原因，并且可以实行</o>
+          <note>办法要对准原因，并且能够去做。</note>
+        </q>
+        <q id="xiaoma-cns_p240_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p240_q4" license="CC-BY-NC-4.0">
+          <stem>分析环境问题比较完整的思路是哪一种？</stem>
+          <o>弄清问题、查找原因、提出办法</o>
+          <o>只记一个口号</o>
+          <o>只抱怨不查原因</o>
+          <o>不看问题直接结束</o>
+          <note>先弄清问题，再找原因，然后想办法。</note>
+        </q>
+      </topic>
+      <topic id="T-53de36f9c32741" name="合理利用能源" qcount="4">
+        <q id="xiaoma-cns_p179_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p179_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种是可再生能源？</stem>
+          <o>太阳能</o>
+          <o>煤</o>
+          <o>石油</o>
+          <o>天然气</o>
+          <note>太阳能、风能、水能可以不断再生。</note>
+        </q>
+        <q id="xiaoma-cns_p179_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p179_q2" license="CC-BY-NC-4.0">
+          <stem>煤、石油属于哪类能源？</stem>
+          <o>可再生能源</o>
+          <o>不可再生能源</o>
+          <o>清洁的新能源</o>
+          <o>取之不尽的能源</o>
+          <note>化石能源形成需要几百万年，用完就没有了。</note>
+        </q>
+        <q id="xiaoma-cns_p179_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p179_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法最节约能源？</stem>
+          <o>电视长时间待机</o>
+          <o>开着空调开窗</o>
+          <o>随手关灯，多步行或骑车</o>
+          <o>白天开灯</o>
+          <note>减少浪费就是节约能源。</note>
+        </q>
+        <q id="xiaoma-cns_p179_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p179_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一组都是可再生能源？</stem>
+          <o>煤、石油和天然气</o>
+          <o>石油和煤</o>
+          <o>天然气和石油</o>
+          <o>太阳能、风能和水能</o>
+          <note>太阳、风和水可以持续获得，属于可再生能源。</note>
+        </q>
+      </topic>
+      <topic id="T-4a140dbdfc8f59" name="地球——宇宙的奇迹" qcount="4">
+        <q id="xiaoma-cns_p175_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p175_q1" license="CC-BY-NC-4.0">
+          <stem>目前已知唯一存在生命的星球是哪一颗？</stem>
+          <o>地球</o>
+          <o>火星</o>
+          <o>月球</o>
+          <o>金星</o>
+          <note>目前只在地球上发现生命。</note>
+        </q>
+        <q id="xiaoma-cns_p175_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p175_q2" license="CC-BY-NC-4.0">
+          <stem>地球上有液态水，主要因为什么？</stem>
+          <o>地球很大</o>
+          <o>地球离太阳距离适中，温度适宜</o>
+          <o>地球不会转</o>
+          <o>地球上石头多</o>
+          <note>温度适宜，水才能保持液态。</note>
+        </q>
+        <q id="xiaoma-cns_p175_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p175_q3" license="CC-BY-NC-4.0">
+          <stem>地球的大气层对生命有什么作用？</stem>
+          <o>让地球更重</o>
+          <o>把水全部带走</o>
+          <o>提供氧气，阻挡部分有害辐射</o>
+          <o>没有作用</o>
+          <note>大气层保护着地球生命。</note>
+        </q>
+        <q id="xiaoma-cns_p175_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p175_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项不是地球适合生命存在的条件？</stem>
+          <o>适宜的温度</o>
+          <o>液态水</o>
+          <o>大气</o>
+          <o>表面全被岩石覆盖、没有水</o>
+          <note>没有水，生命无法存在。</note>
+        </q>
+      </topic>
+      <topic id="T-1c393532c8b989" name="我们面临的环境问题" qcount="4">
+        <q id="xiaoma-cns_p176_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p176_q1" license="CC-BY-NC-4.0">
+          <stem>工厂向河流排放未处理的废水，会造成什么问题？</stem>
+          <o>空气更清新</o>
+          <o>水污染</o>
+          <o>土壤更肥沃</o>
+          <o>没有影响</o>
+          <note>废水会污染河流。</note>
+        </q>
+        <q id="xiaoma-cns_p176_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p176_q2" license="CC-BY-NC-4.0">
+          <stem>汽车尾气和燃烧煤炭主要会造成什么污染？</stem>
+          <o>土壤盐碱化</o>
+          <o>水变清</o>
+          <o>空气污染</o>
+          <o>噪声消失</o>
+          <note>尾气和燃煤排放有害气体和颗粒。</note>
+        </q>
+        <q id="xiaoma-cns_p176_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p176_q3" license="CC-BY-NC-4.0">
+          <stem>「白色污染」指的是什么？</stem>
+          <o>白色油漆</o>
+          <o>雪太多</o>
+          <o>白云</o>
+          <o>废弃塑料造成的污染</o>
+          <note>塑料袋、塑料餐盒等难以降解。</note>
+        </q>
+        <q id="xiaoma-cns_p176_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p176_q4" license="CC-BY-NC-4.0">
+          <stem>全球变暖与人类的哪种活动关系最大？</stem>
+          <o>大量燃烧煤、石油等排放二氧化碳</o>
+          <o>种树</o>
+          <o>节约用水</o>
+          <o>垃圾分类</o>
+          <note>二氧化碳增多使全球温度升高。</note>
+        </q>
+      </topic>
+      <topic id="T-0c42b5636813c4" name="珍惜水资源" qcount="4">
+        <q id="xiaoma-cns_p177_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p177_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法是节约用水？</stem>
+          <o>边刷牙边开着水龙头</o>
+          <o>用长流水洗菜</o>
+          <o>用淘米水浇花</o>
+          <o>水龙头滴水不管</o>
+          <note>一水多用能节约水。</note>
+        </q>
+        <q id="xiaoma-cns_p177_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p177_q2" license="CC-BY-NC-4.0">
+          <stem>地球上能直接利用的淡水约占全部水的多少？</stem>
+          <o>约 50%</o>
+          <o>约 71%</o>
+          <o>约 97%</o>
+          <o>不到 1%（约 0.3%）</o>
+          <note>可直接利用的淡水非常少。</note>
+        </q>
+        <q id="xiaoma-cns_p177_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p177_q3" license="CC-BY-NC-4.0">
+          <stem>污水处理厂处理污水，第一步通常是什么？</stem>
+          <o>用格栅和沉淀除去大颗粒杂质</o>
+          <o>直接饮用</o>
+          <o>直接排入河中</o>
+          <o>加糖</o>
+          <note>先过滤沉淀，再进一步处理。</note>
+        </q>
+        <q id="xiaoma-cns_p177_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p177_q4" license="CC-BY-NC-4.0">
+          <stem>一个水龙头每秒滴 1 滴水，每滴约 0.05 毫升，1 小时大约浪费多少毫升水？</stem>
+          <o>60 毫升</o>
+          <o>180 毫升</o>
+          <o>1800 毫升</o>
+          <o>3.6 毫升</o>
+          <note>3600 × 0.05 = 180 毫升。</note>
+        </q>
+      </topic>
+      <topic id="T-67c29201b4402f" name="解决垃圾问题" qcount="4">
+        <q id="xiaoma-cns_p178_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p178_q1" license="CC-BY-NC-4.0">
+          <stem>废旧电池应该投放到哪类垃圾桶？</stem>
+          <o>可回收物</o>
+          <o>厨余垃圾</o>
+          <o>其他垃圾</o>
+          <o>有害垃圾</o>
+          <note>电池含有害物质，属于有害垃圾。</note>
+        </q>
+        <q id="xiaoma-cns_p178_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p178_q2" license="CC-BY-NC-4.0">
+          <stem>吃剩的菜叶、果皮属于哪类垃圾？</stem>
+          <o>厨余垃圾（湿垃圾）</o>
+          <o>有害垃圾</o>
+          <o>可回收物</o>
+          <o>其他垃圾</o>
+          <note>易腐烂的食物残渣是厨余垃圾。</note>
+        </q>
+        <q id="xiaoma-cns_p178_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p178_q3" license="CC-BY-NC-4.0">
+          <stem>废旧报纸、塑料瓶属于哪类垃圾？</stem>
+          <o>有害垃圾</o>
+          <o>可回收物</o>
+          <o>厨余垃圾</o>
+          <o>其他垃圾</o>
+          <note>纸、塑料、金属、玻璃可回收再利用。</note>
+        </q>
+        <q id="xiaoma-cns_p178_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p178_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法能从源头上减少垃圾？</stem>
+          <o>多用一次性筷子</o>
+          <o>把垃圾全部焚烧</o>
+          <o>购物自带布袋，少用一次性用品</o>
+          <o>把垃圾倒进河里</o>
+          <note>减少使用是减少垃圾最有效的方法。</note>
+        </q>
+      </topic>
+      <topic id="T-d4895352477616" name="让资源再生" qcount="4">
+        <q id="xiaoma-cns_p239_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p239_q1" license="CC-BY-NC-4.0">
+          <stem>废纸回收后可以做成什么？</stem>
+          <o>再生纸</o>
+          <o>新的石油</o>
+          <o>新的大树</o>
+          <o>铁块</o>
+          <note>废纸经过处理能做成再生纸。</note>
+        </q>
+        <q id="xiaoma-cns_p239_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p239_q2" license="CC-BY-NC-4.0">
+          <stem>把用过的玻璃瓶收集起来再制成玻璃制品，这是在做什么？</stem>
+          <o>把玻璃扔掉不再使用</o>
+          <o>让资源再生</o>
+          <o>把玻璃变成石油</o>
+          <o>停止使用任何玻璃</o>
+          <note>回收后再制成可用物品，就是让资源再生。</note>
+        </q>
+        <q id="xiaoma-cns_p239_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p239_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法属于废物再利用？</stem>
+          <o>把还能用的纸全部烧掉</o>
+          <o>把空瓶扔进河里</o>
+          <o>用旧衣服改成抹布</o>
+          <o>把金属罐埋起来不管</o>
+          <note>旧物经过处理后还能使用，就是再利用。</note>
+        </q>
+        <q id="xiaoma-cns_p239_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p239_q4" license="CC-BY-NC-4.0">
+          <stem>让资源再生的主要意义是什么？</stem>
+          <o>制造更多无法处理的垃圾</o>
+          <o>加快用完矿产</o>
+          <o>把所有废物直接倒掉</o>
+          <o>减少浪费，让废物变成可再用的资源</o>
+          <note>再生利用能让废物重新派上用场。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第4单元" type="单元">
+      <topic id="T-ed93dd08f9774b" name="做个保温杯" qcount="4">
+        <q id="xiaoma-cns_p241_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p241_q1" license="CC-BY-NC-4.0">
+          <stem>做保温杯时，杯子外面包一层棉布或泡沫，目的是什么？</stem>
+          <o>让水更快变凉</o>
+          <o>让杯子更重</o>
+          <o>减慢热量散失</o>
+          <o>为了好看</o>
+          <note>不良导体能阻止热传递。</note>
+        </q>
+        <q id="xiaoma-cns_p241_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p241_q2" license="CC-BY-NC-4.0">
+          <stem>测试两个自制保温杯哪个保温好，下面哪种做法公平？</stem>
+          <o>一个装热水一个装冷水</o>
+          <o>装水量不同</o>
+          <o>测温时间不同</o>
+          <o>装同样多、同样温度的热水，同时间后测温</o>
+          <note>其他条件相同，只比保温杯本身。</note>
+        </q>
+        <q id="xiaoma-cns_p241_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p241_q3" license="CC-BY-NC-4.0">
+          <stem>做个保温杯，主要是为了什么？</stem>
+          <o>减慢杯中热水的热量散失</o>
+          <o>让热水尽快变凉</o>
+          <o>让杯子一定更重</o>
+          <o>改变水的味道</o>
+          <note>保温杯要让里面的热不容易散出去。</note>
+        </q>
+        <q id="xiaoma-cns_p241_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p241_q4" license="CC-BY-NC-4.0">
+          <stem>判断自制保温杯做得好不好，主要看什么？</stem>
+          <o>杯子颜色是否鲜艳</o>
+          <o>同样条件下热水变凉得慢不快</o>
+          <o>杯子是否最高</o>
+          <o>水倒进去后是否立刻结冰</o>
+          <note>保温好，是指热量散失得更慢。</note>
+        </q>
+      </topic>
+      <topic id="T-0c414f77fd0c2d" name="哪个传热快" qcount="4">
+        <q id="xiaoma-cns_p185_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p185_q1" license="CC-BY-NC-4.0">
+          <stem>金属、塑料、木头中，传热最快的是哪个？</stem>
+          <o>塑料</o>
+          <o>木头</o>
+          <o>金属</o>
+          <o>一样快</o>
+          <note>金属是热的良导体。</note>
+        </q>
+        <q id="xiaoma-cns_p185_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p185_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种材料是热的不良导体？</stem>
+          <o>铜</o>
+          <o>铝</o>
+          <o>铁</o>
+          <o>泡沫塑料</o>
+          <note>泡沫塑料传热慢，保温好。</note>
+        </q>
+        <q id="xiaoma-cns_p185_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p185_q3" license="CC-BY-NC-4.0">
+          <stem>比较两种材料谁传热更快时，比较合理的做法是？</stem>
+          <o>材料以外的条件尽量相同，再比传热快慢</o>
+          <o>一种加热、一种不加热</o>
+          <o>只摸一下就下结论</o>
+          <o>只比颜色深浅</o>
+          <note>要比导热性能，其他条件应尽量相同。</note>
+        </q>
+        <q id="xiaoma-cns_p185_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p185_q4" license="CC-BY-NC-4.0">
+          <stem>同样条件下，热的良导体和热的不良导体相比，传热怎样？</stem>
+          <o>不良导体传热更快</o>
+          <o>良导体传热更快</o>
+          <o>两者一样快</o>
+          <o>两者都不传热</o>
+          <note>导热性能好的材料，热量传递得更快。</note>
+        </q>
+      </topic>
+      <topic id="T-a481315641cc84" name="水的蒸发和凝结" qcount="4">
+        <q id="xiaoma-cns_p181_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p181_q1" license="CC-BY-NC-4.0">
+          <stem>游泳上岸后，风一吹觉得冷，原因是什么？</stem>
+          <o>风本身是冰的</o>
+          <o>水在放热</o>
+          <o>身上的水蒸发时吸收热量</o>
+          <o>身体变重了</o>
+          <note>蒸发吸热，使皮肤温度降低。</note>
+        </q>
+        <q id="xiaoma-cns_p181_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p181_q2" license="CC-BY-NC-4.0">
+          <stem>自然界中，云和雨的形成与什么过程有关？</stem>
+          <o>风把海水吹到天上直接落下</o>
+          <o>树木喷水</o>
+          <o>岩石熔化</o>
+          <o>水蒸发后在高空遇冷凝结</o>
+          <note>这是水循环的一部分。</note>
+        </q>
+        <q id="xiaoma-cns_p181_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p181_q3" license="CC-BY-NC-4.0">
+          <stem>水循环中，下面哪个环节是水从海洋到大气？</stem>
+          <o>蒸发</o>
+          <o>降水</o>
+          <o>径流</o>
+          <o>下渗</o>
+          <note>海水蒸发成水蒸气进入大气。</note>
+        </q>
+        <q id="xiaoma-cns_p181_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p181_q4" license="CC-BY-NC-4.0">
+          <stem>医生给发烧的病人用酒精擦身体降温，利用了什么？</stem>
+          <o>酒精燃烧放热</o>
+          <o>酒精蒸发吸热</o>
+          <o>酒精凝固</o>
+          <o>酒精有颜色</o>
+          <note>酒精蒸发快，吸热降温。</note>
+        </q>
+      </topic>
+      <topic id="T-626eecf80d4c15" name="温度不同的物体相互接触" qcount="4">
+        <q id="xiaoma-cns_p182_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p182_q1" license="CC-BY-NC-4.0">
+          <stem>把热水杯放进冷水盆里，热会怎样传递？</stem>
+          <o>从冷水传到热水杯</o>
+          <o>不传递</o>
+          <o>两边同时变热</o>
+          <o>从热水杯传到冷水中</o>
+          <note>热从高温物体传向低温物体。</note>
+        </q>
+        <q id="xiaoma-cns_p182_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p182_q2" license="CC-BY-NC-4.0">
+          <stem>过一段时间后，热水和冷水的温度会怎样？</stem>
+          <o>逐渐接近</o>
+          <o>相差越来越大</o>
+          <o>都变成 100℃</o>
+          <o>都变成 0℃</o>
+          <note>热传递直到温度相同。</note>
+        </q>
+        <q id="xiaoma-cns_p182_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p182_q3" license="CC-BY-NC-4.0">
+          <stem>用手握住一个冰块，手会感到冷，这是因为什么？</stem>
+          <o>冰把冷传给了手</o>
+          <o>手上的热传给了冰块</o>
+          <o>手变成了冰</o>
+          <o>冰块在发热</o>
+          <note>热从手传给冰。</note>
+        </q>
+        <q id="xiaoma-cns_p182_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p182_q4" license="CC-BY-NC-4.0">
+          <stem>把一勺 80℃ 的水倒入一大桶 20℃ 的水中，混合后的温度最可能是多少？</stem>
+          <o>80℃</o>
+          <o>100℃</o>
+          <o>略高于 20℃</o>
+          <o>低于 20℃</o>
+          <note>大量冷水吸收少量热水的热量，温度只升高一点。</note>
+        </q>
+      </topic>
+      <topic id="T-59a74b238964b0" name="温度与水的变化" qcount="4">
+        <q id="xiaoma-cns_p180_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p180_q1" license="CC-BY-NC-4.0">
+          <stem>冰在常温下变成水，是因为它怎样？</stem>
+          <o>放出了热量</o>
+          <o>吸收了热量</o>
+          <o>变重了</o>
+          <o>被压扁了</o>
+          <note>熔化要吸热。</note>
+        </q>
+        <q id="xiaoma-cns_p180_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p180_q2" license="CC-BY-NC-4.0">
+          <stem>水变成冰时，是吸热还是放热？</stem>
+          <o>吸热</o>
+          <o>既不吸热也不放热</o>
+          <o>放热</o>
+          <o>先吸后放</o>
+          <note>凝固时放出热量。</note>
+        </q>
+        <q id="xiaoma-cns_p180_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p180_q3" license="CC-BY-NC-4.0">
+          <stem>水的三种状态是哪三种？</stem>
+          <o>冷态、热态、温态</o>
+          <o>大态、中态、小态</o>
+          <o>透明态、白态、黑态</o>
+          <o>固态、液态、气态</o>
+          <note>冰、水、水蒸气。</note>
+        </q>
+        <q id="xiaoma-cns_p180_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p180_q4" license="CC-BY-NC-4.0">
+          <stem>冬天，窗玻璃内侧出现的美丽冰花，是什么直接变成固态形成的？</stem>
+          <o>室内的水蒸气</o>
+          <o>室外的雨</o>
+          <o>玻璃里的水</o>
+          <o>窗帘上的水</o>
+          <note>水蒸气遇到极冷的玻璃，直接凝华成冰晶。</note>
+        </q>
+      </topic>
+      <topic id="T-b4bb00fbd8266a" name="热在水中的传递" qcount="4">
+        <q id="xiaoma-cns_p184_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p184_q1" license="CC-BY-NC-4.0">
+          <stem>加热试管底部的水，水的温度怎样变化？</stem>
+          <o>只有底部热</o>
+          <o>热水上升，冷水下降，整管水都变热</o>
+          <o>只有上面热</o>
+          <o>水不会变热</o>
+          <note>热水向上流、冷水向下流，形成对流。</note>
+        </q>
+        <q id="xiaoma-cns_p184_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p184_q2" license="CC-BY-NC-4.0">
+          <stem>热在液体和气体中主要靠什么方式传递？</stem>
+          <o>传导</o>
+          <o>辐射</o>
+          <o>对流</o>
+          <o>反射</o>
+          <note>流动的液体、气体把热带走。</note>
+        </q>
+        <q id="xiaoma-cns_p184_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p184_q3" license="CC-BY-NC-4.0">
+          <stem>烧水时，为什么要从锅底加热，而不是从水面加热？</stem>
+          <o>从上面加热更快</o>
+          <o>锅底更好看</o>
+          <o>没有区别</o>
+          <o>底部加热能形成对流，整锅水都热起来</o>
+          <note>对流让热量在水中循环。</note>
+        </q>
+        <q id="xiaoma-cns_p184_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p184_q4" license="CC-BY-NC-4.0">
+          <stem>暖气片通常装在房间的什么位置更合理？</stem>
+          <o>靠近地面的低处</o>
+          <o>天花板上</o>
+          <o>门外</o>
+          <o>窗户外面</o>
+          <note>热空气上升，从低处加热能形成对流。</note>
+        </q>
+      </topic>
+      <topic id="T-5e022322f7af45" name="热在金属中的传递" qcount="4">
+        <q id="xiaoma-cns_p183_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p183_q1" license="CC-BY-NC-4.0">
+          <stem>用酒精灯加热金属条的一端，涂在上面的蜡会怎样熔化？</stem>
+          <o>从加热处向远处依次熔化</o>
+          <o>从远处向加热处熔化</o>
+          <o>同时全部熔化</o>
+          <o>都不熔化</o>
+          <note>热从加热点向四周传递。</note>
+        </q>
+        <q id="xiaoma-cns_p183_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p183_q2" license="CC-BY-NC-4.0">
+          <stem>热通过直接接触从高温部分传到低温部分，叫什么？</stem>
+          <o>热对流</o>
+          <o>热传导</o>
+          <o>热辐射</o>
+          <o>蒸发</o>
+          <note>固体中主要靠热传导。</note>
+        </q>
+        <q id="xiaoma-cns_p183_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p183_q3" license="CC-BY-NC-4.0">
+          <stem>加热一块金属圆片的中心，热会怎样传递？</stem>
+          <o>只向一个方向</o>
+          <o>从边缘向中心</o>
+          <o>从中心向四周传开</o>
+          <o>不传</o>
+          <note>热向四周传递。</note>
+        </q>
+        <q id="xiaoma-cns_p183_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p183_q4" license="CC-BY-NC-4.0">
+          <stem>铁锅的手柄常用木头或塑料做，是为了什么？</stem>
+          <o>让锅更重</o>
+          <o>让锅更快热</o>
+          <o>为了导电</o>
+          <o>它们导热慢，防止烫手</o>
+          <note>木头、塑料是热的不良导体。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+</bank>

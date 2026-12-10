@@ -1,0 +1,1036 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bank format="1" subject="science" grade="1" textbook="多来源综合题库">
+  <book term="up" title="一年级上册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-9069e58de74fe4" name="我们知道的植物" qcount="4">
+        <q id="xiaoma-cns_p001_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p001_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪一个是植物？</stem>
+          <o>小狗</o>
+          <o>石头</o>
+          <o>小草</o>
+          <o>铅笔</o>
+          <note>小草会生长，是植物。小狗是动物，石头和铅笔没有生命。</note>
+        </q>
+        <q id="xiaoma-cns_p001_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p001_q2" license="CC-BY-NC-4.0">
+          <stem>植物和石头最大的不同是什么？</stem>
+          <o>植物是绿色的</o>
+          <o>植物很重</o>
+          <o>植物摸起来硬</o>
+          <o>植物会生长</o>
+          <note>植物是有生命的，会长大；石头不会长大。不是所有植物都绿，也不是都硬。</note>
+        </q>
+        <q id="xiaoma-cns_p001_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p001_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一组都是植物？</stem>
+          <o>大树、青菜、小草</o>
+          <o>大树、小鸟、小草</o>
+          <o>青菜、蝴蝶、大树</o>
+          <o>石头、小草、青菜</o>
+          <note>小鸟、蝴蝶是动物，石头没有生命，只有大树、青菜、小草都是植物。</note>
+        </q>
+        <q id="xiaoma-cns_p001_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p001_q4" license="CC-BY-NC-4.0">
+          <stem>小明说「塑料花也是植物」，这个说法对吗？</stem>
+          <o>对，它有花朵</o>
+          <o>不对，塑料花不会生长，不是植物</o>
+          <o>对，它是绿色的</o>
+          <o>对，它放在花盆里</o>
+          <note>判断是不是植物要看有没有生命、会不会生长。塑料花是人做的，不会长大。</note>
+        </q>
+      </topic>
+      <topic id="T-676b4c1dcd386a" name="校园里的植物" qcount="4">
+        <q id="xiaoma-cns_p006_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p006_q1" license="CC-BY-NC-4.0">
+          <stem>在校园里看到漂亮的花，应该怎么做？</stem>
+          <o>摘下来带回家</o>
+          <o>踩一踩</o>
+          <o>折一枝送人</o>
+          <o>只看不摘</o>
+          <note>要爱护花草，只观察不摘。</note>
+        </q>
+        <q id="xiaoma-cns_p006_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p006_q2" license="CC-BY-NC-4.0">
+          <stem>调查校园植物时，需要记录什么？</stem>
+          <o>植物的名称、样子和位置</o>
+          <o>同学的生日</o>
+          <o>天气预报</o>
+          <o>教室的门牌</o>
+          <note>记录植物的名称、样子和长在哪里，便于比较。</note>
+        </q>
+        <q id="xiaoma-cns_p006_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p006_q3" license="CC-BY-NC-4.0">
+          <stem>校园里的大树和小草，都需要什么才能活下去？</stem>
+          <o>电和玩具</o>
+          <o>水和阳光</o>
+          <o>水和石头</o>
+          <o>糖果</o>
+          <note>植物生长需要水和阳光。</note>
+        </q>
+        <q id="xiaoma-cns_p006_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p006_q4" license="CC-BY-NC-4.0">
+          <stem>小明发现草坪上有块地方的草枯黄了，最可能的原因是什么？</stem>
+          <o>那里阳光太好</o>
+          <o>那里的草太多了</o>
+          <o>那里的草被人常常踩踏</o>
+          <o>草喜欢变黄</o>
+          <note>草被反复踩踏会受伤枯黄，所以要走小路，不踩草坪。</note>
+        </q>
+      </topic>
+      <topic id="T-d4d1f99e9f247a" name="植物的变化" qcount="4">
+        <q id="xiaoma-cns_p005_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p005_q1" license="CC-BY-NC-4.0">
+          <stem>一棵小树苗过了几年，通常会怎样？</stem>
+          <o>变成石头</o>
+          <o>越来越小</o>
+          <o>长高长大</o>
+          <o>一点也不变</o>
+          <note>植物是有生命的，会生长。</note>
+        </q>
+        <q id="xiaoma-cns_p005_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p005_q2" license="CC-BY-NC-4.0">
+          <stem>秋天，很多树的叶子会怎样？</stem>
+          <o>变成红色的花</o>
+          <o>长得更绿更多</o>
+          <o>变成果实</o>
+          <o>变黄并落下</o>
+          <note>很多树到了秋天叶子变黄、落下。</note>
+        </q>
+        <q id="xiaoma-cns_p005_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p005_q3" license="CC-BY-NC-4.0">
+          <stem>要知道一株植物有没有长高，最好的办法是什么？</stem>
+          <o>隔几天量一量并记录</o>
+          <o>看一眼就猜</o>
+          <o>问同学</o>
+          <o>把它拔出来看</o>
+          <note>定期测量并记录，才能比较出变化。</note>
+        </q>
+        <q id="xiaoma-cns_p005_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p005_q4" license="CC-BY-NC-4.0">
+          <stem>植物发生变化，说明了什么？</stem>
+          <o>植物是人造的</o>
+          <o>植物是有生命的</o>
+          <o>植物会走路</o>
+          <o>植物不需要水</o>
+          <note>生长变化是生命的特征。</note>
+        </q>
+      </topic>
+      <topic id="T-3d4b71e3fa8b07" name="植物的根、茎、叶" qcount="4">
+        <q id="xiaoma-cns_p007_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p007_q1" license="CC-BY-NC-4.0">
+          <stem>植物从土里吸水靠的是什么？</stem>
+          <o>根</o>
+          <o>花</o>
+          <o>果实</o>
+          <o>叶</o>
+          <note>根把水从土里吸上来。</note>
+        </q>
+        <q id="xiaoma-cns_p007_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p007_q2" license="CC-BY-NC-4.0">
+          <stem>把水从根运送到叶子的部分是什么？</stem>
+          <o>花</o>
+          <o>茎</o>
+          <o>种子</o>
+          <o>果实</o>
+          <note>茎连接根和叶，运送水分。</note>
+        </q>
+        <q id="xiaoma-cns_p007_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p007_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一样我们吃的是植物的叶？</stem>
+          <o>胡萝卜</o>
+          <o>土豆</o>
+          <o>青菜</o>
+          <o>苹果</o>
+          <note>青菜吃的是叶；胡萝卜吃根，土豆吃茎，苹果是果实。</note>
+        </q>
+        <q id="xiaoma-cns_p007_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p007_q4" license="CC-BY-NC-4.0">
+          <stem>大风吹来，大树没有倒下，主要靠哪部分？</stem>
+          <o>绿绿的叶子</o>
+          <o>漂亮的花</o>
+          <o>树上的果实</o>
+          <o>深深扎在土里的根</o>
+          <note>根扎得深，能把植物牢牢固定在土里。</note>
+        </q>
+      </topic>
+      <topic id="T-f250f535960180" name="植物长在哪里" qcount="4">
+        <q id="xiaoma-cns_p003_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p003_q1" license="CC-BY-NC-4.0">
+          <stem>荷花通常长在哪里？</stem>
+          <o>池塘里</o>
+          <o>沙漠里</o>
+          <o>树枝上</o>
+          <o>石头里</o>
+          <note>荷花是水生植物，长在池塘、湖泊中。</note>
+        </q>
+        <q id="xiaoma-cns_p003_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p003_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种植物通常长在水里？</stem>
+          <o>仙人掌</o>
+          <o>浮萍</o>
+          <o>松树</o>
+          <o>向日葵</o>
+          <note>浮萍漂在水面上生活。仙人掌、松树、向日葵长在陆地上。</note>
+        </q>
+        <q id="xiaoma-cns_p003_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p003_q3" license="CC-BY-NC-4.0">
+          <stem>仙人掌多生长在哪种地方？</stem>
+          <o>深水里</o>
+          <o>很潮湿的地方</o>
+          <o>干旱的地方</o>
+          <o>冰面上</o>
+          <note>仙人掌能储存水分，适合在干旱的地方生活。</note>
+        </q>
+        <q id="xiaoma-cns_p003_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p003_q4" license="CC-BY-NC-4.0">
+          <stem>为什么不同地方长着不同的植物？</stem>
+          <o>植物喜欢搬家</o>
+          <o>植物是人随便放的</o>
+          <o>所有地方的植物都一样</o>
+          <o>植物要适应它生活的环境</o>
+          <note>不同环境水分、阳光不同，适应那里环境的植物才能在那里生长。</note>
+        </q>
+      </topic>
+      <topic id="T-b4d0c967f7d38e" name="给植物画张「像」" qcount="4">
+        <q id="xiaoma-cns_p004_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p004_q1" license="CC-BY-NC-4.0">
+          <stem>给植物画像时，先要做什么？</stem>
+          <o>随便画一棵树</o>
+          <o>仔细观察植物</o>
+          <o>先涂颜色</o>
+          <o>先写名字再走开</o>
+          <note>画像前要认真观察植物的样子。</note>
+        </q>
+        <q id="xiaoma-cns_p004_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p004_q2" license="CC-BY-NC-4.0">
+          <stem>一株完整的植物画像里，最下面一般画什么？</stem>
+          <o>花</o>
+          <o>果实</o>
+          <o>根</o>
+          <o>叶</o>
+          <note>根长在最下面的土里。</note>
+        </q>
+        <q id="xiaoma-cns_p004_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p004_q3" license="CC-BY-NC-4.0">
+          <stem>给一片叶子画像时，最需要画准的是什么？</stem>
+          <o>叶子旁边的小鸟</o>
+          <o>天上的云</o>
+          <o>叶子的价格</o>
+          <o>叶子的形状和边缘</o>
+          <note>叶子的形状、边缘是它的重要特征。</note>
+        </q>
+        <q id="xiaoma-cns_p004_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p004_q4" license="CC-BY-NC-4.0">
+          <stem>小红画的向日葵有 10 片叶子，可实际只有 6 片，她应该怎么做？</stem>
+          <o>再观察一次，按实际改正</o>
+          <o>不用管它</o>
+          <o>再多画几片更好看</o>
+          <o>把真的向日葵摘几片叶子</o>
+          <note>科学的画像要和实物一致，画错了要重新观察并改正。</note>
+        </q>
+      </topic>
+      <topic id="T-83493b64089615" name="观察植物" qcount="4">
+        <q id="xiaoma-cns_p002_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p002_q1" license="CC-BY-NC-4.0">
+          <stem>植物长在土里的部分通常叫什么？</stem>
+          <o>叶</o>
+          <o>花</o>
+          <o>果实</o>
+          <o>根</o>
+          <note>根一般长在土里，吸水并固定植物。</note>
+        </q>
+        <q id="xiaoma-cns_p002_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p002_q2" license="CC-BY-NC-4.0">
+          <stem>观察植物时，不应该做的是哪一项？</stem>
+          <o>随便尝一尝叶子</o>
+          <o>用眼睛看</o>
+          <o>用手轻轻摸</o>
+          <o>用放大镜看</o>
+          <note>不认识的植物可能有毒，不能随便尝。</note>
+        </q>
+        <q id="xiaoma-cns_p002_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p002_q3" license="CC-BY-NC-4.0">
+          <stem>一棵大树的树干，是植物的哪一部分？</stem>
+          <o>根</o>
+          <o>茎</o>
+          <o>叶</o>
+          <o>花</o>
+          <note>树干是大树的茎，连接根和枝叶。</note>
+        </q>
+        <q id="xiaoma-cns_p002_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p002_q4" license="CC-BY-NC-4.0">
+          <stem>观察一株小草，下面哪一种记录方法最好？</stem>
+          <o>只看一眼就走</o>
+          <o>把小草拔下来带回家</o>
+          <o>画下来并写上看到的特点</o>
+          <o>只记住小草的名字</o>
+          <note>观察要仔细，并把看到的特点记录下来。随便拔草会伤害植物。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-e3dea92017d658" name="保护我们的感官" qcount="4">
+        <q id="xiaoma-cns_p015_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p015_q1" license="CC-BY-NC-4.0">
+          <stem>看书时，眼睛和书本之间大约应保持多远？</stem>
+          <o>约一尺（30 厘米左右）</o>
+          <o>贴着书本</o>
+          <o>约 3 厘米</o>
+          <o>越近越好</o>
+          <note>读写时眼睛离书本约一尺，能保护视力。</note>
+        </q>
+        <q id="xiaoma-cns_p015_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p015_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法会伤害耳朵？</stem>
+          <o>远离很响的声音</o>
+          <o>用尖东西掏耳朵</o>
+          <o>游泳后擦干耳朵</o>
+          <o>感冒时轻轻擤鼻涕</o>
+          <note>尖东西可能戳伤耳道和鼓膜。</note>
+        </q>
+        <q id="xiaoma-cns_p015_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p015_q3" license="CC-BY-NC-4.0">
+          <stem>用眼一段时间后，最好做什么？</stem>
+          <o>继续长时间看手机</o>
+          <o>用手使劲揉眼睛</o>
+          <o>向远处看看，让眼睛休息</o>
+          <o>闭眼看强光</o>
+          <note>远眺能让眼睛放松。</note>
+        </q>
+        <q id="xiaoma-cns_p015_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p015_q4" license="CC-BY-NC-4.0">
+          <stem>鞭炮声很响时，正确的保护方法是？</stem>
+          <o>凑近去听</o>
+          <o>把耳朵贴到地上</o>
+          <o>大声喊叫</o>
+          <o>张开嘴或捂住耳朵，并远离</o>
+          <note>远离强声，必要时捂耳并张嘴，减少对耳朵的伤害。</note>
+        </q>
+      </topic>
+      <topic id="T-d4b23d5b518fe4" name="做个「时间胶囊」" qcount="4">
+        <q id="xiaoma-cns_p014_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p014_q1" license="CC-BY-NC-4.0">
+          <stem>「时间胶囊」主要用来做什么？</stem>
+          <o>装零食</o>
+          <o>当玩具</o>
+          <o>放垃圾</o>
+          <o>留下现在的记录，以后比较变化</o>
+          <note>时间胶囊保存现在的样子，过一段时间打开就能比较。</note>
+        </q>
+        <q id="xiaoma-cns_p014_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p014_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一样最适合放进时间胶囊？</stem>
+          <o>写着现在身高的卡片</o>
+          <o>一块饼干</o>
+          <o>一杯水</o>
+          <o>一只小鱼</o>
+          <note>身高卡片能长期保存，以后能比较。</note>
+        </q>
+        <q id="xiaoma-cns_p014_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p014_q3" license="CC-BY-NC-4.0">
+          <stem>一年后打开时间胶囊，把手放在去年的手印画上，发现手比手印大了，说明什么？</stem>
+          <o>纸变小了</o>
+          <o>我的手长大了</o>
+          <o>手印画被换了</o>
+          <o>手印画会自己缩小</o>
+          <note>现在的手比一年前大，所以旧手印显得小。</note>
+        </q>
+        <q id="xiaoma-cns_p014_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p014_q4" license="CC-BY-NC-4.0">
+          <stem>为什么时间胶囊里的记录要写上日期？</stem>
+          <o>日期让卡片更好看</o>
+          <o>老师要求写满</o>
+          <o>以后才知道是什么时候的样子</o>
+          <o>没有原因</o>
+          <note>有日期才能算出过了多久、变化了多少。</note>
+        </q>
+      </topic>
+      <topic id="T-311a45baea58e1" name="发现生长" qcount="4">
+        <q id="xiaoma-cns_p009_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p009_q1" license="CC-BY-NC-4.0">
+          <stem>和刚出生时比，我们现在怎么样？</stem>
+          <o>变小了</o>
+          <o>一点没变</o>
+          <o>长高长大了</o>
+          <o>变成了植物</o>
+          <note>人在不断生长。</note>
+        </q>
+        <q id="xiaoma-cns_p009_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p009_q2" license="CC-BY-NC-4.0">
+          <stem>去年的鞋子穿着挤脚了，说明什么？</stem>
+          <o>鞋子变长了</o>
+          <o>天气变冷了</o>
+          <o>鞋子被洗大了</o>
+          <o>脚长大了</o>
+          <note>鞋子变小是因为脚长大。</note>
+        </q>
+        <q id="xiaoma-cns_p009_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p009_q3" license="CC-BY-NC-4.0">
+          <stem>想知道一年里自己长高了多少，最好怎么做？</stem>
+          <o>隔一段时间量身高并记下来</o>
+          <o>看镜子猜</o>
+          <o>量一次就行</o>
+          <o>问同学我高不高</o>
+          <note>多次测量并记录，再比较。</note>
+        </q>
+        <q id="xiaoma-cns_p009_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p009_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一样能证明小明在长大？</stem>
+          <o>他今天穿了新衣服</o>
+          <o>门框上去年和今年的身高标记相差 5 厘米</o>
+          <o>他喜欢吃苹果</o>
+          <o>他换了新书包</o>
+          <note>两次身高记录的差距就是长大的证据。</note>
+        </q>
+      </topic>
+      <topic id="T-847a2beac2640b" name="我们的身体" qcount="4">
+        <q id="xiaoma-cns_p008_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p008_q1" license="CC-BY-NC-4.0">
+          <stem>我们用什么走路？</stem>
+          <o>手</o>
+          <o>腿和脚</o>
+          <o>耳朵</o>
+          <o>头发</o>
+          <note>走路靠腿和脚。</note>
+        </q>
+        <q id="xiaoma-cns_p008_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p008_q2" license="CC-BY-NC-4.0">
+          <stem>胳膊和腿合起来叫什么？</stem>
+          <o>五官</o>
+          <o>躯干</o>
+          <o>四肢</o>
+          <o>头部</o>
+          <note>两只胳膊和两条腿叫四肢。</note>
+        </q>
+        <q id="xiaoma-cns_p008_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p008_q3" license="CC-BY-NC-4.0">
+          <stem>连接头和躯干的部位是哪里？</stem>
+          <o>膝盖</o>
+          <o>手腕</o>
+          <o>脚踝</o>
+          <o>颈（脖子）</o>
+          <note>脖子连接头和身体。</note>
+        </q>
+        <q id="xiaoma-cns_p008_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p008_q4" license="CC-BY-NC-4.0">
+          <stem>跳绳时，需要身体的哪些部分一起配合？</stem>
+          <o>手臂、腿和脚一起配合</o>
+          <o>只用手</o>
+          <o>只用脚</o>
+          <o>只用眼睛</o>
+          <note>跳绳时手臂摇绳，腿和脚起跳，身体各部分协同完成动作。</note>
+        </q>
+      </topic>
+      <topic id="T-bf6b06cfadda52" name="气味告诉我们" qcount="4">
+        <q id="xiaoma-cns_p011_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p011_q1" license="CC-BY-NC-4.0">
+          <stem>我们用什么闻气味？</stem>
+          <o>鼻子</o>
+          <o>眼睛</o>
+          <o>耳朵</o>
+          <o>手</o>
+          <note>鼻子是嗅觉器官。</note>
+        </q>
+        <q id="xiaoma-cns_p011_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p011_q2" license="CC-BY-NC-4.0">
+          <stem>闻一种不知道的气味，正确的方法是？</stem>
+          <o>把鼻子凑近瓶口用力吸</o>
+          <o>用手轻轻把气味扇向鼻子</o>
+          <o>直接喝一口</o>
+          <o>把它倒在手上舔</o>
+          <note>扇闻法更安全，不会一下吸进太多。</note>
+        </q>
+        <q id="xiaoma-cns_p011_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p011_q3" license="CC-BY-NC-4.0">
+          <stem>闻气味能分辨出下面哪两样？</stem>
+          <o>白纸和白布</o>
+          <o>红球和蓝球</o>
+          <o>醋和清水</o>
+          <o>大石头和小石头</o>
+          <note>醋有酸味，清水几乎没有气味，靠闻能分辨。</note>
+        </q>
+        <q id="xiaoma-cns_p011_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p011_q4" license="CC-BY-NC-4.0">
+          <stem>厨房里闻到很浓的煤气味，应该先怎么做？</stem>
+          <o>马上打开电灯看看</o>
+          <o>用打火机找原因</o>
+          <o>不用管它</o>
+          <o>不开灯、不点火，告诉大人开窗</o>
+          <note>煤气泄漏遇火花可能爆炸，要立刻开窗通风并告诉大人。</note>
+        </q>
+      </topic>
+      <topic id="T-bf3da73fc12dc7" name="游戏中的观察" qcount="4">
+        <q id="xiaoma-cns_p010_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p010_q1" license="CC-BY-NC-4.0">
+          <stem>我们用什么看东西？</stem>
+          <o>耳朵</o>
+          <o>鼻子</o>
+          <o>舌头</o>
+          <o>眼睛</o>
+          <note>眼睛是视觉器官。</note>
+        </q>
+        <q id="xiaoma-cns_p010_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p010_q2" license="CC-BY-NC-4.0">
+          <stem>在强烈的阳光下，保护眼睛的做法是？</stem>
+          <o>不直视太阳</o>
+          <o>一直盯着太阳看</o>
+          <o>用手揉眼睛</o>
+          <o>睁大眼睛看太阳</o>
+          <note>直视太阳会伤害眼睛。</note>
+        </q>
+        <q id="xiaoma-cns_p010_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p010_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是用眼睛观察出来的？</stem>
+          <o>花有香味</o>
+          <o>花是红色的</o>
+          <o>糖是甜的</o>
+          <o>铃声很响</o>
+          <note>颜色要用眼睛看；香味靠鼻子，甜靠舌头，声音靠耳朵。</note>
+        </q>
+        <q id="xiaoma-cns_p010_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p010_q4" license="CC-BY-NC-4.0">
+          <stem>「找不同」游戏里，小红很快找出了两幅图的不同之处，主要因为她怎样？</stem>
+          <o>闭上眼睛猜</o>
+          <o>只看了一眼</o>
+          <o>按顺序仔细地看</o>
+          <o>用耳朵听</o>
+          <note>有顺序、仔细地观察，才不会漏掉细节。</note>
+        </q>
+      </topic>
+      <topic id="T-9df49b025d359a" name="观察与比较" qcount="4">
+        <q id="xiaoma-cns_p013_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p013_q1" license="CC-BY-NC-4.0">
+          <stem>比较两个苹果，下面哪一项是在比大小？</stem>
+          <o>哪个苹果更红</o>
+          <o>哪个更香</o>
+          <o>哪个苹果更大</o>
+          <o>哪个更甜</o>
+          <note>大小指物体占的地方多少。</note>
+        </q>
+        <q id="xiaoma-cns_p013_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p013_q2" license="CC-BY-NC-4.0">
+          <stem>比较两本书谁更重，最可靠的办法是？</stem>
+          <o>看谁的封面颜色深</o>
+          <o>看谁的名字长</o>
+          <o>闻一闻</o>
+          <o>一手拿一本掂一掂，或者用秤称</o>
+          <note>比较轻重要掂一掂或称一称。</note>
+        </q>
+        <q id="xiaoma-cns_p013_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p013_q3" license="CC-BY-NC-4.0">
+          <stem>比较一块石头和一个乒乓球，它们的相同点是什么？</stem>
+          <o>都没有生命</o>
+          <o>都很重</o>
+          <o>都会弹得很高</o>
+          <o>都是白色的</o>
+          <note>石头重、乒乓球轻；颜色也不一定一样，但它们都没有生命。</note>
+        </q>
+        <q id="xiaoma-cns_p013_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p013_q4" license="CC-BY-NC-4.0">
+          <stem>比较两根绳子谁更长，正确的做法是？</stem>
+          <o>看哪根更粗</o>
+          <o>把一端对齐拉直再看另一端</o>
+          <o>把绳子揉成团再看</o>
+          <o>看哪根颜色更亮</o>
+          <note>比长短要一端对齐、拉直后比另一端。</note>
+        </q>
+      </topic>
+      <topic id="T-a8db93c676f7cb" name="通过感官来发现" qcount="4">
+        <q id="xiaoma-cns_p012_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p012_q1" license="CC-BY-NC-4.0">
+          <stem>用舌头可以知道食物的什么？</stem>
+          <o>颜色</o>
+          <o>味道</o>
+          <o>声音</o>
+          <o>大小</o>
+          <note>舌头尝出酸甜苦咸。</note>
+        </q>
+        <q id="xiaoma-cns_p012_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p012_q2" license="CC-BY-NC-4.0">
+          <stem>用手摸，能感觉到物体的什么？</stem>
+          <o>颜色</o>
+          <o>气味</o>
+          <o>冷热和软硬</o>
+          <o>声音</o>
+          <note>皮肤能感觉冷热、软硬、粗糙或光滑。</note>
+        </q>
+        <q id="xiaoma-cns_p012_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p012_q3" license="CC-BY-NC-4.0">
+          <stem>认识一个苹果，用哪几种感官最全面？</stem>
+          <o>只用眼睛看</o>
+          <o>只用耳朵听</o>
+          <o>只用鼻子闻</o>
+          <o>看、摸、闻，洗干净后尝</o>
+          <note>多种感官一起用，认识得更全面。</note>
+        </q>
+        <q id="xiaoma-cns_p012_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p012_q4" license="CC-BY-NC-4.0">
+          <stem>蒙上眼睛，只靠摸和闻分辨橘子和苹果，下面哪条线索最有用？</stem>
+          <o>橘子皮摸起来有小坑，还有橘子的香味</o>
+          <o>它们都是圆的</o>
+          <o>它们都能吃</o>
+          <o>它们都长在树上</o>
+          <note>表面手感和气味是两者不同的地方。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+  <book term="down" title="一年级下册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-beb58fa82d6905" name="哪个流动得快" qcount="4">
+        <q id="xiaoma-cns_p021_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p021_q1" license="CC-BY-NC-4.0">
+          <stem>水、食用油、蜂蜜中，哪个流动得最快？</stem>
+          <o>食用油</o>
+          <o>蜂蜜</o>
+          <o>水</o>
+          <o>一样快</o>
+          <note>水最稀，流得最快；蜂蜜最黏，流得最慢。</note>
+        </q>
+        <q id="xiaoma-cns_p021_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p021_q2" license="CC-BY-NC-4.0">
+          <stem>哪一样是会流动的液体？</stem>
+          <o>石块</o>
+          <o>木头</o>
+          <o>冰块</o>
+          <o>牛奶</o>
+          <note>牛奶是液体，会流动。</note>
+        </q>
+        <q id="xiaoma-cns_p021_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p021_q3" license="CC-BY-NC-4.0">
+          <stem>比较两种液体谁流得快，下面哪个做法公平？</stem>
+          <o>倒同样多，从同样的高度同时开始流</o>
+          <o>一个倒多一个倒少</o>
+          <o>一个先倒一个后倒</o>
+          <o>倒在不同斜坡上</o>
+          <note>比较时只让液体种类不同，其他条件都相同。</note>
+        </q>
+        <q id="xiaoma-cns_p021_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p021_q4" license="CC-BY-NC-4.0">
+          <stem>冬天的蜂蜜倒出来更慢，最可能的原因是？</stem>
+          <o>蜂蜜变少了</o>
+          <o>天冷时蜂蜜变得更黏稠</o>
+          <o>瓶子变大了</o>
+          <o>蜂蜜变成水了</o>
+          <note>温度低时蜂蜜更黏稠，流得更慢。</note>
+        </q>
+      </topic>
+      <topic id="T-f860044f98c08e" name="它们去哪里了" qcount="4">
+        <q id="xiaoma-cns_p022_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p022_q1" license="CC-BY-NC-4.0">
+          <stem>把一勺白糖放进水里搅一搅，过一会儿糖怎样了？</stem>
+          <o>沉在杯底不变</o>
+          <o>浮在水面</o>
+          <o>变成石头</o>
+          <o>看不见了，溶解在水里</o>
+          <note>糖会溶解在水中，水尝起来是甜的。</note>
+        </q>
+        <q id="xiaoma-cns_p022_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p022_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪样放进水里搅拌后不会溶解？</stem>
+          <o>沙子</o>
+          <o>盐</o>
+          <o>白糖</o>
+          <o>红糖</o>
+          <note>沙子不溶于水，会沉在杯底。</note>
+        </q>
+        <q id="xiaoma-cns_p022_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p022_q3" license="CC-BY-NC-4.0">
+          <stem>糖溶解后看不见了，怎么知道它还在水里？</stem>
+          <o>看水的颜色</o>
+          <o>尝一尝（安全的食品才能尝），水是甜的</o>
+          <o>听水的声音</o>
+          <o>摸杯子</o>
+          <note>糖还在水里，只是分散得看不见了。</note>
+        </q>
+        <q id="xiaoma-cns_p022_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p022_q4" license="CC-BY-NC-4.0">
+          <stem>想让一块方糖在水里更快消失，可以怎么做？</stem>
+          <o>把杯子盖上</o>
+          <o>放进冰箱</o>
+          <o>用勺子搅拌</o>
+          <o>什么都不做</o>
+          <note>搅拌能让糖更快溶解。</note>
+        </q>
+      </topic>
+      <topic id="T-ac46dce1fb8512" name="比较物体的轻重" qcount="4">
+        <q id="xiaoma-cns_p018_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p018_q1" license="CC-BY-NC-4.0">
+          <stem>如图，用天平比较两样东西的轻重，往下沉的一边物体怎样？</stem>
+          <img src="img/5ade20719083f4f83726.svg" />
+          <o>更轻</o>
+          <o>一样重</o>
+          <o>更大</o>
+          <o>更重</o>
+          <note>天平哪边下沉，哪边的物体更重。</note>
+        </q>
+        <q id="xiaoma-cns_p018_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p018_q2" license="CC-BY-NC-4.0">
+          <stem>一个大泡沫球和一个小铁球，哪个更重？</stem>
+          <o>小铁球</o>
+          <o>大泡沫球</o>
+          <o>一定一样重</o>
+          <o>无法比较</o>
+          <note>大的不一定重，泡沫很轻，铁很重。</note>
+        </q>
+        <q id="xiaoma-cns_p018_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p018_q3" license="CC-BY-NC-4.0">
+          <stem>天平两边一样高，说明什么？</stem>
+          <o>左边更重</o>
+          <o>两边物体一样重</o>
+          <o>右边更重</o>
+          <o>天平坏了</o>
+          <note>天平平衡就说明两边一样重。</note>
+        </q>
+        <q id="xiaoma-cns_p018_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p018_q4" license="CC-BY-NC-4.0">
+          <stem>A 比 B 重，B 比 C 重，最重的是哪个？</stem>
+          <o>B</o>
+          <o>C</o>
+          <o>A</o>
+          <o>一样重</o>
+          <note>A 比 B 重，B 又比 C 重，所以 A 最重。</note>
+        </q>
+      </topic>
+      <topic id="T-d2d8a9492727c7" name="物体是用什么做的" qcount="4">
+        <q id="xiaoma-cns_p023_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p023_q1" license="CC-BY-NC-4.0">
+          <stem>铅笔外面那层通常是用什么材料做的？</stem>
+          <o>木头</o>
+          <o>玻璃</o>
+          <o>布</o>
+          <o>陶瓷</o>
+          <note>铅笔杆多用木头做。</note>
+        </q>
+        <q id="xiaoma-cns_p023_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p023_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一样是用金属做的？</stem>
+          <o>纸杯</o>
+          <o>铁钉</o>
+          <o>木筷</o>
+          <o>塑料尺</o>
+          <note>铁钉是金属铁做的。</note>
+        </q>
+        <q id="xiaoma-cns_p023_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p023_q3" license="CC-BY-NC-4.0">
+          <stem>想做一个不怕摔的水杯，选哪种材料比较好？</stem>
+          <o>玻璃</o>
+          <o>陶瓷</o>
+          <o>塑料</o>
+          <o>纸</o>
+          <note>塑料不易摔碎；玻璃、陶瓷易碎，纸怕水。</note>
+        </q>
+        <q id="xiaoma-cns_p023_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p023_q4" license="CC-BY-NC-4.0">
+          <stem>为什么雨伞面常用布或塑料做，而不用纸？</stem>
+          <o>纸太重</o>
+          <o>纸颜色太少</o>
+          <o>纸太硬</o>
+          <o>布和塑料不容易被雨水泡坏</o>
+          <note>普通纸遇水会变软破掉。</note>
+        </q>
+      </topic>
+      <topic id="T-ae6414fe14f24e" name="给物体分类" qcount="4">
+        <q id="xiaoma-cns_p017_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p017_q1" license="CC-BY-NC-4.0">
+          <stem>把积木按颜色分类，红色的应该放在一起，这是按什么分？</stem>
+          <o>大小</o>
+          <o>轻重</o>
+          <o>颜色</o>
+          <o>形状</o>
+          <note>同样颜色放一起，就是按颜色分类。</note>
+        </q>
+        <q id="xiaoma-cns_p017_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p017_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一样和其他三样不是同一类材料？</stem>
+          <o>木尺</o>
+          <o>木筷</o>
+          <o>木梳</o>
+          <o>玻璃杯</o>
+          <note>木尺、木筷、木梳都是木头做的，玻璃杯是玻璃做的。</note>
+        </q>
+        <q id="xiaoma-cns_p017_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p017_q3" license="CC-BY-NC-4.0">
+          <stem>给物体分类时，一次应该怎么做？</stem>
+          <o>只按一个标准来分</o>
+          <o>同时按好几个标准</o>
+          <o>随便放</o>
+          <o>按自己的心情</o>
+          <note>一次只用一个标准，分出的类别才清楚。</note>
+        </q>
+        <q id="xiaoma-cns_p017_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p017_q4" license="CC-BY-NC-4.0">
+          <stem>铅笔、铁钉、纸片、木块，按「能不能被磁铁吸起」分，能被吸起的是哪个？</stem>
+          <o>铅笔</o>
+          <o>铁钉</o>
+          <o>纸片</o>
+          <o>木块</o>
+          <note>磁铁能吸铁，铁钉是铁做的；铅笔、纸片、木块都不能被吸起。</note>
+        </q>
+      </topic>
+      <topic id="T-2654466f0ecce7" name="观察一杯水" qcount="4">
+        <q id="xiaoma-cns_p020_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p020_q1" license="CC-BY-NC-4.0">
+          <stem>干净的水是什么颜色的？</stem>
+          <o>白色</o>
+          <o>无色</o>
+          <o>蓝色</o>
+          <o>黄色</o>
+          <note>干净的水没有颜色，透明。</note>
+        </q>
+        <q id="xiaoma-cns_p020_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p020_q2" license="CC-BY-NC-4.0">
+          <stem>把一支铅笔放到一杯清水后面，能看清铅笔，说明水怎样？</stem>
+          <o>是白色的</o>
+          <o>会流动</o>
+          <o>是透明的</o>
+          <o>有气味</o>
+          <note>能透过它看到后面的东西，说明它透明。</note>
+        </q>
+        <q id="xiaoma-cns_p020_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p020_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一项不是水的特点？</stem>
+          <o>没有颜色</o>
+          <o>没有气味</o>
+          <o>会流动</o>
+          <o>有固定的形状</o>
+          <note>水装在什么容器里就是什么形状，没有固定形状。</note>
+        </q>
+        <q id="xiaoma-cns_p020_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p020_q4" license="CC-BY-NC-4.0">
+          <stem>区分一杯清水和一杯白醋，最好的办法是？</stem>
+          <o>用手扇闻气味</o>
+          <o>看颜色</o>
+          <o>看会不会流动</o>
+          <o>看是不是透明</o>
+          <note>清水和白醋都无色透明、会流动，但白醋有酸味。</note>
+        </q>
+      </topic>
+      <topic id="T-1f3b76558a9edc" name="观察物体的特征" qcount="4">
+        <q id="xiaoma-cns_p016_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p016_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是物体的特征？</stem>
+          <o>我喜欢它</o>
+          <o>颜色是红的</o>
+          <o>它是我的</o>
+          <o>它在桌上</o>
+          <note>颜色、形状、软硬等才是物体本身的特征。</note>
+        </q>
+        <q id="xiaoma-cns_p016_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p016_q2" license="CC-BY-NC-4.0">
+          <stem>棉花摸起来是什么样的？</stem>
+          <o>硬硬的</o>
+          <o>冰冰的</o>
+          <o>软软的</o>
+          <o>尖尖的</o>
+          <note>棉花柔软。</note>
+        </q>
+        <q id="xiaoma-cns_p016_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p016_q3" license="CC-BY-NC-4.0">
+          <stem>用哪种感官能知道一块木头和一块铁哪个更凉？</stem>
+          <o>用眼睛看</o>
+          <o>用耳朵听</o>
+          <o>用鼻子闻</o>
+          <o>用手摸</o>
+          <note>皮肤能感觉冷热，铁摸起来更凉。</note>
+        </q>
+        <q id="xiaoma-cns_p016_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p016_q4" license="CC-BY-NC-4.0">
+          <stem>描述一个橡皮，下面哪一句最完整？</stem>
+          <o>白色、长方体、软软的、能擦掉铅笔字</o>
+          <o>它很好</o>
+          <o>它是我的</o>
+          <o>我昨天买的</o>
+          <note>从颜色、形状、软硬和用途多方面描述最完整。</note>
+        </q>
+      </topic>
+      <topic id="T-3fd6ce5c0514d8" name="认识物体的形状" qcount="4">
+        <q id="xiaoma-cns_p019_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p019_q1" license="CC-BY-NC-4.0">
+          <stem>足球是什么形状？</stem>
+          <o>球形</o>
+          <o>长方体</o>
+          <o>正方体</o>
+          <o>圆柱</o>
+          <note>足球是球形的。</note>
+        </q>
+        <q id="xiaoma-cns_p019_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p019_q2" license="CC-BY-NC-4.0">
+          <stem>哪种形状的物体放在斜面上最容易向各个方向滚动？</stem>
+          <o>正方体</o>
+          <o>球形</o>
+          <o>长方体</o>
+          <o>三角形木块</o>
+          <note>球形从各个方向都能滚。</note>
+        </q>
+        <q id="xiaoma-cns_p019_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p019_q3" license="CC-BY-NC-4.0">
+          <stem>搭积木时，哪种形状最适合放在最下面叠高？</stem>
+          <o>球</o>
+          <o>圆锥</o>
+          <o>长方体</o>
+          <o>鸡蛋形</o>
+          <note>长方体有平平的面，放得稳。</note>
+        </q>
+        <q id="xiaoma-cns_p019_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p019_q4" license="CC-BY-NC-4.0">
+          <stem>易拉罐横着放能滚，竖着放却不能滚，原因是什么？</stem>
+          <o>它太轻了</o>
+          <o>它是铁做的</o>
+          <o>它里面是空的</o>
+          <o>侧面是弯曲的，上下两个面是平的</o>
+          <note>圆柱侧面弯曲能滚，底面平就能立稳。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-34f47360f4549f" name="动物的身体特征" qcount="4">
+        <q id="xiaoma-cns_p029_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p029_q1" license="CC-BY-NC-4.0">
+          <stem>小鸟身上长的是什么？</stem>
+          <o>鳞片</o>
+          <o>壳</o>
+          <o>羽毛</o>
+          <o>长毛</o>
+          <note>鸟类有羽毛。</note>
+        </q>
+        <q id="xiaoma-cns_p029_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p029_q2" license="CC-BY-NC-4.0">
+          <stem>鱼的身体表面一般覆盖着什么？</stem>
+          <o>羽毛</o>
+          <o>长毛</o>
+          <o>硬壳</o>
+          <o>鳞片</o>
+          <note>多数鱼体表有鳞片。</note>
+        </q>
+        <q id="xiaoma-cns_p029_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p029_q3" license="CC-BY-NC-4.0">
+          <stem>小猫身上长的是什么？</stem>
+          <o>毛</o>
+          <o>羽毛</o>
+          <o>鳞片</o>
+          <o>壳</o>
+          <note>猫的身上长满毛，能保暖。</note>
+        </q>
+        <q id="xiaoma-cns_p029_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p029_q4" license="CC-BY-NC-4.0">
+          <stem>乌龟遇到危险时会把头缩进去，这主要靠身体的哪个特征保护自己？</stem>
+          <o>长长的尾巴</o>
+          <o>坚硬的壳</o>
+          <o>漂亮的花纹</o>
+          <o>锋利的牙齿</o>
+          <note>乌龟用硬壳保护身体。</note>
+        </q>
+      </topic>
+      <topic id="T-2496020a6020ae" name="动物联欢会" qcount="4">
+        <q id="xiaoma-cns_p030_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p030_q1" license="CC-BY-NC-4.0">
+          <stem>班级要开一次模拟动物的联欢会，每名同学的任务是什么？</stem>
+          <o>给动物按生活环境分类</o>
+          <o>给动物按身体特征分类</o>
+          <o>只在座位上听别人讲</o>
+          <o>扮演一种动物去参加</o>
+          <note>课文任务是每名同学扮演一种动物去参加动物联欢会。</note>
+        </q>
+        <q id="xiaoma-cns_p030_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p030_q2" license="CC-BY-NC-4.0">
+          <stem>动物联欢会是怎样的活动？</stem>
+          <o>模拟动物、由同学扮演动物参加</o>
+          <o>到动物园参观</o>
+          <o>到仓库给动物分类</o>
+          <o>给全校动物量身高</o>
+          <note>这是一次模拟动物的联欢会，同学扮演动物参加。</note>
+        </q>
+        <q id="xiaoma-cns_p030_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p030_q3" license="CC-BY-NC-4.0">
+          <stem>参加这次联欢会时，同学最应该做的是什么？</stem>
+          <o>把动物按水里或陆地上分类</o>
+          <o>扮演一种动物去参加联欢会</o>
+          <o>给动物量体重</o>
+          <o>给植物浇水</o>
+          <note>任务是扮演一种动物参加联欢会。</note>
+        </q>
+        <q id="xiaoma-cns_p030_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p030_q4" license="CC-BY-NC-4.0">
+          <stem>小明准备参加模拟动物联欢会，哪种做法符合这次活动的任务？</stem>
+          <o>只按生活环境把动物卡片分类</o>
+          <o>只按身上有没有毛给动物分类</o>
+          <o>选择一种动物并扮演它去参加</o>
+          <o>不去参加，改去做别的调查</o>
+          <note>已见课文写明，每名同学扮演一种动物去参加动物联欢会。</note>
+        </q>
+      </topic>
+      <topic id="T-f4f904f2f754e6" name="它们吃什么" qcount="4">
+        <q id="xiaoma-cns_p028_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p028_q1" license="CC-BY-NC-4.0">
+          <stem>兔子最喜欢吃什么？</stem>
+          <o>小鱼</o>
+          <o>青草和萝卜</o>
+          <o>肉骨头</o>
+          <o>沙子</o>
+          <note>兔子吃植物。</note>
+        </q>
+        <q id="xiaoma-cns_p028_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p028_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物主要吃别的动物？</stem>
+          <o>牛</o>
+          <o>羊</o>
+          <o>老虎</o>
+          <o>兔子</o>
+          <note>老虎吃其他动物。</note>
+        </q>
+        <q id="xiaoma-cns_p028_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p028_q3" license="CC-BY-NC-4.0">
+          <stem>鸡既吃米粒，又吃小虫，它属于哪一类？</stem>
+          <o>只吃植物</o>
+          <o>只吃动物</o>
+          <o>什么都不吃</o>
+          <o>植物和动物都吃</o>
+          <note>米是植物，虫是动物，鸡两样都吃。</note>
+        </q>
+        <q id="xiaoma-cns_p028_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p028_q4" license="CC-BY-NC-4.0">
+          <stem>一种动物的牙齿又尖又锋利，它最可能吃什么？</stem>
+          <o>其他动物的肉</o>
+          <o>树叶</o>
+          <o>青草</o>
+          <o>种子</o>
+          <note>尖利的牙齿适合撕咬肉。</note>
+        </q>
+      </topic>
+      <topic id="T-50baf7904ee36a" name="我们周围的动物" qcount="4">
+        <q id="xiaoma-cns_p024_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p024_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪一个是动物？</stem>
+          <o>小草</o>
+          <o>蚂蚁</o>
+          <o>石头</o>
+          <o>白云</o>
+          <note>蚂蚁会动、会吃东西，是动物。</note>
+        </q>
+        <q id="xiaoma-cns_p024_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p024_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是所有动物都需要的？</stem>
+          <o>衣服和鞋子</o>
+          <o>电和网络</o>
+          <o>食物和水</o>
+          <o>书本</o>
+          <note>动物要吃东西、喝水才能活下去。</note>
+        </q>
+        <q id="xiaoma-cns_p024_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p024_q3" license="CC-BY-NC-4.0">
+          <stem>哪一种动物生活在水里？</stem>
+          <o>小猫</o>
+          <o>麻雀</o>
+          <o>蜗牛</o>
+          <o>金鱼</o>
+          <note>金鱼用鳃在水中呼吸。</note>
+        </q>
+        <q id="xiaoma-cns_p024_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p024_q4" license="CC-BY-NC-4.0">
+          <stem>「玩具小狗会叫会走，所以它是动物」，这句话为什么不对？</stem>
+          <o>玩具不会吃东西、不会长大，没有生命</o>
+          <o>它的毛不够多</o>
+          <o>它太小了</o>
+          <o>它不会说话</o>
+          <note>动物有生命，会吃食物、会生长，玩具没有这些特征。</note>
+        </q>
+      </topic>
+      <topic id="T-6f48ce0b9370ae" name="水中的动物" qcount="4">
+        <q id="xiaoma-cns_p027_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p027_q1" license="CC-BY-NC-4.0">
+          <stem>鱼在水里用什么呼吸？</stem>
+          <o>鳃</o>
+          <o>鼻子</o>
+          <o>肺</o>
+          <o>嘴巴里的牙</o>
+          <note>鱼用鳃从水里获得氧气。</note>
+        </q>
+        <q id="xiaoma-cns_p027_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p027_q2" license="CC-BY-NC-4.0">
+          <stem>鱼靠什么在水中游动？</stem>
+          <o>翅膀</o>
+          <o>鳍和尾巴</o>
+          <o>四条腿</o>
+          <o>触角</o>
+          <note>鱼摆动尾巴和鳍游动。</note>
+        </q>
+        <q id="xiaoma-cns_p027_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p027_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物不是生活在水里的？</stem>
+          <o>金鱼</o>
+          <o>虾</o>
+          <o>兔子</o>
+          <o>螃蟹</o>
+          <note>兔子生活在陆地上。</note>
+        </q>
+        <q id="xiaoma-cns_p027_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p027_q4" license="CC-BY-NC-4.0">
+          <stem>把鱼长时间捞出水面放在岸上，会怎样？</stem>
+          <o>会长出腿</o>
+          <o>会更活泼</o>
+          <o>会变成青蛙</o>
+          <o>无法呼吸，会死亡</o>
+          <note>鱼的鳃只能在水中呼吸。</note>
+        </q>
+      </topic>
+      <topic id="T-d1f6b540f4e67a" name="给蜗牛建个「家」" qcount="4">
+        <q id="xiaoma-cns_p026_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p026_q1" license="CC-BY-NC-4.0">
+          <stem>给蜗牛建家，盒子里应该放什么？</stem>
+          <o>干沙子和石头</o>
+          <o>一杯热水</o>
+          <o>塑料玩具</o>
+          <o>湿润的泥土和新鲜菜叶</o>
+          <note>蜗牛喜欢潮湿，吃菜叶。</note>
+        </q>
+        <q id="xiaoma-cns_p026_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p026_q2" license="CC-BY-NC-4.0">
+          <stem>蜗牛喜欢什么样的环境？</stem>
+          <o>阴暗潮湿</o>
+          <o>干燥炎热</o>
+          <o>阳光暴晒</o>
+          <o>冰冷结冰</o>
+          <note>蜗牛怕干、怕晒，喜欢阴暗潮湿的地方。</note>
+        </q>
+        <q id="xiaoma-cns_p026_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p026_q3" license="CC-BY-NC-4.0">
+          <stem>蜗牛的饲养盒为什么要留小孔？</stem>
+          <o>让蜗牛跑出来</o>
+          <o>让空气进去</o>
+          <o>让光线更亮</o>
+          <o>为了好看</o>
+          <note>蜗牛需要呼吸空气。</note>
+        </q>
+        <q id="xiaoma-cns_p026_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p026_q4" license="CC-BY-NC-4.0">
+          <stem>连续晴天，盒中的蜗牛都缩进壳里不出来，可能缺少什么？</stem>
+          <o>阳光</o>
+          <o>玩具</o>
+          <o>水分</o>
+          <o>石头</o>
+          <note>环境太干，蜗牛会缩进壳里，应给泥土喷点水。</note>
+        </q>
+      </topic>
+      <topic id="T-146356878e8f72" name="观察一种动物" qcount="4">
+        <q id="xiaoma-cns_p025_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p025_q1" license="CC-BY-NC-4.0">
+          <stem>蜗牛背上硬硬的是什么？</stem>
+          <o>翅膀</o>
+          <o>鳞片</o>
+          <o>壳</o>
+          <o>羽毛</o>
+          <note>蜗牛背着一个螺旋形的壳。</note>
+        </q>
+        <q id="xiaoma-cns_p025_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p025_q2" license="CC-BY-NC-4.0">
+          <stem>观察蜗牛时，可以用什么工具看清细节？</stem>
+          <o>温度计</o>
+          <o>尺子</o>
+          <o>锤子</o>
+          <o>放大镜</o>
+          <note>放大镜能把小东西放大。</note>
+        </q>
+        <q id="xiaoma-cns_p025_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p025_q3" license="CC-BY-NC-4.0">
+          <stem>蜗牛的触角有什么作用？</stem>
+          <o>帮助它感知周围</o>
+          <o>帮助它飞</o>
+          <o>用来吃东西</o>
+          <o>用来走路</o>
+          <note>蜗牛用触角感知周围环境，长触角顶端有眼。</note>
+        </q>
+        <q id="xiaoma-cns_p025_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p025_q4" license="CC-BY-NC-4.0">
+          <stem>蜗牛爬过的玻璃上留下一条亮亮的痕迹，这是什么？</stem>
+          <o>它掉的毛</o>
+          <o>它分泌的黏液</o>
+          <o>雨水</o>
+          <o>它的壳碎了</o>
+          <note>蜗牛分泌黏液帮助爬行。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+</bank>

@@ -1,0 +1,1349 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bank format="1" subject="science" grade="3" textbook="多来源综合题库">
+  <book term="up" title="三年级上册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-13fe39003dcce5" name="天气预报与天气的影响" qcount="4">
+        <q id="xiaoma-cns_p066_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p066_q1" license="CC-BY-NC-4.0">
+          <stem>天气预报里，一朵云下面画着雨点的符号表示什么？</stem>
+          <o>晴</o>
+          <o>雪</o>
+          <o>大风</o>
+          <o>雨</o>
+          <note>云和雨点表示有雨。</note>
+        </q>
+        <q id="xiaoma-cns_p066_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p066_q2" license="CC-BY-NC-4.0">
+          <stem>天气预报说今天最低 18℃、最高 26℃，一天的温差是多少？</stem>
+          <o>8℃</o>
+          <o>44℃</o>
+          <o>18℃</o>
+          <o>26℃</o>
+          <note>26 − 18 = 8。</note>
+        </q>
+        <q id="xiaoma-cns_p066_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p066_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种天气对出行最危险？</stem>
+          <o>晴朗无风</o>
+          <o>大雾、暴雨或冰冻</o>
+          <o>多云</o>
+          <o>微风</o>
+          <note>大雾、暴雨、冰冻会影响视线和路面安全。</note>
+        </q>
+        <q id="xiaoma-cns_p066_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p066_q4" license="CC-BY-NC-4.0">
+          <stem>连续多日干旱、不下雨，农民最担心什么？</stem>
+          <o>衣服晒不干</o>
+          <o>河水泛滥</o>
+          <o>庄稼缺水长不好</o>
+          <o>积雪太厚</o>
+          <note>干旱会让农作物缺水。</note>
+        </q>
+      </topic>
+      <topic id="T-575d1bfdf8b048" name="我们关心天气" qcount="4">
+        <q id="xiaoma-cns_p061_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p061_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是在描述天气？</stem>
+          <o>今天星期三</o>
+          <o>今天要考试</o>
+          <o>今天多云，有小雨</o>
+          <o>今天穿新鞋</o>
+          <note>天气指一段时间内的阴晴、冷热、风雨等。</note>
+        </q>
+        <q id="xiaoma-cns_p061_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p061_q2" license="CC-BY-NC-4.0">
+          <stem>描述天气通常不包括下面哪一项？</stem>
+          <o>气温</o>
+          <o>降水量</o>
+          <o>风向和风力</o>
+          <o>空气的颜色</o>
+          <note>天气要素有气温、降水、风、云量等。</note>
+        </q>
+        <q id="xiaoma-cns_p061_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p061_q3" license="CC-BY-NC-4.0">
+          <stem>天气预报说明天有大雨，下面哪个安排合适？</stem>
+          <o>带雨具，把户外活动改到室内</o>
+          <o>去河边野炊</o>
+          <o>晾晒被子</o>
+          <o>穿凉鞋去爬山</o>
+          <note>根据天气调整活动，保证安全。</note>
+        </q>
+        <q id="xiaoma-cns_p061_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p061_q4" license="CC-BY-NC-4.0">
+          <stem>「天气」和「气候」的区别是？</stem>
+          <o>两个完全一样</o>
+          <o>天气是短时间的情况，气候是多年的总体特点</o>
+          <o>天气是一年的，气候是一天的</o>
+          <o>气候只说风</o>
+          <note>天气变化快，气候是长期规律。</note>
+        </q>
+      </topic>
+      <topic id="T-4ab10f6302db70" name="测量气温" qcount="4">
+        <q id="xiaoma-cns_p063_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p063_q1" license="CC-BY-NC-4.0">
+          <stem>测量气温时，气温计应放在哪里？</stem>
+          <o>室外阴凉通风的地方</o>
+          <o>阳光直射处</o>
+          <o>暖气片旁</o>
+          <o>手心里</o>
+          <note>阳光直晒或靠近热源都会让读数偏高。</note>
+        </q>
+        <q id="xiaoma-cns_p063_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p063_q2" license="CC-BY-NC-4.0">
+          <stem>测气温时，气温计应离地面大约多高？</stem>
+          <o>贴着地面</o>
+          <o>约 1.5 米</o>
+          <o>约 10 米</o>
+          <o>约 5 厘米</o>
+          <note>规定在离地约 1.5 米处测量。</note>
+        </q>
+        <q id="xiaoma-cns_p063_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p063_q3" license="CC-BY-NC-4.0">
+          <stem>一天中，气温通常在什么时候最高？</stem>
+          <o>清晨 6 点</o>
+          <o>午夜</o>
+          <o>下午 2 点左右</o>
+          <o>晚上 10 点</o>
+          <note>一天最高气温常出现在午后 2 点左右。</note>
+        </q>
+        <q id="xiaoma-cns_p063_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p063_q4" license="CC-BY-NC-4.0">
+          <stem>为什么测气温时不能用手捏住气温计的玻璃泡？</stem>
+          <o>会弄脏</o>
+          <o>会捏碎手</o>
+          <o>玻璃泡会变色</o>
+          <o>手的温度会让读数变高</o>
+          <note>手的热量会传给玻璃泡。</note>
+        </q>
+      </topic>
+      <topic id="T-7b316b618269fc" name="测量降水量" qcount="4">
+        <q id="xiaoma-cns_p064_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p064_q1" license="CC-BY-NC-4.0">
+          <stem>测量降水量用什么工具？</stem>
+          <o>气温计</o>
+          <o>雨量器</o>
+          <o>风向标</o>
+          <o>放大镜</o>
+          <note>雨量器收集并量出雨水的深度。</note>
+        </q>
+        <q id="xiaoma-cns_p064_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p064_q2" license="CC-BY-NC-4.0">
+          <stem>降水量常用什么单位？</stem>
+          <o>千克</o>
+          <o>摄氏度</o>
+          <o>毫米</o>
+          <o>秒</o>
+          <note>降水量用雨水深度表示，单位是毫米。</note>
+        </q>
+        <q id="xiaoma-cns_p064_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p064_q3" license="CC-BY-NC-4.0">
+          <stem>自制雨量器为什么要用上下一样粗的直筒容器？</stem>
+          <o>更好看</o>
+          <o>更便宜</o>
+          <o>装得更多</o>
+          <o>这样量出的水深才准确</o>
+          <note>直筒容器的水深能直接代表降水量。</note>
+        </q>
+        <q id="xiaoma-cns_p064_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p064_q4" license="CC-BY-NC-4.0">
+          <stem>雨量器里的水深 24 小时内是 30 毫米，降水量是多少？</stem>
+          <o>30 毫米</o>
+          <o>3 毫米</o>
+          <o>30 厘米</o>
+          <o>300 毫米</o>
+          <note>雨量器里的水深就是降水量。</note>
+        </q>
+      </topic>
+      <topic id="T-32beb67ae77bb5" name="观察云" qcount="4">
+        <q id="xiaoma-cns_p069_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p069_q1" license="CC-BY-NC-4.0">
+          <stem>天空中云量很少，一般是什么天气？</stem>
+          <o>阴天</o>
+          <o>雨天</o>
+          <o>晴天</o>
+          <o>雪天</o>
+          <note>云量少是晴天。</note>
+        </q>
+        <q id="xiaoma-cns_p069_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p069_q2" license="CC-BY-NC-4.0">
+          <stem>天空几乎都被云遮住，一般是什么天气？</stem>
+          <o>晴天</o>
+          <o>大晴天</o>
+          <o>多云转晴</o>
+          <o>阴天</o>
+          <note>云量很多、几乎布满天空是阴天。</note>
+        </q>
+        <q id="xiaoma-cns_p069_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p069_q3" license="CC-BY-NC-4.0">
+          <stem>又黑又厚的乌云出现时，常常预示着什么？</stem>
+          <o>可能要下雨</o>
+          <o>马上出太阳</o>
+          <o>气温会升高很多</o>
+          <o>天会马上放晴</o>
+          <note>厚厚的乌云常常带来降雨。</note>
+        </q>
+        <q id="xiaoma-cns_p069_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p069_q4" license="CC-BY-NC-4.0">
+          <stem>观察云时，下面哪一项是要注意的安全事项？</stem>
+          <o>必须脱掉眼镜</o>
+          <o>不能直视太阳</o>
+          <o>只能在夜里观察</o>
+          <o>必须用手遮住全部天空</o>
+          <note>观察云时，不能直视太阳。</note>
+        </q>
+      </topic>
+      <topic id="T-e7749e395af8be" name="观测风" qcount="4">
+        <q id="xiaoma-cns_p065_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p065_q1" license="CC-BY-NC-4.0">
+          <stem>风向标的箭头指向哪里？</stem>
+          <o>风吹去的方向</o>
+          <o>太阳的方向</o>
+          <o>风吹来的方向</o>
+          <o>随便哪里</o>
+          <note>风向标箭头指着风的来向。</note>
+        </q>
+        <q id="xiaoma-cns_p065_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p065_q2" license="CC-BY-NC-4.0">
+          <stem>从北方吹来的风叫什么风？</stem>
+          <o>南风</o>
+          <o>东风</o>
+          <o>西风</o>
+          <o>北风</o>
+          <note>风向按风的来向命名。</note>
+        </q>
+        <q id="xiaoma-cns_p065_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p065_q3" license="CC-BY-NC-4.0">
+          <stem>树叶和小树枝不停地摇动，旗子展开，说明风怎样？</stem>
+          <o>风力较小到中等</o>
+          <o>没有风</o>
+          <o>是台风</o>
+          <o>风非常猛烈，能拔树</o>
+          <note>根据树叶、旗子等的动静可以估计风力。</note>
+        </q>
+        <q id="xiaoma-cns_p065_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p065_q4" license="CC-BY-NC-4.0">
+          <stem>风向标箭头指向东方，这时刮的是什么风？</stem>
+          <o>西风</o>
+          <o>东风</o>
+          <o>南风</o>
+          <o>北风</o>
+          <note>箭头指向风的来向，指东就是东风。</note>
+        </q>
+      </topic>
+      <topic id="T-debb6446ffeb97" name="认识气温计" qcount="4">
+        <q id="xiaoma-cns_p062_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p062_q1" license="CC-BY-NC-4.0">
+          <stem>气温计的单位「℃」读作什么？</stem>
+          <o>厘米</o>
+          <o>克</o>
+          <o>秒</o>
+          <o>摄氏度</o>
+          <note>℃ 是摄氏度。</note>
+        </q>
+        <q id="xiaoma-cns_p062_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p062_q2" license="CC-BY-NC-4.0">
+          <stem>读气温计时，视线应该怎样？</stem>
+          <o>与液柱顶端相平</o>
+          <o>从上往下斜着看</o>
+          <o>从下往上斜着看</o>
+          <o>闭上一只眼随便看</o>
+          <note>视线和液柱顶端相平，读数才准。</note>
+        </q>
+        <q id="xiaoma-cns_p062_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p062_q3" license="CC-BY-NC-4.0">
+          <stem>如图，气温计液柱顶端正对着 20 上面第 3 小格（每小格 1℃），读数是多少？</stem>
+          <img src="img/e8b43c60bf66f6466230.svg" />
+          <o>20℃</o>
+          <o>23℃</o>
+          <o>17℃</o>
+          <o>32℃</o>
+          <note>20 往上 3 格，是 23℃。</note>
+        </q>
+        <q id="xiaoma-cns_p062_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p062_q4" license="CC-BY-NC-4.0">
+          <stem>如图，气温计液柱停在 0 下面第 5 小格（每格 1℃），应该怎么读？</stem>
+          <img src="img/f624494f5200bbc33125.svg" />
+          <o>5 摄氏度</o>
+          <o>零上 5 摄氏度</o>
+          <o>零下 5 摄氏度</o>
+          <o>50 摄氏度</o>
+          <note>0 以下的温度读作零下，记作 −5℃。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-f2721b1ba2b1b2" name="冰熔化了" qcount="4">
+        <q id="xiaoma-cns_p072_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p072_q1" license="CC-BY-NC-4.0">
+          <stem>冰变成水的过程叫什么？</stem>
+          <o>凝固</o>
+          <o>熔化</o>
+          <o>蒸发</o>
+          <o>凝结</o>
+          <note>固态变液态叫熔化。</note>
+        </q>
+        <q id="xiaoma-cns_p072_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p072_q2" license="CC-BY-NC-4.0">
+          <stem>要让冰块化得更快，可以怎么做？</stem>
+          <o>放进冰箱冷冻室</o>
+          <o>用棉被包起来</o>
+          <o>放在温暖的地方</o>
+          <o>放在阴凉处盖好</o>
+          <note>温度越高，冰熔化越快。</note>
+        </q>
+        <q id="xiaoma-cns_p072_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p072_q3" license="CC-BY-NC-4.0">
+          <stem>冰块熔化成水后，质量会怎样？</stem>
+          <o>变大</o>
+          <o>变小</o>
+          <o>变成零</o>
+          <o>不变</o>
+          <note>状态变了，物质的多少不变。</note>
+        </q>
+        <q id="xiaoma-cns_p072_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p072_q4" license="CC-BY-NC-4.0">
+          <stem>冰棍用棉被包住，比不包时化得更快还是更慢？</stem>
+          <o>更慢</o>
+          <o>更快</o>
+          <o>一样</o>
+          <o>立刻化掉</o>
+          <note>棉被能阻挡外界的热传进来。</note>
+        </q>
+      </topic>
+      <topic id="T-84e44c7e862d3b" name="加快溶解" qcount="4">
+        <q id="xiaoma-cns_p074_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p074_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种方法能让糖溶解得更快？</stem>
+          <o>盖上盖子</o>
+          <o>放进冰箱</o>
+          <o>静静不动</o>
+          <o>用勺子搅拌</o>
+          <note>搅拌能加快溶解。</note>
+        </q>
+        <q id="xiaoma-cns_p074_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p074_q2" license="CC-BY-NC-4.0">
+          <stem>冰糖块和白砂糖，哪个在水里溶解得快？</stem>
+          <o>白砂糖</o>
+          <o>冰糖块</o>
+          <o>一样快</o>
+          <o>都不溶解</o>
+          <note>颗粒小，接触水的面积大，溶解快。</note>
+        </q>
+        <q id="xiaoma-cns_p074_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p074_q3" license="CC-BY-NC-4.0">
+          <stem>一杯热水和一杯冷水里各放一块方糖，哪个先溶解完？</stem>
+          <o>冷水里的</o>
+          <o>热水里的</o>
+          <o>同时</o>
+          <o>都不会</o>
+          <note>温度高溶解快。</note>
+        </q>
+        <q id="xiaoma-cns_p074_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p074_q4" license="CC-BY-NC-4.0">
+          <stem>研究「温度对溶解快慢的影响」，下面哪个设计公平？</stem>
+          <o>一杯搅拌一杯不搅拌</o>
+          <o>糖不一样大</o>
+          <o>糖一样、水量一样、都不搅拌，只是水温不同</o>
+          <o>水量不同</o>
+          <note>只改变水温，其他条件相同。</note>
+        </q>
+      </topic>
+      <topic id="T-3f69c85e952c82" name="水到哪里去了" qcount="4">
+        <q id="xiaoma-cns_p067_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p067_q1" license="CC-BY-NC-4.0">
+          <stem>湿衣服晾干后，水到哪里去了？</stem>
+          <o>变成水蒸气跑到空气中</o>
+          <o>被衣服吃掉了</o>
+          <o>流到地下</o>
+          <o>变成冰</o>
+          <note>水蒸发成看不见的水蒸气。</note>
+        </q>
+        <q id="xiaoma-cns_p067_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p067_q2" license="CC-BY-NC-4.0">
+          <stem>水蒸气是什么状态的水？</stem>
+          <o>固态</o>
+          <o>气态</o>
+          <o>液态</o>
+          <o>粉末</o>
+          <note>水蒸气是气体。</note>
+        </q>
+        <q id="xiaoma-cns_p067_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p067_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种情况湿衣服干得最快？</stem>
+          <o>阴天，叠起来放</o>
+          <o>放在箱子里</o>
+          <o>晴天有风，把衣服展开晾</o>
+          <o>晚上放在屋里不展开</o>
+          <note>温度高、有风、展开晾，蒸发最快。</note>
+        </q>
+        <q id="xiaoma-cns_p067_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p067_q4" license="CC-BY-NC-4.0">
+          <stem>地上洒了两摊一样多的水，一摊扫开成大片，一摊不动，哪摊先干？</stem>
+          <o>不动的那摊</o>
+          <o>一样快</o>
+          <o>都不会干</o>
+          <o>扫开成大片的那摊</o>
+          <note>表面积越大，蒸发越快。</note>
+        </q>
+      </topic>
+      <topic id="T-441a866248a8fb" name="水沸腾了" qcount="4">
+        <q id="xiaoma-cns_p070_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p070_q1" license="CC-BY-NC-4.0">
+          <stem>在通常情况下，水沸腾时的温度约是多少？</stem>
+          <o>0℃</o>
+          <o>50℃</o>
+          <o>37℃</o>
+          <o>100℃</o>
+          <note>标准大气压下水的沸点是 100℃。</note>
+        </q>
+        <q id="xiaoma-cns_p070_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p070_q2" license="CC-BY-NC-4.0">
+          <stem>水沸腾时会出现什么现象？</stem>
+          <o>大量气泡上升到水面破裂</o>
+          <o>水变成冰</o>
+          <o>水变红</o>
+          <o>什么都不发生</o>
+          <note>沸腾时内部大量产生气泡。</note>
+        </q>
+        <q id="xiaoma-cns_p070_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p070_q3" license="CC-BY-NC-4.0">
+          <stem>水沸腾后继续加热，温度会怎样？</stem>
+          <o>一直升高</o>
+          <o>保持不变</o>
+          <o>迅速下降</o>
+          <o>变成 0℃</o>
+          <note>沸腾时继续吸热，但温度保持不变。</note>
+        </q>
+        <q id="xiaoma-cns_p070_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p070_q4" license="CC-BY-NC-4.0">
+          <stem>壶嘴冒出的「白气」是什么？</stem>
+          <o>水蒸气本身</o>
+          <o>烟</o>
+          <o>水蒸气遇冷凝结成的小水滴</o>
+          <o>空气</o>
+          <note>水蒸气看不见，白气是凝结成的小水滴。</note>
+        </q>
+      </topic>
+      <topic id="T-05f11b8d56f5c2" name="水珠从哪里来" qcount="4">
+        <q id="xiaoma-cns_p068_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p068_q1" license="CC-BY-NC-4.0">
+          <stem>从冰箱拿出的冷饮瓶外壁出现小水珠，水珠从哪里来？</stem>
+          <o>瓶里的饮料渗出来</o>
+          <o>空气中的水蒸气遇冷凝结</o>
+          <o>从天上掉下来</o>
+          <o>瓶子自己出汗</o>
+          <note>空气中的水蒸气遇到冷的瓶壁变成小水珠。</note>
+        </q>
+        <q id="xiaoma-cns_p068_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p068_q2" license="CC-BY-NC-4.0">
+          <stem>水蒸气变成水的过程叫什么？</stem>
+          <o>蒸发</o>
+          <o>沸腾</o>
+          <o>凝结</o>
+          <o>溶解</o>
+          <note>气态变液态叫凝结。</note>
+        </q>
+        <q id="xiaoma-cns_p068_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p068_q3" license="CC-BY-NC-4.0">
+          <stem>冬天，教室窗户玻璃的哪一面会出现小水珠？</stem>
+          <o>外面</o>
+          <o>两面都没有</o>
+          <o>只有窗框上</o>
+          <o>里面（室内一侧）</o>
+          <note>室内暖湿的水蒸气遇到冷玻璃凝结在内侧。</note>
+        </q>
+        <q id="xiaoma-cns_p068_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p068_q4" license="CC-BY-NC-4.0">
+          <stem>清晨草叶上的露珠是怎样形成的？</stem>
+          <o>夜里空气中的水蒸气遇冷凝结</o>
+          <o>是下雨留下的</o>
+          <o>是草喝不下吐出来的</o>
+          <o>是冰化的</o>
+          <note>夜晚气温降低，水蒸气凝结成露。</note>
+        </q>
+      </topic>
+      <topic id="T-adf7f818e38293" name="水结冰了" qcount="4">
+        <q id="xiaoma-cns_p071_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p071_q1" license="CC-BY-NC-4.0">
+          <stem>水在多少摄氏度开始结冰？</stem>
+          <o>0℃</o>
+          <o>100℃</o>
+          <o>10℃</o>
+          <o>37℃</o>
+          <note>水的凝固点是 0℃。</note>
+        </q>
+        <q id="xiaoma-cns_p071_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p071_q2" license="CC-BY-NC-4.0">
+          <stem>水结成冰，是从什么状态变成什么状态？</stem>
+          <o>从固态变成液态</o>
+          <o>从液态变成固态</o>
+          <o>从液态变成气态</o>
+          <o>从气态变成液态</o>
+          <note>冰是固态的水。</note>
+        </q>
+        <q id="xiaoma-cns_p071_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p071_q3" license="CC-BY-NC-4.0">
+          <stem>装满水的玻璃瓶放进冷冻室，可能发生什么？</stem>
+          <o>瓶子变大</o>
+          <o>水变少</o>
+          <o>水结冰后体积变大，把瓶子撑破</o>
+          <o>什么都不会发生</o>
+          <note>水结冰体积膨胀。</note>
+        </q>
+        <q id="xiaoma-cns_p071_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p071_q4" license="CC-BY-NC-4.0">
+          <stem>冬天户外的水管为什么要包上保暖材料？</stem>
+          <o>让水更凉</o>
+          <o>为了好看</o>
+          <o>让水流得更快</o>
+          <o>防止管里的水结冰把水管冻裂</o>
+          <note>结冰膨胀会胀裂水管。</note>
+        </q>
+      </topic>
+      <topic id="T-7aba40f83fac1b" name="水能溶解多少物质" qcount="4">
+        <q id="xiaoma-cns_p073_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p073_q1" license="CC-BY-NC-4.0">
+          <stem>在一杯水里不停加盐并搅拌，最后会怎样？</stem>
+          <o>盐永远能溶解</o>
+          <o>水变成盐</o>
+          <o>盐溶解不了，沉在杯底</o>
+          <o>水全没了</o>
+          <note>一定量的水溶解盐的量是有限的。</note>
+        </q>
+        <q id="xiaoma-cns_p073_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p073_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种物质能溶解在水中？</stem>
+          <o>沙子</o>
+          <o>面粉</o>
+          <o>石子</o>
+          <o>食盐</o>
+          <note>食盐能溶于水。</note>
+        </q>
+        <q id="xiaoma-cns_p073_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p073_q3" license="CC-BY-NC-4.0">
+          <stem>比较盐和小苏打谁在水中溶解得多，水量应该怎样？</stem>
+          <o>两杯水一样多</o>
+          <o>一杯多一杯少</o>
+          <o>随便</o>
+          <o>一杯冷一杯热</o>
+          <note>只改变要研究的条件，其他保持相同。</note>
+        </q>
+        <q id="xiaoma-cns_p073_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p073_q4" license="CC-BY-NC-4.0">
+          <stem>50 毫升水大约能溶解 18 克盐，那么 100 毫升同温度的水大约能溶解多少？</stem>
+          <o>约 18 克</o>
+          <o>约 36 克</o>
+          <o>约 9 克</o>
+          <o>约 100 克</o>
+          <note>水量加倍，能溶解的盐大约也加倍。</note>
+        </q>
+      </topic>
+      <topic id="T-04dabe2c116f9a" name="用水分离" qcount="4">
+        <q id="xiaoma-cns_p075_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p075_q1" license="CC-BY-NC-4.0">
+          <stem>把沙子和盐的混合物分开，第一步应该做什么？</stem>
+          <o>倒入水中让盐溶解</o>
+          <o>用磁铁吸</o>
+          <o>用手挑</o>
+          <o>放进冰箱</o>
+          <note>盐溶于水，沙子不溶，先溶解。</note>
+        </q>
+        <q id="xiaoma-cns_p075_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p075_q2" license="CC-BY-NC-4.0">
+          <stem>用滤纸把沙子从盐水里分出来，这叫什么方法？</stem>
+          <o>蒸发</o>
+          <o>过滤</o>
+          <o>沉淀</o>
+          <o>熔化</o>
+          <note>过滤能把不溶的固体和液体分开。</note>
+        </q>
+        <q id="xiaoma-cns_p075_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p075_q3" license="CC-BY-NC-4.0">
+          <stem>把过滤后的盐水加热，水蒸发掉后剩下什么？</stem>
+          <o>沙子</o>
+          <o>什么也没有</o>
+          <o>盐</o>
+          <o>糖</o>
+          <note>蒸发掉水，盐留了下来。</note>
+        </q>
+        <q id="xiaoma-cns_p075_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p075_q4" license="CC-BY-NC-4.0">
+          <stem>铁屑、沙子混在一起，最简单的分离方法是？</stem>
+          <o>加水溶解</o>
+          <o>加热蒸发</o>
+          <o>用筛子</o>
+          <o>用磁铁吸出铁屑</o>
+          <note>磁铁能吸铁，不能吸沙子。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-d4daefa14a48b1" name="各种各样的运动" qcount="4">
+        <q id="xiaoma-cns_p077_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p077_q1" license="CC-BY-NC-4.0">
+          <stem>电风扇叶片的运动方式是什么？</stem>
+          <o>摆动</o>
+          <o>滚动</o>
+          <o>转动</o>
+          <o>振动</o>
+          <note>叶片绕中心转动。</note>
+        </q>
+        <q id="xiaoma-cns_p077_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p077_q2" license="CC-BY-NC-4.0">
+          <stem>秋千来回荡的运动方式是什么？</stem>
+          <o>转动</o>
+          <o>直线运动</o>
+          <o>滚动</o>
+          <o>摆动</o>
+          <note>秋千在一定范围内来回摆动。</note>
+        </q>
+        <q id="xiaoma-cns_p077_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p077_q3" license="CC-BY-NC-4.0">
+          <stem>拨动吉他琴弦，琴弦快速来回颤动，这是什么运动？</stem>
+          <o>振动</o>
+          <o>转动</o>
+          <o>滚动</o>
+          <o>移动</o>
+          <note>琴弦快速来回颤动叫振动。</note>
+        </q>
+        <q id="xiaoma-cns_p077_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p077_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种运动是滚动？</stem>
+          <o>钟摆来回摆</o>
+          <o>足球在草地上向前滚</o>
+          <o>电梯上下升降</o>
+          <o>门绕门轴转开</o>
+          <note>球边转边向前，是滚动。</note>
+        </q>
+      </topic>
+      <topic id="T-78d5db16c606f9" name="比较运动的快慢" qcount="4">
+        <q id="xiaoma-cns_p079_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p079_q1" license="CC-BY-NC-4.0">
+          <stem>跑 50 米，小明用 9 秒，小红用 10 秒，谁跑得快？</stem>
+          <o>小明</o>
+          <o>小红</o>
+          <o>一样快</o>
+          <o>无法比较</o>
+          <note>距离相同，用时少的快。</note>
+        </q>
+        <q id="xiaoma-cns_p079_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p079_q2" license="CC-BY-NC-4.0">
+          <stem>都跑 1 分钟，甲跑了 200 米，乙跑了 180 米，谁快？</stem>
+          <o>乙</o>
+          <o>甲</o>
+          <o>一样快</o>
+          <o>无法比较</o>
+          <note>时间相同，跑得远的快。</note>
+        </q>
+        <q id="xiaoma-cns_p079_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p079_q3" license="CC-BY-NC-4.0">
+          <stem>比较两辆玩具车谁快，下面哪种方法不公平？</stem>
+          <o>同一跑道比用时</o>
+          <o>同样时间比距离</o>
+          <o>让两辆车在不同长度的跑道上各跑一次，只比时间</o>
+          <o>同时出发看谁先到终点</o>
+          <note>距离不同又只比时间，无法判断快慢。</note>
+        </q>
+        <q id="xiaoma-cns_p079_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p079_q4" license="CC-BY-NC-4.0">
+          <stem>汽车 2 小时行驶 120 千米，自行车 1 小时骑行 15 千米，谁快？</stem>
+          <o>自行车</o>
+          <o>一样快</o>
+          <o>无法比较</o>
+          <o>汽车</o>
+          <note>汽车每小时 60 千米，比自行车每小时 15 千米快。</note>
+        </q>
+      </topic>
+      <topic id="T-cd7d6d27044894" name="直线运动和曲线运动" qcount="4">
+        <q id="xiaoma-cns_p078_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p078_q1" license="CC-BY-NC-4.0">
+          <stem>从高处自由落下的苹果，运动路线是怎样的？</stem>
+          <o>曲线</o>
+          <o>圆圈</o>
+          <o>波浪线</o>
+          <o>直线</o>
+          <note>苹果竖直下落，是直线运动。</note>
+        </q>
+        <q id="xiaoma-cns_p078_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p078_q2" license="CC-BY-NC-4.0">
+          <stem>投出去的篮球在空中的路线是怎样的？</stem>
+          <o>曲线</o>
+          <o>直线</o>
+          <o>折线</o>
+          <o>不动</o>
+          <note>篮球沿弧线飞行，是曲线运动。</note>
+        </q>
+        <q id="xiaoma-cns_p078_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p078_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一种是直线运动？</stem>
+          <o>转动的摩天轮座舱</o>
+          <o>电梯竖直上升</o>
+          <o>荡秋千</o>
+          <o>扔出去的纸飞机</o>
+          <note>电梯沿直线上下。</note>
+        </q>
+        <q id="xiaoma-cns_p078_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p078_q4" license="CC-BY-NC-4.0">
+          <stem>物体做曲线运动的路线，和直线运动最大的区别是什么？</stem>
+          <o>速度一定更快</o>
+          <o>一定是圆形</o>
+          <o>运动方向在不断改变</o>
+          <o>一定在空中</o>
+          <note>曲线运动方向时刻变化。</note>
+        </q>
+      </topic>
+      <topic id="T-92fa010d752014" name="设计和测试「过山车」" qcount="4">
+        <q id="xiaoma-cns_p081_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p081_q1" license="CC-BY-NC-4.0">
+          <stem>纸过山车里的小钢珠，开始时要放在哪里才能跑完全程？</stem>
+          <o>轨道最低处</o>
+          <o>轨道中间的坑里</o>
+          <o>轨道最高处</o>
+          <o>轨道外面</o>
+          <note>起点最高，小球才有足够能量。</note>
+        </q>
+        <q id="xiaoma-cns_p081_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p081_q2" license="CC-BY-NC-4.0">
+          <stem>小钢珠总是在半路的小坡前停下，可以怎么改？</stem>
+          <o>把起点降低</o>
+          <o>把小坡加高</o>
+          <o>换成更大的纸</o>
+          <o>提高起点或降低后面的坡</o>
+          <note>起点要比后面的坡高，小球才能越过。</note>
+        </q>
+        <q id="xiaoma-cns_p081_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p081_q3" license="CC-BY-NC-4.0">
+          <stem>测试过山车时，为什么要每次从同一位置放小球、测几次？</stem>
+          <o>让测试结果更可靠</o>
+          <o>为了好玩</o>
+          <o>节省时间</o>
+          <o>没有原因</o>
+          <note>条件相同、重复测试，结果更可靠。</note>
+        </q>
+        <q id="xiaoma-cns_p081_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p081_q4" license="CC-BY-NC-4.0">
+          <stem>小球在弯道处总是飞出轨道，最合适的改进是？</stem>
+          <o>把弯道拆掉换成坑</o>
+          <o>把弯道外侧的边做高一些</o>
+          <o>让小球更快</o>
+          <o>把轨道涂成红色</o>
+          <note>加高外侧挡边，小球就不容易冲出去。</note>
+        </q>
+      </topic>
+      <topic id="T-7a9e3388076622" name="运动和位置" qcount="4">
+        <q id="xiaoma-cns_p076_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p076_q1" license="CC-BY-NC-4.0">
+          <stem>描述一个物体的位置，需要先选定什么？</stem>
+          <o>颜色</o>
+          <o>参照物</o>
+          <o>重量</o>
+          <o>名字</o>
+          <note>位置是相对参照物来说的。</note>
+        </q>
+        <q id="xiaoma-cns_p076_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p076_q2" license="CC-BY-NC-4.0">
+          <stem>小明在教室中间，小红在小明东边 2 米，这句话里参照物是谁？</stem>
+          <o>小红</o>
+          <o>教室门</o>
+          <o>小明</o>
+          <o>黑板</o>
+          <note>以小明为参照描述小红的位置。</note>
+        </q>
+        <q id="xiaoma-cns_p076_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p076_q3" license="CC-BY-NC-4.0">
+          <stem>坐在行驶的汽车里，以座椅为参照物，乘客是怎样的？</stem>
+          <o>运动的</o>
+          <o>向后跑的</o>
+          <o>无法判断</o>
+          <o>静止的</o>
+          <note>乘客和座椅之间位置不变，是静止的。</note>
+        </q>
+        <q id="xiaoma-cns_p076_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p076_q4" license="CC-BY-NC-4.0">
+          <stem>站在路边看行驶的火车，以路边的树为参照物，火车是怎样的？</stem>
+          <o>运动的</o>
+          <o>静止的</o>
+          <o>忽快忽慢的</o>
+          <o>无法判断</o>
+          <note>火车相对于树的位置在改变。</note>
+        </q>
+      </topic>
+      <topic id="T-68504d45344838" name="运动和能量" qcount="4">
+        <q id="xiaoma-cns_p080_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p080_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪个物体具有运动的能量？</stem>
+          <o>静放在桌上的书</o>
+          <o>滚动的皮球</o>
+          <o>停着的自行车</o>
+          <o>放着的石头</o>
+          <note>运动的物体具有能量。</note>
+        </q>
+        <q id="xiaoma-cns_p080_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p080_q2" license="CC-BY-NC-4.0">
+          <stem>飞快行驶的汽车很难立刻停下，说明什么？</stem>
+          <o>汽车没有能量</o>
+          <o>汽车很轻</o>
+          <o>运动的汽车具有能量</o>
+          <o>路面太平</o>
+          <note>速度越大，物体的运动能量越大。</note>
+        </q>
+        <q id="xiaoma-cns_p080_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p080_q3" license="CC-BY-NC-4.0">
+          <stem>从高处滚下的小球越滚越快，是什么能量增加了？</stem>
+          <o>电能</o>
+          <o>声能</o>
+          <o>光能</o>
+          <o>运动的能量</o>
+          <note>高处的能量转化为运动的能量。</note>
+        </q>
+        <q id="xiaoma-cns_p080_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p080_q4" license="CC-BY-NC-4.0">
+          <stem>同样的小车从斜坡更高的位置放下，冲得更远，原因是什么？</stem>
+          <o>从高处下来获得的运动能量更多</o>
+          <o>小车变轻了</o>
+          <o>斜坡变短了</o>
+          <o>小车颜色不同</o>
+          <note>位置越高，转化成的运动能量越多。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+  <book term="down" title="三年级下册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-8c23a1453989f6" name="利用磁铁辨别方向" qcount="4">
+        <q id="xiaoma-cns_p084_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p084_q1" license="CC-BY-NC-4.0">
+          <stem>把磁铁悬挂起来自由转动，静止时 N 极指向哪里？</stem>
+          <o>南方</o>
+          <o>北方</o>
+          <o>东方</o>
+          <o>西方</o>
+          <note>N 极指北。</note>
+        </q>
+        <q id="xiaoma-cns_p084_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p084_q2" license="CC-BY-NC-4.0">
+          <stem>自由转动的磁铁静止时 S 极指向哪里？</stem>
+          <o>北方</o>
+          <o>东方</o>
+          <o>南方</o>
+          <o>西方</o>
+          <note>S 极指南。</note>
+        </q>
+        <q id="xiaoma-cns_p084_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p084_q3" license="CC-BY-NC-4.0">
+          <stem>磁铁能指南北，是因为什么？</stem>
+          <o>太阳在吸它</o>
+          <o>风在吹它</o>
+          <o>磁铁会看方向</o>
+          <o>地球本身就像一块大磁铁</o>
+          <note>地球有磁场，使磁铁指南北。</note>
+        </q>
+        <q id="xiaoma-cns_p084_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p084_q4" license="CC-BY-NC-4.0">
+          <stem>让一块磁铁漂在水面的塑料盘上，它转了几下停下了，此时它的一端指向哪里？</stem>
+          <o>南或北</o>
+          <o>一定指东</o>
+          <o>一定指西</o>
+          <o>随便停</o>
+          <note>漂浮的磁铁能自由转动，静止后会指南北。</note>
+        </q>
+      </topic>
+      <topic id="T-4f6d62aac070fe" name="利用自然物辨别方向" qcount="4">
+        <q id="xiaoma-cns_p083_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p083_q1" license="CC-BY-NC-4.0">
+          <stem>夜晚可以借助哪颗星找到北方？</stem>
+          <o>北极星</o>
+          <o>太阳</o>
+          <o>金星</o>
+          <o>月亮</o>
+          <note>北极星几乎总在北方天空。</note>
+        </q>
+        <q id="xiaoma-cns_p083_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p083_q2" license="CC-BY-NC-4.0">
+          <stem>在北半球，一棵孤立的大树哪一侧的枝叶通常更茂盛？</stem>
+          <o>北侧</o>
+          <o>南侧</o>
+          <o>东侧</o>
+          <o>西侧</o>
+          <note>南侧阳光更充足，枝叶更茂盛。</note>
+        </q>
+        <q id="xiaoma-cns_p083_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p083_q3" license="CC-BY-NC-4.0">
+          <stem>冬天下雪后，房屋哪一侧的积雪化得慢？</stem>
+          <o>南侧</o>
+          <o>东侧</o>
+          <o>北侧</o>
+          <o>每侧一样</o>
+          <note>北侧晒不到太阳，雪化得慢。</note>
+        </q>
+        <q id="xiaoma-cns_p083_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p083_q4" license="CC-BY-NC-4.0">
+          <stem>找到北极星后，面向它，你的右手边是哪个方向？</stem>
+          <o>西</o>
+          <o>南</o>
+          <o>北</o>
+          <o>东</o>
+          <note>面向北方时，右边是东，左边是西。</note>
+        </q>
+      </topic>
+      <topic id="T-c2f15572b623c2" name="制作和使用指南针" qcount="4">
+        <q id="xiaoma-cns_p086_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p086_q1" license="CC-BY-NC-4.0">
+          <stem>用磁铁的一端沿同一方向摩擦钢针多次，钢针会怎样？</stem>
+          <o>变成铜</o>
+          <o>变长</o>
+          <o>变成塑料</o>
+          <o>被磁化，有了磁性</o>
+          <note>钢针被磁化后能吸引铁屑。</note>
+        </q>
+        <q id="xiaoma-cns_p086_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p086_q2" license="CC-BY-NC-4.0">
+          <stem>指南针里能指示方向的部件是什么？</stem>
+          <o>磁针</o>
+          <o>玻璃罩</o>
+          <o>刻度盘</o>
+          <o>外壳</o>
+          <note>磁针能指南北。</note>
+        </q>
+        <q id="xiaoma-cns_p086_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p086_q3" license="CC-BY-NC-4.0">
+          <stem>用指南针辨认方向时，指南针不能靠近什么？</stem>
+          <o>木头桌子</o>
+          <o>铁制品或磁铁</o>
+          <o>纸张</o>
+          <o>塑料尺</o>
+          <note>铁和磁铁会干扰磁针。</note>
+        </q>
+        <q id="xiaoma-cns_p086_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p086_q4" license="CC-BY-NC-4.0">
+          <stem>「寻宝」游戏说宝藏在出发点北偏东方向，你先要怎样用指南针？</stem>
+          <o>拿着指南针随便转</o>
+          <o>把指南针放在铁栏杆上</o>
+          <o>放平指南针，让磁针 N 端对准刻度盘的「北」，再找方向</o>
+          <o>倒拿指南针</o>
+          <note>先定好北，再按要求找方向。</note>
+        </q>
+      </topic>
+      <topic id="T-bfd2761f724839" name="根据太阳辨别方向" qcount="4">
+        <q id="xiaoma-cns_p082_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p082_q1" license="CC-BY-NC-4.0">
+          <stem>早上面对太阳，你的前面是哪个方向？</stem>
+          <o>西</o>
+          <o>南</o>
+          <o>北</o>
+          <o>东</o>
+          <note>早晨太阳在东方。</note>
+        </q>
+        <q id="xiaoma-cns_p082_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p082_q2" license="CC-BY-NC-4.0">
+          <stem>早上面向太阳时，背后是哪个方向？</stem>
+          <o>西</o>
+          <o>东</o>
+          <o>南</o>
+          <o>北</o>
+          <note>东的对面是西。</note>
+        </q>
+        <q id="xiaoma-cns_p082_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p082_q3" license="CC-BY-NC-4.0">
+          <stem>在我国，中午太阳大约在哪个方向？</stem>
+          <o>北方</o>
+          <o>南方</o>
+          <o>正头顶</o>
+          <o>东方</o>
+          <note>我国大部分地区中午太阳在南方天空。</note>
+        </q>
+        <q id="xiaoma-cns_p082_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p082_q4" license="CC-BY-NC-4.0">
+          <stem>如图，早上面对太阳站着，左手边是哪个方向？</stem>
+          <img src="img/f90753b56220ff37fb99.svg" />
+          <o>南</o>
+          <o>西</o>
+          <o>北</o>
+          <o>东</o>
+          <note>面向东方时，左边是北，右边是南。</note>
+        </q>
+      </topic>
+      <topic id="T-9199774e3145e3" name="磁极与方向" qcount="4">
+        <q id="xiaoma-cns_p085_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p085_q1" license="CC-BY-NC-4.0">
+          <stem>两块磁铁的 S 极互相靠近，会怎样？</stem>
+          <o>互相吸引</o>
+          <o>粘在一起</o>
+          <o>互相排斥</o>
+          <o>没有任何反应</o>
+          <note>同极相斥。</note>
+        </q>
+        <q id="xiaoma-cns_p085_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p085_q2" license="CC-BY-NC-4.0">
+          <stem>磁铁的 N 极和另一块磁铁的 S 极靠近会怎样？</stem>
+          <o>互相排斥</o>
+          <o>没有反应</o>
+          <o>都失去磁性</o>
+          <o>互相吸引</o>
+          <note>异极相吸。</note>
+        </q>
+        <q id="xiaoma-cns_p085_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p085_q3" license="CC-BY-NC-4.0">
+          <stem>一枚小磁针靠近条形磁铁的 N 极时，磁针哪一端会转向条形磁铁？</stem>
+          <o>S 极</o>
+          <o>N 极</o>
+          <o>两端同时</o>
+          <o>不会转</o>
+          <note>异极相吸，磁针的 S 极被吸过去。</note>
+        </q>
+        <q id="xiaoma-cns_p085_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p085_q4" license="CC-BY-NC-4.0">
+          <stem>磁铁的 N 极指向地理北方，说明地球的地理北极附近是地磁的什么极？</stem>
+          <o>N 极</o>
+          <o>S 极</o>
+          <o>没有磁极</o>
+          <o>无法判断</o>
+          <note>异极相吸，所以地理北极附近是地磁 S 极。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-2088fa535255a0" name="不同种类的动物" qcount="4">
+        <q id="xiaoma-cns_p087_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p087_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物身体里有脊椎骨？</stem>
+          <o>鲫鱼</o>
+          <o>蚯蚓</o>
+          <o>蜗牛</o>
+          <o>蝴蝶</o>
+          <note>鱼有脊椎；蚯蚓、蜗牛、蝴蝶没有。</note>
+        </q>
+        <q id="xiaoma-cns_p087_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p087_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物是哺乳动物？</stem>
+          <o>鲨鱼</o>
+          <o>鲸</o>
+          <o>海龟</o>
+          <o>企鹅</o>
+          <note>鲸胎生、哺乳，属于哺乳动物。</note>
+        </q>
+        <q id="xiaoma-cns_p087_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p087_q3" license="CC-BY-NC-4.0">
+          <stem>身上有羽毛、卵生、大多会飞的动物是哪一类？</stem>
+          <o>鱼类</o>
+          <o>昆虫</o>
+          <o>鸟类</o>
+          <o>哺乳类</o>
+          <note>羽毛是鸟类的特征。</note>
+        </q>
+        <q id="xiaoma-cns_p087_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p087_q4" license="CC-BY-NC-4.0">
+          <stem>蝙蝠会飞，为什么不是鸟类？</stem>
+          <o>它不会飞</o>
+          <o>它太小</o>
+          <o>它喜欢晚上活动</o>
+          <o>它胎生、用乳汁哺育幼崽，是哺乳动物</o>
+          <note>分类要看主要特征，不是看会不会飞。</note>
+        </q>
+      </topic>
+      <topic id="T-5a57dcec4bb26e" name="动物的生命周期" qcount="4">
+        <q id="xiaoma-cns_p092_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p092_q1" license="CC-BY-NC-4.0">
+          <stem>动物的生命周期一般包括哪些阶段？</stem>
+          <o>只有出生</o>
+          <o>出生、生长发育、繁殖、死亡</o>
+          <o>只有长大</o>
+          <o>只会繁殖</o>
+          <note>所有动物都要经历这些阶段。</note>
+        </q>
+        <q id="xiaoma-cns_p092_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p092_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物的寿命最短？</stem>
+          <o>大象</o>
+          <o>乌龟</o>
+          <o>家蚕</o>
+          <o>人</o>
+          <note>家蚕一生只有大约两个月。</note>
+        </q>
+        <q id="xiaoma-cns_p092_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p092_q3" license="CC-BY-NC-4.0">
+          <stem>青蛙的一生是怎样的顺序？</stem>
+          <o>蝌蚪→卵→成蛙→幼蛙</o>
+          <o>卵→成蛙→蝌蚪</o>
+          <o>成蛙→卵→幼蛙→蝌蚪</o>
+          <o>卵→蝌蚪→幼蛙→成蛙</o>
+          <note>青蛙从卵孵出蝌蚪，再长成青蛙。</note>
+        </q>
+        <q id="xiaoma-cns_p092_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p092_q4" license="CC-BY-NC-4.0">
+          <stem>为什么说繁殖是生命周期中最重要的环节之一？</stem>
+          <o>没有繁殖，物种就会消失</o>
+          <o>繁殖让动物长寿</o>
+          <o>繁殖让动物变大</o>
+          <o>繁殖后动物不会死</o>
+          <note>个体会死亡，繁殖让生命一代代延续。</note>
+        </q>
+      </topic>
+      <topic id="T-a45341e9f559c7" name="动物的繁殖" qcount="4">
+        <q id="xiaoma-cns_p088_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p088_q1" license="CC-BY-NC-4.0">
+          <stem>鸡的繁殖方式是什么？</stem>
+          <o>胎生</o>
+          <o>卵生</o>
+          <o>分裂</o>
+          <o>发芽</o>
+          <note>鸡下蛋，孵出小鸡，是卵生。</note>
+        </q>
+        <q id="xiaoma-cns_p088_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p088_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物是胎生的？</stem>
+          <o>青蛙</o>
+          <o>蝴蝶</o>
+          <o>狗</o>
+          <o>鸭子</o>
+          <note>狗直接生出小狗，是胎生。</note>
+        </q>
+        <q id="xiaoma-cns_p088_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p088_q3" license="CC-BY-NC-4.0">
+          <stem>动物繁殖后代有什么意义？</stem>
+          <o>让动物变小</o>
+          <o>只是为了好玩</o>
+          <o>让动物不吃东西</o>
+          <o>让这种动物一代代延续下去</o>
+          <note>繁殖使物种得以延续。</note>
+        </q>
+        <q id="xiaoma-cns_p088_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p088_q4" license="CC-BY-NC-4.0">
+          <stem>鸭嘴兽会下蛋，又用乳汁喂养幼崽，它的繁殖方式属于哪一种？</stem>
+          <o>卵生</o>
+          <o>胎生</o>
+          <o>分裂生殖</o>
+          <o>无法繁殖</o>
+          <note>鸭嘴兽产卵孵化，所以是卵生，但它也哺乳。</note>
+        </q>
+      </topic>
+      <topic id="T-e8ae635ca9240d" name="幼蚕的生长" qcount="4">
+        <q id="xiaoma-cns_p090_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p090_q1" license="CC-BY-NC-4.0">
+          <stem>幼蚕长大要经过什么过程？</stem>
+          <o>开花</o>
+          <o>结果</o>
+          <o>冬眠</o>
+          <o>蜕皮</o>
+          <note>幼蚕要蜕几次皮才能长大。</note>
+        </q>
+        <q id="xiaoma-cns_p090_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p090_q2" license="CC-BY-NC-4.0">
+          <stem>幼蚕一般蜕几次皮后开始吐丝结茧？</stem>
+          <o>4 次</o>
+          <o>1 次</o>
+          <o>10 次</o>
+          <o>不蜕皮</o>
+          <note>家蚕幼虫一般蜕 4 次皮。</note>
+        </q>
+        <q id="xiaoma-cns_p090_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p090_q3" license="CC-BY-NC-4.0">
+          <stem>喂养幼蚕时，桑叶应该怎样？</stem>
+          <o>湿淋淋的</o>
+          <o>干净、没有水珠</o>
+          <o>放了很多天发黄的</o>
+          <o>洒上农药的</o>
+          <note>湿叶、坏叶会让蚕生病。</note>
+        </q>
+        <q id="xiaoma-cns_p090_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p090_q4" license="CC-BY-NC-4.0">
+          <stem>连续测量一条蚕的体长：第 1 天 1 厘米，第 7 天 3 厘米，第 14 天 6 厘米。这说明什么？</stem>
+          <o>蚕在变小</o>
+          <o>蚕不会长</o>
+          <o>蚕在不断长大</o>
+          <o>测量错了</o>
+          <note>体长逐渐增加，说明蚕在生长。</note>
+        </q>
+      </topic>
+      <topic id="T-9f7b48d461f187" name="蚕的一生" qcount="4">
+        <q id="xiaoma-cns_p089_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p089_q1" license="CC-BY-NC-4.0">
+          <stem>蚕宝宝是从什么里孵出来的？</stem>
+          <o>蛹</o>
+          <o>茧壳外面的叶子</o>
+          <o>蚕卵</o>
+          <o>土里</o>
+          <note>蚕的一生从卵开始。</note>
+        </q>
+        <q id="xiaoma-cns_p089_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p089_q2" license="CC-BY-NC-4.0">
+          <stem>蚕最喜欢吃什么？</stem>
+          <o>青菜</o>
+          <o>米饭</o>
+          <o>树皮</o>
+          <o>桑叶</o>
+          <note>家蚕吃桑叶。</note>
+        </q>
+        <q id="xiaoma-cns_p089_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p089_q3" license="CC-BY-NC-4.0">
+          <stem>蚕吐丝结茧后，在茧里变成了什么？</stem>
+          <o>蛹</o>
+          <o>卵</o>
+          <o>蚂蚁</o>
+          <o>蝴蝶</o>
+          <note>蚕在茧中化蛹。</note>
+        </q>
+        <q id="xiaoma-cns_p089_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p089_q4" license="CC-BY-NC-4.0">
+          <stem>蚕的一生按顺序经过哪几个阶段？</stem>
+          <o>卵→蛹→幼虫→成虫</o>
+          <o>卵→幼虫→蛹→成虫</o>
+          <o>幼虫→卵→成虫→蛹</o>
+          <o>蛹→卵→幼虫→成虫</o>
+          <note>蚕是完全变态发育。</note>
+        </q>
+      </topic>
+      <topic id="T-855f0b2d456d45" name="蚕蛾与昆虫的一生" qcount="4">
+        <q id="xiaoma-cns_p091_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p091_q1" license="CC-BY-NC-4.0">
+          <stem>从茧里钻出来的是什么？</stem>
+          <o>蚕蛾</o>
+          <o>蚕卵</o>
+          <o>蝴蝶</o>
+          <o>蜜蜂</o>
+          <note>蛹羽化成蚕蛾，从茧里钻出。</note>
+        </q>
+        <q id="xiaoma-cns_p091_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p091_q2" license="CC-BY-NC-4.0">
+          <stem>蚕蛾有几对翅、几条腿？</stem>
+          <o>一对翅，四条腿</o>
+          <o>两对翅，六条腿</o>
+          <o>没有翅，八条腿</o>
+          <o>三对翅，十条腿</o>
+          <note>蚕蛾是昆虫，有两对翅、三对足。</note>
+        </q>
+        <q id="xiaoma-cns_p091_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p091_q3" license="CC-BY-NC-4.0">
+          <stem>蝗虫的一生经过卵、若虫、成虫，没有蛹期，它属于什么发育？</stem>
+          <o>完全变态</o>
+          <o>不发育</o>
+          <o>不完全变态</o>
+          <o>胎生</o>
+          <note>没有蛹期的叫不完全变态。</note>
+        </q>
+        <q id="xiaoma-cns_p091_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p091_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种昆虫和蚕一样，要经过蛹期？</stem>
+          <o>蝗虫</o>
+          <o>蟋蟀</o>
+          <o>蟑螂</o>
+          <o>蝴蝶</o>
+          <note>蝴蝶是完全变态发育。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-ad6e1753ac7d7b" name="一天中影子的变化" qcount="4">
+        <q id="xiaoma-cns_p097_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p097_q1" license="CC-BY-NC-4.0">
+          <stem>早上太阳在东方，物体的影子朝向哪里？</stem>
+          <o>东方</o>
+          <o>南方</o>
+          <o>西方</o>
+          <o>上方</o>
+          <note>影子在背光的一侧。</note>
+        </q>
+        <q id="xiaoma-cns_p097_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p097_q2" license="CC-BY-NC-4.0">
+          <stem>一天中，物体的影子什么时候最短？</stem>
+          <o>早上</o>
+          <o>傍晚</o>
+          <o>半夜</o>
+          <o>中午</o>
+          <note>中午太阳最高，影子最短。</note>
+        </q>
+        <q id="xiaoma-cns_p097_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p097_q3" license="CC-BY-NC-4.0">
+          <stem>从早到晚，影子长度怎样变化？</stem>
+          <o>长→短→长</o>
+          <o>短→长→短</o>
+          <o>一直变长</o>
+          <o>一直不变</o>
+          <note>太阳由低到高再到低，影子由长变短再变长。</note>
+        </q>
+        <q id="xiaoma-cns_p097_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p097_q4" license="CC-BY-NC-4.0">
+          <stem>如图，下午 4 点太阳在西边天空，一根竖直木棍的影子朝向哪个方向？</stem>
+          <img src="img/ec6a61397dea17c4a099.svg" />
+          <o>偏西方</o>
+          <o>偏东方</o>
+          <o>正南</o>
+          <o>没有影子</o>
+          <note>下午太阳在西边，影子朝东边。</note>
+        </q>
+      </topic>
+      <topic id="T-657c0967f43996" name="制作地球科普海报" qcount="4">
+        <q id="xiaoma-cns_p099_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p099_q1" license="CC-BY-NC-4.0">
+          <stem>制作科普海报，首先要做什么？</stem>
+          <o>收集准确的资料</o>
+          <o>随便画</o>
+          <o>抄同学的</o>
+          <o>只放图片不写字</o>
+          <note>科普作品要以准确资料为基础。</note>
+        </q>
+        <q id="xiaoma-cns_p099_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p099_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一句适合写在地球科普海报上？</stem>
+          <o>地球是平的</o>
+          <o>地球表面约 71% 被海洋覆盖</o>
+          <o>地球是太阳系最大的行星</o>
+          <o>地球上到处都是淡水</o>
+          <note>其他三句都是错的。</note>
+        </q>
+        <q id="xiaoma-cns_p099_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p099_q3" license="CC-BY-NC-4.0">
+          <stem>海报上的数据和图片应该注意什么？</stem>
+          <o>越夸张越好</o>
+          <o>可以编造</o>
+          <o>写明来源，确保正确</o>
+          <o>不需要检查</o>
+          <note>科学信息要真实可查。</note>
+        </q>
+        <q id="xiaoma-cns_p099_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p099_q4" license="CC-BY-NC-4.0">
+          <stem>要让同学一眼看懂地球和月球大小的不同，最好的表达方式是？</stem>
+          <o>只写一大段文字</o>
+          <o>画成一样大</o>
+          <o>不画</o>
+          <o>按比例画出地球和月球</o>
+          <note>按比例画图更直观。</note>
+        </q>
+      </topic>
+      <topic id="T-a95c184b746015" name="发光发热的太阳" qcount="4">
+        <q id="xiaoma-cns_p096_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p096_q1" license="CC-BY-NC-4.0">
+          <stem>太阳是一颗什么星？</stem>
+          <o>行星</o>
+          <o>恒星</o>
+          <o>卫星</o>
+          <o>彗星</o>
+          <note>太阳自己能发光发热，是恒星。</note>
+        </q>
+        <q id="xiaoma-cns_p096_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p096_q2" license="CC-BY-NC-4.0">
+          <stem>太阳给地球带来了什么？</stem>
+          <o>雨和雪</o>
+          <o>空气和水</o>
+          <o>光和热</o>
+          <o>石头</o>
+          <note>太阳为地球提供光和热。</note>
+        </q>
+        <q id="xiaoma-cns_p096_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p096_q3" license="CC-BY-NC-4.0">
+          <stem>观察太阳时，正确的方法是？</stem>
+          <o>用肉眼一直盯着看</o>
+          <o>用望远镜直接看</o>
+          <o>用普通墨镜盯着看</o>
+          <o>用专用的滤光镜，绝不用眼直视</o>
+          <note>直视太阳会严重伤害眼睛。</note>
+        </q>
+        <q id="xiaoma-cns_p096_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p096_q4" license="CC-BY-NC-4.0">
+          <stem>如果没有太阳，地球上会怎样？</stem>
+          <o>又黑又冷，绝大部分生命无法生存</o>
+          <o>变得更热</o>
+          <o>植物长得更好</o>
+          <o>什么都不会变</o>
+          <note>太阳是地球上光和热的主要来源。</note>
+        </q>
+      </topic>
+      <topic id="T-d7c79762ee54d4" name="地球是我们的家园" qcount="4">
+        <q id="xiaoma-cns_p093_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p093_q1" license="CC-BY-NC-4.0">
+          <stem>地球是什么形状的？</stem>
+          <o>正方体</o>
+          <o>平面</o>
+          <o>近似球体</o>
+          <o>圆柱</o>
+          <note>地球是一个近似的球体。</note>
+        </q>
+        <q id="xiaoma-cns_p093_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p093_q2" license="CC-BY-NC-4.0">
+          <stem>船从远处驶来，人们先看到桅杆顶，再看到船身，说明什么？</stem>
+          <o>船在往上浮</o>
+          <o>人的眼睛不好</o>
+          <o>海面是平的</o>
+          <o>地球表面是弯曲的</o>
+          <note>地球表面弯曲，远处的船身被挡住。</note>
+        </q>
+        <q id="xiaoma-cns_p093_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p093_q3" license="CC-BY-NC-4.0">
+          <stem>地球上有生命存在，主要是因为有什么条件？</stem>
+          <o>适宜的温度、液态水和空气</o>
+          <o>很多石头</o>
+          <o>很多沙子</o>
+          <o>很亮的灯</o>
+          <note>这些条件是生命生存的基础。</note>
+        </q>
+        <q id="xiaoma-cns_p093_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p093_q4" license="CC-BY-NC-4.0">
+          <stem>为什么说「只有一个地球」？</stem>
+          <o>地球很小</o>
+          <o>目前没有发现另一个适合人类居住的星球</o>
+          <o>地球不会动</o>
+          <o>宇宙里只有一颗星</o>
+          <note>人类目前只能在地球上生活，要好好爱护它。</note>
+        </q>
+      </topic>
+      <topic id="T-605da128d65e69" name="地球的「兄弟姐妹」" qcount="4">
+        <q id="xiaoma-cns_p098_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p098_q1" license="CC-BY-NC-4.0">
+          <stem>太阳系有几颗行星？</stem>
+          <o>9 颗</o>
+          <o>5 颗</o>
+          <o>12 颗</o>
+          <o>8 颗</o>
+          <note>太阳系有八颗行星。</note>
+        </q>
+        <q id="xiaoma-cns_p098_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p098_q2" license="CC-BY-NC-4.0">
+          <stem>离太阳最近的行星是哪一颗？</stem>
+          <o>水星</o>
+          <o>地球</o>
+          <o>木星</o>
+          <o>海王星</o>
+          <note>按离太阳由近到远：水、金、地、火、木、土、天王、海王。</note>
+        </q>
+        <q id="xiaoma-cns_p098_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p098_q3" license="CC-BY-NC-4.0">
+          <stem>太阳系中最大的行星是哪一颗？</stem>
+          <o>地球</o>
+          <o>木星</o>
+          <o>火星</o>
+          <o>水星</o>
+          <note>木星是太阳系最大的行星。</note>
+        </q>
+        <q id="xiaoma-cns_p098_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p098_q4" license="CC-BY-NC-4.0">
+          <stem>地球是离太阳第几近的行星？</stem>
+          <o>第一</o>
+          <o>第二</o>
+          <o>第三</o>
+          <o>第五</o>
+          <note>水星、金星之后就是地球。</note>
+        </q>
+      </topic>
+      <topic id="T-03a6df2902b68b" name="地球的卫星——月球" qcount="4">
+        <q id="xiaoma-cns_p095_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p095_q1" license="CC-BY-NC-4.0">
+          <stem>月球是地球的什么？</stem>
+          <o>卫星</o>
+          <o>行星</o>
+          <o>恒星</o>
+          <o>彗星</o>
+          <note>月球绕地球转，是地球的卫星。</note>
+        </q>
+        <q id="xiaoma-cns_p095_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p095_q2" license="CC-BY-NC-4.0">
+          <stem>月球表面一个个圆形的坑叫什么？</stem>
+          <o>火山湖</o>
+          <o>环形山（撞击坑）</o>
+          <o>大海</o>
+          <o>河谷</o>
+          <note>月球表面有很多环形山。</note>
+        </q>
+        <q id="xiaoma-cns_p095_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p095_q3" license="CC-BY-NC-4.0">
+          <stem>月球上有没有空气？</stem>
+          <o>和地球一样多</o>
+          <o>比地球还多</o>
+          <o>几乎没有</o>
+          <o>只有氧气</o>
+          <note>月球几乎没有大气。</note>
+        </q>
+        <q id="xiaoma-cns_p095_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p095_q4" license="CC-BY-NC-4.0">
+          <stem>用小石子从高处丢进面粉盘里，模拟的是什么？</stem>
+          <o>下雨</o>
+          <o>火山喷发</o>
+          <o>地震</o>
+          <o>陨石撞击形成环形山</o>
+          <note>这个实验模拟环形山的形成。</note>
+        </q>
+      </topic>
+      <topic id="T-94a4dedd2d95eb" name="水的星球" qcount="4">
+        <q id="xiaoma-cns_p094_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p094_q1" license="CC-BY-NC-4.0">
+          <stem>从太空看地球，主要是什么颜色？</stem>
+          <o>红色</o>
+          <o>黄色</o>
+          <o>黑色</o>
+          <o>蓝色</o>
+          <note>地球表面大部分是海洋，看起来是蓝色的。</note>
+        </q>
+        <q id="xiaoma-cns_p094_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p094_q2" license="CC-BY-NC-4.0">
+          <stem>地球表面海洋约占多少？</stem>
+          <o>约 71%</o>
+          <o>约 10%</o>
+          <o>约 30%</o>
+          <o>约 99%</o>
+          <note>海洋约占地球表面积的 71%。</note>
+        </q>
+        <q id="xiaoma-cns_p094_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p094_q3" license="CC-BY-NC-4.0">
+          <stem>地球上的水大部分是什么水？</stem>
+          <o>河水</o>
+          <o>海水（咸水）</o>
+          <o>湖里的淡水</o>
+          <o>自来水</o>
+          <note>约 97% 是海水，淡水很少。</note>
+        </q>
+        <q id="xiaoma-cns_p094_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p094_q4" license="CC-BY-NC-4.0">
+          <stem>既然地球上水很多，为什么还要节约用水？</stem>
+          <o>水太便宜</o>
+          <o>节约没有用</o>
+          <o>人能直接利用的淡水非常少</o>
+          <o>海水可以直接喝</o>
+          <note>大部分是咸水，可用淡水很有限。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+</bank>

@@ -1,0 +1,1928 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bank format="1" subject="science" grade="6" textbook="多来源综合题库">
+  <book term="up" title="六年级上册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-64b55bb761dea0" name="制订健康生活计划" qcount="4">
+        <q id="xiaoma-cns_p190_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p190_q1" license="CC-BY-NC-4.0">
+          <stem>一份合理的健康生活计划应该包括哪些方面？</stem>
+          <o>只有饮食</o>
+          <o>只有玩游戏</o>
+          <o>只有学习</o>
+          <o>饮食、运动、睡眠和情绪</o>
+          <note>健康生活要全面考虑。</note>
+        </q>
+        <q id="xiaoma-cns_p190_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p190_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种早餐搭配更合理？</stem>
+          <o>牛奶、鸡蛋、全麦面包和水果</o>
+          <o>只喝一杯可乐</o>
+          <o>只吃一包薯片</o>
+          <o>不吃早餐</o>
+          <note>早餐要包含谷物、蛋白质和果蔬。</note>
+        </q>
+        <q id="xiaoma-cns_p190_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p190_q3" license="CC-BY-NC-4.0">
+          <stem>每天坚持多长时间的体育锻炼比较合适？</stem>
+          <o>5 分钟</o>
+          <o>约 1 小时</o>
+          <o>不需要</o>
+          <o>5 小时以上</o>
+          <note>建议每天进行约 1 小时中等强度运动。</note>
+        </q>
+        <q id="xiaoma-cns_p190_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p190_q4" license="CC-BY-NC-4.0">
+          <stem>执行计划一段时间后，发现总是做不到，应该怎么做？</stem>
+          <o>彻底放弃</o>
+          <o>装作做到了</o>
+          <o>分析原因，调整成更可行的计划</o>
+          <o>让别人代做</o>
+          <note>计划要根据实际情况不断改进。</note>
+        </q>
+      </topic>
+      <topic id="T-2e9566e44e0701" name="生长发育的信息" qcount="4">
+        <q id="xiaoma-cns_p186_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p186_q1" license="CC-BY-NC-4.0">
+          <stem>人的一生中，身高增长特别快的两个时期是？</stem>
+          <o>老年期和中年期</o>
+          <o>只有婴儿期</o>
+          <o>只有成年期</o>
+          <o>婴幼儿期和青春期</o>
+          <note>这两个时期生长最迅速。</note>
+        </q>
+        <q id="xiaoma-cns_p186_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p186_q2" license="CC-BY-NC-4.0">
+          <stem>进入青春期，身体会出现什么变化？</stem>
+          <o>身高体重迅速增加</o>
+          <o>身高停止增长</o>
+          <o>体重一直下降</o>
+          <o>完全没有变化</o>
+          <note>青春期是生长发育的关键期。</note>
+        </q>
+        <q id="xiaoma-cns_p186_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p186_q3" license="CC-BY-NC-4.0">
+          <stem>每个人进入青春期的时间是否一样？</stem>
+          <o>完全一样</o>
+          <o>不一样，有早有晚</o>
+          <o>都在 10 岁整</o>
+          <o>都在 18 岁</o>
+          <note>个体差异是正常的。</note>
+        </q>
+        <q id="xiaoma-cns_p186_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p186_q4" license="CC-BY-NC-4.0">
+          <stem>青春期出现烦恼时，比较好的做法是？</stem>
+          <o>一直憋在心里</o>
+          <o>沉迷游戏</o>
+          <o>和父母、老师或信任的人交流</o>
+          <o>不睡觉</o>
+          <note>积极沟通有助于健康成长。</note>
+        </q>
+      </topic>
+      <topic id="T-d1dcd7477fd9ba" name="睡眠要充足" qcount="4">
+        <q id="xiaoma-cns_p189_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p189_q1" license="CC-BY-NC-4.0">
+          <stem>小学生每天的睡眠时间建议大约是多少？</stem>
+          <o>约 4 小时</o>
+          <o>约 6 小时</o>
+          <o>约 10 小时</o>
+          <o>约 15 小时</o>
+          <note>小学生每天应睡约 10 小时。</note>
+        </q>
+        <q id="xiaoma-cns_p189_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p189_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法有助于入睡？</stem>
+          <o>睡前玩激烈游戏</o>
+          <o>睡前喝浓茶</o>
+          <o>开着强光</o>
+          <o>睡前不看手机等电子屏幕</o>
+          <note>电子屏幕的光会影响入睡。</note>
+        </q>
+        <q id="xiaoma-cns_p189_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p189_q3" license="CC-BY-NC-4.0">
+          <stem>长期睡眠不足，最可能出现什么情况？</stem>
+          <o>注意力下降，影响生长和学习</o>
+          <o>长得更高</o>
+          <o>成绩更好</o>
+          <o>精神更足</o>
+          <note>充足睡眠有利于生长发育和记忆。</note>
+        </q>
+        <q id="xiaoma-cns_p189_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p189_q4" license="CC-BY-NC-4.0">
+          <stem>为了让睡眠更充足，下面哪种做法更合适？</stem>
+          <o>经常熬夜赶作业</o>
+          <o>尽量按时睡觉，保证每天睡够</o>
+          <o>周末通宵再白天补觉</o>
+          <o>困了才想起睡觉</o>
+          <note>规律、充足的睡眠有利于身体健康。</note>
+        </q>
+      </topic>
+      <topic id="T-c498a059385413" name="管理我们的情绪" qcount="4">
+        <q id="xiaoma-cns_p243_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p243_q1" license="CC-BY-NC-4.0">
+          <stem>生气时，下面哪种做法比较合适？</stem>
+          <o>深呼吸、暂时离开，冷静后再说</o>
+          <o>摔东西</o>
+          <o>骂人</o>
+          <o>打人</o>
+          <note>学会调节情绪。</note>
+        </q>
+        <q id="xiaoma-cns_p243_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p243_q2" license="CC-BY-NC-4.0">
+          <stem>心情不好时，下面哪种做法更有助于管理情绪？</stem>
+          <o>把气撒在别人身上</o>
+          <o>找信任的人说说，或做喜欢的活动放松</o>
+          <o>一个人一直生闷气</o>
+          <o>用大喊大叫发泄</o>
+          <note>用合适的方式疏导情绪，比伤害自己或别人更好。</note>
+        </q>
+        <q id="xiaoma-cns_p243_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p243_q3" license="CC-BY-NC-4.0">
+          <stem>感到紧张时，比较好的做法是？</stem>
+          <o>假装什么都没发生</o>
+          <o>马上放弃要做的事</o>
+          <o>先让自己平静下来，再处理眼前的事</o>
+          <o>责怪周围所有人</o>
+          <note>先平复情绪，再面对问题，是管理情绪的一种方式。</note>
+        </q>
+        <q id="xiaoma-cns_p243_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p243_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪句话更符合「管理我们的情绪」？</stem>
+          <o>有情绪就是不对</o>
+          <o>生气时一定要马上发作</o>
+          <o>高兴或难过都不用在意</o>
+          <o>情绪有变化很正常，可以用合适的办法调节</o>
+          <note>管理情绪是学会觉察并适当调节。</note>
+        </q>
+      </topic>
+      <topic id="T-61a600613ce742" name="营养要均衡" qcount="4">
+        <q id="xiaoma-cns_p242_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p242_q1" license="CC-BY-NC-4.0">
+          <stem>按「平衡膳食宝塔」，每天吃得最多的应该是哪类食物？</stem>
+          <o>油和盐</o>
+          <o>糖果</o>
+          <o>肉类</o>
+          <o>谷薯类</o>
+          <note>谷薯类在宝塔底层，需要量最大；油盐在最顶层，最少。</note>
+        </q>
+        <q id="xiaoma-cns_p242_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p242_q2" license="CC-BY-NC-4.0">
+          <stem>营养要均衡是指怎样吃？</stem>
+          <o>各类食物都适量吃</o>
+          <o>只吃一种最爱的食物</o>
+          <o>只吃零食</o>
+          <o>完全不吃主食</o>
+          <note>不同食物提供的营养不同，要搭配着吃。</note>
+        </q>
+        <q id="xiaoma-cns_p242_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p242_q3" license="CC-BY-NC-4.0">
+          <stem>只爱吃肉、很少吃蔬菜，这种做法怎么样？</stem>
+          <o>很好，肉最有营养</o>
+          <o>不好，容易营养不均衡</o>
+          <o>无所谓</o>
+          <o>只要吃饱就行</o>
+          <note>偏食会使某些营养素不足。</note>
+        </q>
+        <q id="xiaoma-cns_p242_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p242_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种吃法更符合营养均衡？</stem>
+          <o>三餐只吃炸鸡</o>
+          <o>只喝饮料</o>
+          <o>米饭、青菜、鱼和水果都吃一些</o>
+          <o>一天只吃糖果</o>
+          <note>多种食物搭配，营养更全面。</note>
+        </q>
+      </topic>
+      <topic id="T-a557e73824af22" name="身体的「总指挥」" qcount="4">
+        <q id="xiaoma-cns_p188_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p188_q1" license="CC-BY-NC-4.0">
+          <stem>人体的「总指挥」是哪个器官？</stem>
+          <o>心脏</o>
+          <o>脑</o>
+          <o>胃</o>
+          <o>肺</o>
+          <note>脑通过神经指挥全身。</note>
+        </q>
+        <q id="xiaoma-cns_p188_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p188_q2" license="CC-BY-NC-4.0">
+          <stem>手不小心碰到很烫的东西会立刻缩回，这是什么？</stem>
+          <o>肌肉自己决定的</o>
+          <o>皮肤变冷了</o>
+          <o>神经的反射活动</o>
+          <o>骨骼的作用</o>
+          <note>神经把信息传给脊髓和脑，迅速作出反应。</note>
+        </q>
+        <q id="xiaoma-cns_p188_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p188_q3" license="CC-BY-NC-4.0">
+          <stem>把信息在脑和身体各部分之间传递的是什么？</stem>
+          <o>血管</o>
+          <o>骨骼</o>
+          <o>头发</o>
+          <o>神经</o>
+          <note>神经像电线一样传递信息。</note>
+        </q>
+        <q id="xiaoma-cns_p188_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p188_q4" license="CC-BY-NC-4.0">
+          <stem>测量反应快慢的「接尺子」实验中，尺子落下的距离越短，说明什么？</stem>
+          <o>反应越快</o>
+          <o>反应越慢</o>
+          <o>尺子越轻</o>
+          <o>没有意义</o>
+          <note>抓住得快，尺子下落少。</note>
+        </q>
+      </topic>
+      <topic id="T-11588cf0bf1cba" name="食物中的营养" qcount="4">
+        <q id="xiaoma-cns_p187_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p187_q1" license="CC-BY-NC-4.0">
+          <stem>米饭、馒头主要提供哪种营养？</stem>
+          <o>淀粉（糖类）</o>
+          <o>蛋白质</o>
+          <o>脂肪</o>
+          <o>维生素 C</o>
+          <note>谷类食物富含淀粉，提供能量。</note>
+        </q>
+        <q id="xiaoma-cns_p187_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p187_q2" license="CC-BY-NC-4.0">
+          <stem>鸡蛋、牛奶、瘦肉富含什么营养？</stem>
+          <o>淀粉</o>
+          <o>蛋白质</o>
+          <o>纤维素</o>
+          <o>水</o>
+          <note>蛋白质是构成身体的重要物质。</note>
+        </q>
+        <q id="xiaoma-cns_p187_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p187_q3" license="CC-BY-NC-4.0">
+          <stem>用碘酒滴在馒头上，馒头变蓝，说明馒头含有什么？</stem>
+          <o>蛋白质</o>
+          <o>脂肪</o>
+          <o>淀粉</o>
+          <o>维生素</o>
+          <note>淀粉遇碘变蓝。</note>
+        </q>
+        <q id="xiaoma-cns_p187_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p187_q4" license="CC-BY-NC-4.0">
+          <stem>食用油和肥肉主要提供哪种营养？</stem>
+          <o>淀粉</o>
+          <o>蛋白质</o>
+          <o>维生素 C</o>
+          <o>脂肪</o>
+          <note>油脂类食物富含脂肪，也能提供能量。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-9e23bdaa980c2a" name="光是怎样传播的" qcount="4">
+        <q id="xiaoma-cns_p192_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p192_q1" license="CC-BY-NC-4.0">
+          <stem>光在空气中是怎样传播的？</stem>
+          <o>沿曲线</o>
+          <o>沿直线</o>
+          <o>绕着走</o>
+          <o>不传播</o>
+          <note>光在均匀介质中沿直线传播。</note>
+        </q>
+        <q id="xiaoma-cns_p192_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p192_q2" license="CC-BY-NC-4.0">
+          <stem>影子的形成说明了什么？</stem>
+          <o>光会拐弯</o>
+          <o>光是黑色的</o>
+          <o>光沿直线传播，被不透明物体挡住</o>
+          <o>物体会发黑光</o>
+          <note>光被挡住，后面就形成影子。</note>
+        </q>
+        <q id="xiaoma-cns_p192_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p192_q3" license="CC-BY-NC-4.0">
+          <stem>把三张打了小孔的卡片排成一排，只有小孔怎样时，才能看到后面的烛光？</stem>
+          <o>孔随便放</o>
+          <o>孔越大越好就行</o>
+          <o>卡片越多越好</o>
+          <o>三个小孔在同一条直线上</o>
+          <note>光沿直线传播。</note>
+        </q>
+        <q id="xiaoma-cns_p192_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p192_q4" license="CC-BY-NC-4.0">
+          <stem>小孔成像中，屏幕上的烛焰像是怎样的？</stem>
+          <o>倒立的</o>
+          <o>正立的</o>
+          <o>没有像</o>
+          <o>横着的</o>
+          <note>光沿直线穿过小孔，上下交换，形成倒像。</note>
+        </q>
+      </topic>
+      <topic id="T-825b5e2b834e69" name="光的反射现象" qcount="4">
+        <q id="xiaoma-cns_p194_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p194_q1" license="CC-BY-NC-4.0">
+          <stem>光照到镜子上会怎样？</stem>
+          <o>被吃掉</o>
+          <o>穿过镜子</o>
+          <o>停在镜面上</o>
+          <o>被反射回来</o>
+          <note>镜面能很好地反射光。</note>
+        </q>
+        <q id="xiaoma-cns_p194_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p194_q2" license="CC-BY-NC-4.0">
+          <stem>用镜子把阳光反射到墙上，光斑会随镜子转动而怎样？</stem>
+          <o>移动</o>
+          <o>不动</o>
+          <o>消失</o>
+          <o>变黑</o>
+          <note>转动镜子改变了反射方向。</note>
+        </q>
+        <q id="xiaoma-cns_p194_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p194_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种现象和光的反射有关？</stem>
+          <o>影子的形成</o>
+          <o>平静的湖面映出岸边的树</o>
+          <o>日食</o>
+          <o>小孔成像</o>
+          <note>倒影是光的反射形成的。</note>
+        </q>
+        <q id="xiaoma-cns_p194_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p194_q4" license="CC-BY-NC-4.0">
+          <stem>为了不让开车的人被路边强光晃眼，玻璃幕墙会造成什么问题？</stem>
+          <o>让光变直</o>
+          <o>使光消失</o>
+          <o>反射强光，形成光污染</o>
+          <o>让夜晚变暗</o>
+          <note>大面积镜面反射会造成光污染。</note>
+        </q>
+      </topic>
+      <topic id="T-26d836d82e85b4" name="光能穿透物体吗" qcount="4">
+        <q id="xiaoma-cns_p193_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p193_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪样物体是透明的？</stem>
+          <o>木板</o>
+          <o>铁片</o>
+          <o>干净的玻璃</o>
+          <o>书本</o>
+          <note>光能大量穿过透明物体。</note>
+        </q>
+        <q id="xiaoma-cns_p193_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p193_q2" license="CC-BY-NC-4.0">
+          <stem>磨砂玻璃让光透过，但看不清后面的东西，它属于什么？</stem>
+          <o>透明物体</o>
+          <o>不透明物体</o>
+          <o>光源</o>
+          <o>半透明物体</o>
+          <note>部分光透过，看不清后面。</note>
+        </q>
+        <q id="xiaoma-cns_p193_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p193_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种物体会形成清晰的影子？</stem>
+          <o>不透明的木块</o>
+          <o>透明的玻璃</o>
+          <o>清水</o>
+          <o>空气</o>
+          <note>不透明物体完全挡住光。</note>
+        </q>
+        <q id="xiaoma-cns_p193_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p193_q4" license="CC-BY-NC-4.0">
+          <stem>为什么教室的窗户用透明玻璃，而浴室窗户多用磨砂玻璃？</stem>
+          <o>磨砂玻璃更结实</o>
+          <o>教室要明亮通透，浴室要透光又保护隐私</o>
+          <o>透明玻璃不透光</o>
+          <o>没有原因</o>
+          <note>不同需要选择不同透光性能的材料。</note>
+        </q>
+      </topic>
+      <topic id="T-ca76969cd061a0" name="制作潜望镜" qcount="4">
+        <q id="xiaoma-cns_p244_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p244_q1" license="CC-BY-NC-4.0">
+          <stem>自制潜望镜里只能看到一片模糊的亮光，最可能的原因是？</stem>
+          <o>纸筒太长</o>
+          <o>镜子的角度没调好</o>
+          <o>颜色太深</o>
+          <o>镜子太干净</o>
+          <note>两面镜子平行且都成 45 度，才能看清景物。</note>
+        </q>
+        <q id="xiaoma-cns_p244_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p244_q2" license="CC-BY-NC-4.0">
+          <stem>制作潜望镜时，最需要反复调整的是什么？</stem>
+          <o>镜筒的颜色</o>
+          <o>观察时的天气</o>
+          <o>平面镜的角度</o>
+          <o>镜子是否特别干净</o>
+          <note>角度不合适，反射来的光就对不准，看不清景物。</note>
+        </q>
+        <q id="xiaoma-cns_p244_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p244_q3" license="CC-BY-NC-4.0">
+          <stem>两面镜子都装上后仍看不清景物，比较合理的做法是？</stem>
+          <o>把两面镜子都拿掉</o>
+          <o>只把镜筒涂成深色</o>
+          <o>认定只要装上镜子就不用再看</o>
+          <o>调整镜子角度后再观察</o>
+          <note>制作后要根据看到的效果调整镜子，让光反射到眼睛。</note>
+        </q>
+        <q id="xiaoma-cns_p244_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p244_q4" license="CC-BY-NC-4.0">
+          <stem>怎样判断潜望镜制作得比较合适？</stem>
+          <o>能通过它较清楚地看到另一端方向的景物</o>
+          <o>只要镜筒能立住</o>
+          <o>只要镜子很亮</o>
+          <o>只要外形好看</o>
+          <note>能看清景物，说明光经过反射后的路径基本合适。</note>
+        </q>
+      </topic>
+      <topic id="T-c46ac6f93eafda" name="制造彩虹" qcount="4">
+        <q id="xiaoma-cns_p196_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p196_q1" license="CC-BY-NC-4.0">
+          <stem>雨后天空出现彩虹，说明阳光怎样？</stem>
+          <o>只有白色</o>
+          <o>由多种颜色的光组成</o>
+          <o>只有红色</o>
+          <o>是黑色的</o>
+          <note>阳光经过小水滴被分解成多种色光。</note>
+        </q>
+        <q id="xiaoma-cns_p196_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p196_q2" license="CC-BY-NC-4.0">
+          <stem>用什么可以把阳光分解成彩色光带？</stem>
+          <o>平面镜</o>
+          <o>木板</o>
+          <o>三棱镜</o>
+          <o>放大镜</o>
+          <note>三棱镜能使阳光色散。</note>
+        </q>
+        <q id="xiaoma-cns_p196_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p196_q3" license="CC-BY-NC-4.0">
+          <stem>彩虹通常出现在什么时候？</stem>
+          <o>半夜</o>
+          <o>阴天无阳光</o>
+          <o>大雪时</o>
+          <o>雨后天晴，太阳在观察者背后</o>
+          <note>有阳光、空中有小水滴才能形成。</note>
+        </q>
+        <q id="xiaoma-cns_p196_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p196_q4" license="CC-BY-NC-4.0">
+          <stem>背对太阳，用喷壶向空中喷水雾，可能看到什么？</stem>
+          <o>彩虹</o>
+          <o>日食</o>
+          <o>月食</o>
+          <o>流星</o>
+          <note>细小水滴把阳光分解，形成人造彩虹。</note>
+        </q>
+      </topic>
+      <topic id="T-c7285e57e0470d" name="怎样能看到物体" qcount="4">
+        <q id="xiaoma-cns_p191_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p191_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪一个是光源？</stem>
+          <o>太阳</o>
+          <o>月亮</o>
+          <o>镜子</o>
+          <o>黑板</o>
+          <note>自己能发光的物体叫光源。月亮反射太阳光。</note>
+        </q>
+        <q id="xiaoma-cns_p191_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p191_q2" license="CC-BY-NC-4.0">
+          <stem>我们能看到书本，是因为什么？</stem>
+          <o>眼睛发出光照亮书</o>
+          <o>书本反射的光进入了眼睛</o>
+          <o>书本自己发光</o>
+          <o>书本是透明的</o>
+          <note>物体反射的光进入眼睛才能看到。</note>
+        </q>
+        <q id="xiaoma-cns_p191_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p191_q3" license="CC-BY-NC-4.0">
+          <stem>在完全没有光的密室中，能看见红色的苹果吗？</stem>
+          <o>能，看得很清楚</o>
+          <o>只能看见红色</o>
+          <o>不能</o>
+          <o>能看见轮廓</o>
+          <note>没有光进入眼睛，就看不见。</note>
+        </q>
+        <q id="xiaoma-cns_p191_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p191_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一组都是光源？</stem>
+          <o>月亮、镜子</o>
+          <o>钻石、玻璃</o>
+          <o>没点亮的灯泡、萤火虫</o>
+          <o>点亮的电灯、燃烧的蜡烛</o>
+          <note>电灯亮时、蜡烛燃烧时自己发光。</note>
+        </q>
+      </topic>
+      <topic id="T-daa4f7a3340d25" name="设计潜望镜" qcount="4">
+        <q id="xiaoma-cns_p195_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p195_q1" license="CC-BY-NC-4.0">
+          <stem>潜望镜里用到了几面平面镜？</stem>
+          <o>两面</o>
+          <o>一面</o>
+          <o>三面</o>
+          <o>不用镜子</o>
+          <note>两面镜子把光反射两次。</note>
+        </q>
+        <q id="xiaoma-cns_p195_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p195_q2" license="CC-BY-NC-4.0">
+          <stem>潜望镜中的平面镜与镜筒大约成多少度角？</stem>
+          <o>90 度</o>
+          <o>45 度</o>
+          <o>30 度</o>
+          <o>0 度</o>
+          <note>45 度能把光转折 90 度。</note>
+        </q>
+        <q id="xiaoma-cns_p195_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p195_q3" license="CC-BY-NC-4.0">
+          <stem>潜望镜主要利用了光的什么性质？</stem>
+          <o>折射</o>
+          <o>直线传播</o>
+          <o>反射</o>
+          <o>色散</o>
+          <note>平面镜反射改变光的方向。</note>
+        </q>
+        <q id="xiaoma-cns_p195_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p195_q4" license="CC-BY-NC-4.0">
+          <stem>设计潜望镜时，为什么要用两面平面镜？</stem>
+          <o>让光直接穿过镜筒</o>
+          <o>让镜子自己发光</o>
+          <o>把光全部挡住</o>
+          <o>让光经过两次反射，改变传播方向</o>
+          <note>两面平面镜各反射一次，人就能从另一端观察。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-e29576b21593db" name="利用地球模型来研究" qcount="4">
+        <q id="xiaoma-cns_p197_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p197_q1" license="CC-BY-NC-4.0">
+          <stem>研究昼夜现象时，常用什么代表地球？</stem>
+          <o>手电筒</o>
+          <o>镜子</o>
+          <o>地球仪或乒乓球</o>
+          <o>温度计</o>
+          <note>地球仪是地球的模型。</note>
+        </q>
+        <q id="xiaoma-cns_p197_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p197_q2" license="CC-BY-NC-4.0">
+          <stem>模拟实验中，手电筒代表什么？</stem>
+          <o>月球</o>
+          <o>地球</o>
+          <o>火星</o>
+          <o>太阳</o>
+          <note>手电筒的光代表太阳光。</note>
+        </q>
+        <q id="xiaoma-cns_p197_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p197_q3" license="CC-BY-NC-4.0">
+          <stem>为什么要用模型来研究地球运动？</stem>
+          <o>地球太大，不能直接观察它的运动</o>
+          <o>模型更好看</o>
+          <o>地球不会动</o>
+          <o>模型比地球更大</o>
+          <note>模型实验帮助研究难以直接观察的现象。</note>
+        </q>
+        <q id="xiaoma-cns_p197_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p197_q4" license="CC-BY-NC-4.0">
+          <stem>模型实验的结论，和实际情况可能有差别，原因是什么？</stem>
+          <o>模型完全等于地球</o>
+          <o>模型和真实地球在大小、条件等方面不同</o>
+          <o>实验一定错</o>
+          <o>地球是平的</o>
+          <note>模型是简化的，有局限性。</note>
+        </q>
+      </topic>
+      <topic id="T-236526a7a184fb" name="哪里先迎来黎明" qcount="4">
+        <q id="xiaoma-cns_p199_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p199_q1" license="CC-BY-NC-4.0">
+          <stem>北京和乌鲁木齐，哪里先看到日出？</stem>
+          <o>北京</o>
+          <o>乌鲁木齐</o>
+          <o>同时</o>
+          <o>无法判断</o>
+          <note>北京在东边，地球自西向东转，东边先迎来黎明。</note>
+        </q>
+        <q id="xiaoma-cns_p199_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p199_q2" license="CC-BY-NC-4.0">
+          <stem>上海在成都的东边，哪个城市先迎来黎明？</stem>
+          <o>成都</o>
+          <o>上海</o>
+          <o>同时</o>
+          <o>看天气</o>
+          <note>越往东，日出越早。</note>
+        </q>
+        <q id="xiaoma-cns_p199_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p199_q3" license="CC-BY-NC-4.0">
+          <stem>我国最东端的黑龙江抚远比最西端新疆帕米尔高原日出早，原因是什么？</stem>
+          <o>东边太阳更大</o>
+          <o>东边海拔高</o>
+          <o>地球自西向东自转</o>
+          <o>西边天气差</o>
+          <note>东边先转到朝向太阳的一面。</note>
+        </q>
+        <q id="xiaoma-cns_p199_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p199_q4" license="CC-BY-NC-4.0">
+          <stem>我国东西两端日出相差约 4 小时，这说明我国东西跨度怎样？</stem>
+          <o>很小</o>
+          <o>一样</o>
+          <o>没有关系</o>
+          <o>很大</o>
+          <note>东西跨度大，日出时间差就大。</note>
+        </q>
+      </topic>
+      <topic id="T-85f9694baffb4e" name="四季变化" qcount="4">
+        <q id="xiaoma-cns_p246_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p246_q1" license="CC-BY-NC-4.0">
+          <stem>四季的形成和什么有关？</stem>
+          <o>地球离太阳忽近忽远</o>
+          <o>地球自转</o>
+          <o>月球的转动</o>
+          <o>地球公转以及地轴倾斜</o>
+          <note>地轴倾斜使太阳直射点在南北间移动。</note>
+        </q>
+        <q id="xiaoma-cns_p246_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p246_q2" license="CC-BY-NC-4.0">
+          <stem>我国是夏季时，澳大利亚是什么季节？</stem>
+          <o>冬季</o>
+          <o>夏季</o>
+          <o>春季</o>
+          <o>秋季</o>
+          <note>南北半球季节相反。</note>
+        </q>
+        <q id="xiaoma-cns_p246_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p246_q3" license="CC-BY-NC-4.0">
+          <stem>如果地轴不倾斜，地球上还会有明显的四季吗？</stem>
+          <o>四季更明显</o>
+          <o>不会有明显的四季</o>
+          <o>季节完全不变但更热</o>
+          <o>会有八个季节</o>
+          <note>地轴倾斜是四季形成的关键。</note>
+        </q>
+        <q id="xiaoma-cns_p246_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p246_q4" license="CC-BY-NC-4.0">
+          <stem>北半球是夏季时，南半球通常是什么季节？</stem>
+          <o>夏季</o>
+          <o>没有季节</o>
+          <o>冬季</o>
+          <o>也是夏季而且更热</o>
+          <note>南北半球季节大致相反。</note>
+        </q>
+      </topic>
+      <topic id="T-206a02ffbaf672" name="地球如何自转" qcount="4">
+        <q id="xiaoma-cns_p245_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p245_q1" license="CC-BY-NC-4.0">
+          <stem>地球自转的方向是怎样的？</stem>
+          <o>自东向西</o>
+          <o>自南向北</o>
+          <o>自西向东</o>
+          <o>自北向南</o>
+          <note>所以太阳看起来东升西落。</note>
+        </q>
+        <q id="xiaoma-cns_p245_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p245_q2" license="CC-BY-NC-4.0">
+          <stem>地球自转一周大约需要多长时间？</stem>
+          <o>约 1 小时</o>
+          <o>约 365 天</o>
+          <o>约 30 天</o>
+          <o>约 24 小时</o>
+          <note>自转一周约为一天。</note>
+        </q>
+        <q id="xiaoma-cns_p245_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p245_q3" license="CC-BY-NC-4.0">
+          <stem>我们看到太阳东升西落，主要是因为什么？</stem>
+          <o>地球自西向东自转</o>
+          <o>太阳绕着地球自东向西转</o>
+          <o>地球自东向西自转</o>
+          <o>月球把太阳挡住了</o>
+          <note>地球向东转，太阳看起来就从东边升起、向西边落下。</note>
+        </q>
+        <q id="xiaoma-cns_p245_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p245_q4" license="CC-BY-NC-4.0">
+          <stem>「一天」大约对应地球怎样运动一次？</stem>
+          <o>公转一周</o>
+          <o>自转一周</o>
+          <o>绕月球一周</o>
+          <o>月球绕地球一周</o>
+          <note>地球大约一天自转一周。</note>
+        </q>
+      </topic>
+      <topic id="T-8f8dcd2729bc5b" name="地球的公转" qcount="4">
+        <q id="xiaoma-cns_p201_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p201_q1" license="CC-BY-NC-4.0">
+          <stem>地球绕太阳公转一周大约需要多长时间？</stem>
+          <o>约一天</o>
+          <o>约一个月</o>
+          <o>约一年（365 天）</o>
+          <o>约十年</o>
+          <note>公转周期约一年。</note>
+        </q>
+        <q id="xiaoma-cns_p201_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p201_q2" license="CC-BY-NC-4.0">
+          <stem>地球公转时，围绕的中心天体是什么？</stem>
+          <o>月球</o>
+          <o>地球自己</o>
+          <o>火星</o>
+          <o>太阳</o>
+          <note>公转是地球绕着太阳运动。</note>
+        </q>
+        <q id="xiaoma-cns_p201_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p201_q3" license="CC-BY-NC-4.0">
+          <stem>地球公转的方向是怎样的？</stem>
+          <o>自西向东</o>
+          <o>自东向西</o>
+          <o>自南向北</o>
+          <o>自北向南</o>
+          <note>地球公转方向是自西向东。</note>
+        </q>
+        <q id="xiaoma-cns_p201_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p201_q4" license="CC-BY-NC-4.0">
+          <stem>「一年」大约对应地球怎样运动一次？</stem>
+          <o>自转一周</o>
+          <o>绕太阳公转一周</o>
+          <o>绕月球一周</o>
+          <o>月球绕地球一周</o>
+          <note>地球大约一年绕太阳公转一周。</note>
+        </q>
+      </topic>
+      <topic id="T-8112b257de982a" name="影长的四季变化" qcount="4">
+        <q id="xiaoma-cns_p200_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p200_q1" license="CC-BY-NC-4.0">
+          <stem>在我国北方，一年中哪一天正午的影子最短？</stem>
+          <o>冬至</o>
+          <o>夏至</o>
+          <o>春分</o>
+          <o>秋分</o>
+          <note>夏至太阳最高，影子最短。</note>
+        </q>
+        <q id="xiaoma-cns_p200_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p200_q2" license="CC-BY-NC-4.0">
+          <stem>在我国北方，一年中哪一天正午的影子最长？</stem>
+          <o>夏至</o>
+          <o>春分</o>
+          <o>冬至</o>
+          <o>秋分</o>
+          <note>冬至太阳最低，影子最长。</note>
+        </q>
+        <q id="xiaoma-cns_p200_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p200_q3" license="CC-BY-NC-4.0">
+          <stem>正午太阳高度越高，影子会怎样？</stem>
+          <o>越长</o>
+          <o>不变</o>
+          <o>消失后再出现</o>
+          <o>越短</o>
+          <note>太阳越高，影子越短。</note>
+        </q>
+        <q id="xiaoma-cns_p200_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p200_q4" license="CC-BY-NC-4.0">
+          <stem>一根竖杆每月 15 日正午测影长，从 1 月到 6 月，影长变化趋势是？</stem>
+          <o>逐渐变短</o>
+          <o>逐渐变长</o>
+          <o>一直不变</o>
+          <o>先短后长</o>
+          <note>从冬到夏太阳越来越高，影子越来越短。</note>
+        </q>
+      </topic>
+      <topic id="T-c77c27334d5c44" name="昼夜交替的解释" qcount="4">
+        <q id="xiaoma-cns_p198_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p198_q1" license="CC-BY-NC-4.0">
+          <stem>昼夜交替是由什么形成的？</stem>
+          <o>地球的公转</o>
+          <o>月球的转动</o>
+          <o>太阳的自转</o>
+          <o>地球的自转</o>
+          <note>地球自转使各地轮流朝向太阳。</note>
+        </q>
+        <q id="xiaoma-cns_p198_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p198_q2" license="CC-BY-NC-4.0">
+          <stem>地球上为什么会有白天和黑夜？</stem>
+          <o>朝向太阳的一面是白天，背向太阳的一面是黑夜</o>
+          <o>整个地球同时都是白天</o>
+          <o>整个地球同时都是黑夜</o>
+          <o>只有公转才会分出白天和黑夜</o>
+          <note>太阳只能照亮地球朝向它的一面。</note>
+        </q>
+        <q id="xiaoma-cns_p198_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p198_q3" license="CC-BY-NC-4.0">
+          <stem>一个地方为什么会从白天变成黑夜？</stem>
+          <o>太阳熄灭了</o>
+          <o>地球自转，这个地方转到了背向太阳的一面</o>
+          <o>这个地方自己发光</o>
+          <o>月球把地球照亮了</o>
+          <note>自转使同一地点轮流朝向和背向太阳，于是昼夜交替。</note>
+        </q>
+        <q id="xiaoma-cns_p198_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p198_q4" license="CC-BY-NC-4.0">
+          <stem>如果地球不自转，只绕太阳公转，昼夜会怎样？</stem>
+          <o>没有任何变化</o>
+          <o>每小时交替一次</o>
+          <o>昼夜交替周期会变成约一年</o>
+          <o>永远是黑夜</o>
+          <note>那样一面朝向太阳的时间会长达半年。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第4单元" type="单元">
+      <topic id="T-5e31acaa2d90b5" name="做个水钟" qcount="4">
+        <q id="xiaoma-cns_p247_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p247_q1" license="CC-BY-NC-4.0">
+          <stem>自制水钟 1 分钟收集到 30 毫升水，那么 10 分钟大约能收集多少？</stem>
+          <o>300 毫升</o>
+          <o>30 毫升</o>
+          <o>3 毫升</o>
+          <o>3000 毫升</o>
+          <note>速度稳定时，30 × 10 = 300 毫升。</note>
+        </q>
+        <q id="xiaoma-cns_p247_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p247_q2" license="CC-BY-NC-4.0">
+          <stem>做个水钟来计时，首先要弄清什么关系？</stem>
+          <o>水的颜色和时间</o>
+          <o>流出的水量和经过的时间</o>
+          <o>容器好不好看</o>
+          <o>谁先做完</o>
+          <note>知道一段时间里大约流出多少水，才能用水量估计时间。</note>
+        </q>
+        <q id="xiaoma-cns_p247_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p247_q3" license="CC-BY-NC-4.0">
+          <stem>水流速度大致不变，1 分钟流出的水有 20 毫升，那么流出 40 毫升大约经过了多久？</stem>
+          <o>1 分钟</o>
+          <o>20 分钟</o>
+          <o>2 分钟</o>
+          <o>40 分钟</o>
+          <note>水量大约是 1 分钟时的 2 倍，时间也大约是 2 分钟。</note>
+        </q>
+        <q id="xiaoma-cns_p247_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p247_q4" license="CC-BY-NC-4.0">
+          <stem>怎样说明这个水钟可以用来计量时间？</stem>
+          <o>只要有水就行</o>
+          <o>只要外形好看</o>
+          <o>只要能把水倒出来</o>
+          <o>能根据流出多少水估计经过了多久</o>
+          <note>做水钟是为了用水量来计量时间。</note>
+        </q>
+      </topic>
+      <topic id="T-a54ec79054c44b" name="制作钟摆" qcount="4">
+        <q id="xiaoma-cns_p249_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p249_q1" license="CC-BY-NC-4.0">
+          <stem>一个摆 15 秒内摆动 30 次，那么 1 分钟大约摆动多少次？</stem>
+          <o>30 次</o>
+          <o>60 次</o>
+          <o>120 次</o>
+          <o>450 次</o>
+          <note>1 分钟是 15 秒的 4 倍，30 × 4 = 120 次。</note>
+        </q>
+        <q id="xiaoma-cns_p249_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p249_q2" license="CC-BY-NC-4.0">
+          <stem>制作一个钟摆，主要是为了做什么？</stem>
+          <o>让它永远停着不动</o>
+          <o>只比较摆的颜色</o>
+          <o>把钟面拆下来</o>
+          <o>观察摆怎样来回摆动</o>
+          <note>做摆是为了看它如何摆动，并进一步研究快慢。</note>
+        </q>
+        <q id="xiaoma-cns_p249_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p249_q3" license="CC-BY-NC-4.0">
+          <stem>做两个摆来比较，其他条件差不多时，摆长不同通常会怎样？</stem>
+          <o>摆动的快慢不同</o>
+          <o>摆动快慢一定相同</o>
+          <o>两个都不会摆动</o>
+          <o>只能比较谁更好看</o>
+          <note>摆长不同，摆一次所用的时间往往不同，可以比出谁快谁慢。</note>
+        </q>
+        <q id="xiaoma-cns_p249_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p249_q4" license="CC-BY-NC-4.0">
+          <stem>比较两个摆谁更快时，比较合适的做法是？</stem>
+          <o>只看哪个更好看</o>
+          <o>在相同时间内记录各自摆动的次数</o>
+          <o>只看一眼就不记录</o>
+          <o>不数次数，随便猜一个</o>
+          <note>把次数记下来，才能比较摆动的快慢。</note>
+        </q>
+      </topic>
+      <topic id="T-3703d26af6761f" name="改进水钟" qcount="4">
+        <q id="xiaoma-cns_p248_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p248_q1" license="CC-BY-NC-4.0">
+          <stem>要让水钟滴水速度保持稳定，可以怎么做？</stem>
+          <o>让水位越来越低</o>
+          <o>让上方容器的水位保持不变</o>
+          <o>把小孔开大</o>
+          <o>加入颜料</o>
+          <note>水位不变，流速就稳定。</note>
+        </q>
+        <q id="xiaoma-cns_p248_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p248_q2" license="CC-BY-NC-4.0">
+          <stem>水钟需要改进，常常是因为什么？</stem>
+          <o>水流太干净</o>
+          <o>水的颜色不好看</o>
+          <o>水流不稳定，计时不够准</o>
+          <o>计时已经完全准确</o>
+          <note>改进是为了让计时更稳定。</note>
+        </q>
+        <q id="xiaoma-cns_p248_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p248_q3" license="CC-BY-NC-4.0">
+          <stem>如果后来水流变慢了，仍按原来「多少水代表多久」来估计，结果会怎样？</stem>
+          <o>一定更准确</o>
+          <o>和时间完全无关所以没问题</o>
+          <o>水量会自动改回去</o>
+          <o>估计出的时间容易不准</o>
+          <note>对应关系变了，还用旧的算法，时间就会估错。</note>
+        </q>
+        <q id="xiaoma-cns_p248_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p248_q4" license="CC-BY-NC-4.0">
+          <stem>怎样才算水钟改进得更好？</stem>
+          <o>同样条件下，用它估计的时间更稳定</o>
+          <o>外形更好看就行</o>
+          <o>用的水更多就行</o>
+          <o>完全不用水来计时</o>
+          <note>改进要看计时是否更可靠。</note>
+        </q>
+      </topic>
+      <topic id="T-865db0e3d3a82e" name="时间与变化" qcount="4">
+        <q id="xiaoma-cns_p205_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p205_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种计时工具最精确？</stem>
+          <o>日晷</o>
+          <o>沙漏</o>
+          <o>原子钟</o>
+          <o>水钟</o>
+          <note>原子钟误差极小。</note>
+        </q>
+        <q id="xiaoma-cns_p205_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p205_q2" license="CC-BY-NC-4.0">
+          <stem>计时工具的发展大致经过了怎样的顺序？</stem>
+          <o>原子钟→日晷→水钟</o>
+          <o>石英钟→日晷→机械钟</o>
+          <o>机械钟→原子钟→日晷</o>
+          <o>日晷→水钟→机械钟→石英钟→原子钟</o>
+          <note>计时越来越精确。</note>
+        </q>
+        <q id="xiaoma-cns_p205_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p205_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪种变化需要的时间最长？</stem>
+          <o>高山被风化变低</o>
+          <o>冰块融化</o>
+          <o>种子发芽</o>
+          <o>水烧开</o>
+          <note>地表的变化需要极长的时间。</note>
+        </q>
+        <q id="xiaoma-cns_p205_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p205_q4" license="CC-BY-NC-4.0">
+          <stem>为什么现代交通、通信需要非常精确的计时？</stem>
+          <o>为了好看</o>
+          <o>很多系统需要同步运行，差一点就会出错</o>
+          <o>没有必要</o>
+          <o>只是习惯</o>
+          <note>卫星导航等需要精确的时间。</note>
+        </q>
+      </topic>
+      <topic id="T-2dd3b952803607" name="时间在流逝" qcount="4">
+        <q id="xiaoma-cns_p202_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p202_q1" license="CC-BY-NC-4.0">
+          <stem>古人用什么现象计量一天？</stem>
+          <o>风的大小</o>
+          <o>下雨的次数</o>
+          <o>人的心情</o>
+          <o>太阳的东升西落</o>
+          <note>昼夜交替是有规律的现象。</note>
+        </q>
+        <q id="xiaoma-cns_p202_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p202_q2" license="CC-BY-NC-4.0">
+          <stem>能用来计时的现象，最重要的特点是什么？</stem>
+          <o>有规律、可重复</o>
+          <o>越快越好</o>
+          <o>越漂亮越好</o>
+          <o>随机变化</o>
+          <note>规律的现象才能计量时间。</note>
+        </q>
+        <q id="xiaoma-cns_p202_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p202_q3" license="CC-BY-NC-4.0">
+          <stem>日晷是利用什么计时的？</stem>
+          <o>水的流动</o>
+          <o>太阳下影子的位置变化</o>
+          <o>沙子的流动</o>
+          <o>电池</o>
+          <note>日晷靠晷针影子的方向计时。</note>
+        </q>
+        <q id="xiaoma-cns_p202_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p202_q4" license="CC-BY-NC-4.0">
+          <stem>一分钟内脉搏跳动的次数大致稳定，用它计时有什么缺点？</stem>
+          <o>太准确了</o>
+          <o>没有缺点</o>
+          <o>运动或紧张时会变化，不够准确</o>
+          <o>脉搏不会跳</o>
+          <note>计时工具要求稳定，脉搏易受影响。</note>
+        </q>
+      </topic>
+      <topic id="T-4a1411947884f2" name="机械摆钟" qcount="4">
+        <q id="xiaoma-cns_p204_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p204_q1" license="CC-BY-NC-4.0">
+          <stem>一个摆，摆动一次所用的时间与摆幅大小有关吗？</stem>
+          <o>摆幅越大越慢很多</o>
+          <o>基本无关（摆幅不太大时）</o>
+          <o>摆幅越大越快很多</o>
+          <o>摆幅为零时最快</o>
+          <note>这叫摆的等时性。</note>
+        </q>
+        <q id="xiaoma-cns_p204_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p204_q2" license="CC-BY-NC-4.0">
+          <stem>摆长越长，摆动一次的时间怎样？</stem>
+          <o>越短</o>
+          <o>不变</o>
+          <o>越长（摆得越慢）</o>
+          <o>不摆动</o>
+          <note>摆的快慢主要与摆长有关。</note>
+        </q>
+        <q id="xiaoma-cns_p204_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p204_q3" license="CC-BY-NC-4.0">
+          <stem>摆钟走得太快了，应该怎样调节？</stem>
+          <o>缩短摆长</o>
+          <o>加重摆锤</o>
+          <o>把钟放倒</o>
+          <o>把摆锤向下调，增加摆长</o>
+          <note>摆长加长，摆动变慢。</note>
+        </q>
+        <q id="xiaoma-cns_p204_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p204_q4" license="CC-BY-NC-4.0">
+          <stem>摆钟走得太慢了，应该怎样调节？</stem>
+          <o>把摆锤向上调，缩短摆长</o>
+          <o>把摆锤向下调，增加摆长</o>
+          <o>只改变钟面颜色</o>
+          <o>把钟放倒</o>
+          <note>摆长缩短，摆动变快，钟就走得快一些。</note>
+        </q>
+      </topic>
+      <topic id="T-e04d665076466a" name="用水计量时间" qcount="4">
+        <q id="xiaoma-cns_p203_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p203_q1" license="CC-BY-NC-4.0">
+          <stem>滴漏（水钟）利用了什么来计时？</stem>
+          <o>水均匀地流动</o>
+          <o>太阳的影子</o>
+          <o>钟摆的摆动</o>
+          <o>沙子的颜色</o>
+          <note>水钟靠水流计时。</note>
+        </q>
+        <q id="xiaoma-cns_p203_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p203_q2" license="CC-BY-NC-4.0">
+          <stem>用一个装满水的瓶子底部开小孔滴水，水越来越少时，滴水速度会怎样？</stem>
+          <o>越来越快</o>
+          <o>越来越慢</o>
+          <o>不变</o>
+          <o>停止后又加快</o>
+          <note>水位降低，水压变小，流速变慢。</note>
+        </q>
+        <q id="xiaoma-cns_p203_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p203_q3" license="CC-BY-NC-4.0">
+          <stem>用水计量时间，主要是在利用水的什么？</stem>
+          <o>水的颜色</o>
+          <o>水的味道</o>
+          <o>水的流动</o>
+          <o>水是否透明</o>
+          <note>观察水怎样流动，就能比较时间过去了多少。</note>
+        </q>
+        <q id="xiaoma-cns_p203_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p203_q4" license="CC-BY-NC-4.0">
+          <stem>在水流比较均匀时，流出的水越多，通常说明什么？</stem>
+          <o>经过的时间越短</o>
+          <o>时间没有变化</o>
+          <o>水已经停止流动</o>
+          <o>经过的时间越长</o>
+          <note>水量和时间可以对应起来，流得越多，时间越长。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+  <book term="down" title="六年级下册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-0f7736a9c2e77f" name="了解我们的住房" qcount="4">
+        <q id="xiaoma-cns_p206_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p206_q1" license="CC-BY-NC-4.0">
+          <stem>古代人最早住在哪里？</stem>
+          <o>高楼大厦</o>
+          <o>钢结构房</o>
+          <o>玻璃房</o>
+          <o>天然洞穴</o>
+          <note>原始人类利用天然洞穴居住。</note>
+        </q>
+        <q id="xiaoma-cns_p206_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p206_q2" license="CC-BY-NC-4.0">
+          <stem>现代高楼大厦主要用什么材料建造？</stem>
+          <o>钢筋混凝土</o>
+          <o>稻草</o>
+          <o>泥土</o>
+          <o>木头</o>
+          <note>钢筋混凝土坚固，可以建高楼。</note>
+        </q>
+        <q id="xiaoma-cns_p206_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p206_q3" license="CC-BY-NC-4.0">
+          <stem>房屋建造材料的变化说明了什么？</stem>
+          <o>房子越来越差</o>
+          <o>技术进步使住房更安全舒适</o>
+          <o>人越来越懒</o>
+          <o>没有变化</o>
+          <note>技术发展推动住房改善。</note>
+        </q>
+        <q id="xiaoma-cns_p206_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p206_q4" license="CC-BY-NC-4.0">
+          <stem>我国南方傣族的竹楼底层架空，主要是为了什么？</stem>
+          <o>为了好看</o>
+          <o>为了省钱</o>
+          <o>防潮、通风、防虫兽</o>
+          <o>为了放更多东西</o>
+          <note>这种设计适应了湿热多雨的环境。</note>
+        </q>
+      </topic>
+      <topic id="T-6df215f3ae0b02" name="制作塔台模型" qcount="4">
+        <q id="xiaoma-cns_p250_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p250_q1" license="CC-BY-NC-4.0">
+          <stem>制作塔台模型时，主要应当怎样做？</stem>
+          <o>随便做成另一种样子</o>
+          <o>先不做，只看别人</o>
+          <o>做成和设计完全相反的样子</o>
+          <o>按已经确定的设计来做</o>
+          <note>制作是把设计变成模型。</note>
+        </q>
+        <q id="xiaoma-cns_p250_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p250_q2" license="CC-BY-NC-4.0">
+          <stem>制作过程中发现模型和设计不一样，比较合适的做法是？</stem>
+          <o>对照设计进行调整，让模型符合设计</o>
+          <o>不再看设计</o>
+          <o>把设计扔掉不管</o>
+          <o>只改名字就行</o>
+          <note>制作要按设计来完成模型。</note>
+        </q>
+        <q id="xiaoma-cns_p250_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p250_q3" license="CC-BY-NC-4.0">
+          <stem>制作塔台模型的目的是什么？</stem>
+          <o>只画出一张图就结束</o>
+          <o>把设计做成可以拿出来的模型</o>
+          <o>只讨论想法不做出模型</o>
+          <o>把设计方案藏起来</o>
+          <note>这一课的重点是按设计把模型做出来。</note>
+        </q>
+        <q id="xiaoma-cns_p250_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p250_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项更符合「制作塔台模型」？</stem>
+          <o>只给模型起名字</o>
+          <o>只评价别人的作品</o>
+          <o>按照设计把模型做出来</o>
+          <o>只讨论模型好不好看</o>
+          <note>制作就是按设计完成模型。</note>
+        </q>
+      </topic>
+      <topic id="T-f32e65720e6495" name="建造塔台" qcount="4">
+        <q id="xiaoma-cns_p208_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p208_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种塔台结构最稳定？</stem>
+          <o>底部窄、顶部宽</o>
+          <o>底部宽、顶部窄</o>
+          <o>上下一样细</o>
+          <o>顶部最重</o>
+          <note>上小下大，重心低，更稳。</note>
+        </q>
+        <q id="xiaoma-cns_p208_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p208_q2" license="CC-BY-NC-4.0">
+          <stem>塔台框架中加入三角形结构，主要是为了什么？</stem>
+          <o>更好看</o>
+          <o>更轻</o>
+          <o>更稳固，不易变形</o>
+          <o>更省材料</o>
+          <note>三角形结构稳定。</note>
+        </q>
+        <q id="xiaoma-cns_p208_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p208_q3" license="CC-BY-NC-4.0">
+          <stem>塔台越高越容易倒，主要原因是什么？</stem>
+          <o>高的颜色更深</o>
+          <o>高处风小</o>
+          <o>高处没空气</o>
+          <o>重心越高越不稳</o>
+          <note>重心升高会降低稳定性。</note>
+        </q>
+        <q id="xiaoma-cns_p208_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p208_q4" license="CC-BY-NC-4.0">
+          <stem>埃菲尔铁塔采用镂空的钢架结构，主要好处是？</stem>
+          <o>既轻又坚固，还能减少风的阻力</o>
+          <o>为了省电</o>
+          <o>为了晒衣服</o>
+          <o>为了能长树</o>
+          <note>镂空结构减重并减少受风面积。</note>
+        </q>
+      </topic>
+      <topic id="T-1fd7a01df53cb6" name="测试塔台模型" qcount="4">
+        <q id="xiaoma-cns_p251_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p251_q1" license="CC-BY-NC-4.0">
+          <stem>测试塔台时，用风扇吹塔台是测试它的什么？</stem>
+          <o>抗风能力（稳定性）</o>
+          <o>美观程度</o>
+          <o>重量</o>
+          <o>高度</o>
+          <note>抗风测试检查稳定性。</note>
+        </q>
+        <q id="xiaoma-cns_p251_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p251_q2" license="CC-BY-NC-4.0">
+          <stem>测试塔台模型，主要是为了做什么？</stem>
+          <o>只给模型起一个名字</o>
+          <o>检查做好的模型表现如何</o>
+          <o>只把模型涂成同一种颜色</o>
+          <o>把模型直接丢掉</o>
+          <note>测试是为了看模型在试用时的表现。</note>
+        </q>
+        <q id="xiaoma-cns_p251_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p251_q3" license="CC-BY-NC-4.0">
+          <stem>测试塔台模型时，比较合适的做法是？</stem>
+          <o>只看一眼就说很好</o>
+          <o>不试，只凭感觉猜</o>
+          <o>按定好的方法试一试，并记下结果</o>
+          <o>测完不记录任何结果</o>
+          <note>测试要实际试，并把结果记下来。</note>
+        </q>
+        <q id="xiaoma-cns_p251_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p251_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项更符合「测试塔台模型」？</stem>
+          <o>只画出还没做的草图</o>
+          <o>只讨论模型的名字</o>
+          <o>只欣赏模型的颜色</o>
+          <o>对做好的模型进行检验</o>
+          <note>测试是对已经做好的模型进行检验。</note>
+        </q>
+      </topic>
+      <topic id="T-6d10e8015c5e26" name="认识工程" qcount="4">
+        <q id="xiaoma-cns_p207_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p207_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪个是工程？</stem>
+          <o>修建一座大桥</o>
+          <o>吃一顿饭</o>
+          <o>睡一觉</o>
+          <o>看一场电影</o>
+          <note>工程是有计划地建造、解决实际问题。</note>
+        </q>
+        <q id="xiaoma-cns_p207_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p207_q2" license="CC-BY-NC-4.0">
+          <stem>工程的核心是什么？</stem>
+          <o>变得好看</o>
+          <o>解决实际问题</o>
+          <o>花更多钱</o>
+          <o>让人更累</o>
+          <note>工程为了满足人们的需求。</note>
+        </q>
+        <q id="xiaoma-cns_p207_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p207_q3" license="CC-BY-NC-4.0">
+          <stem>工程师在建造前通常要做什么？</stem>
+          <o>直接开工</o>
+          <o>先拆掉</o>
+          <o>调查需求、设计方案</o>
+          <o>先庆祝</o>
+          <note>先设计再建造。</note>
+        </q>
+        <q id="xiaoma-cns_p207_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p207_q4" license="CC-BY-NC-4.0">
+          <stem>工程中「科学」和「技术」的关系是？</stem>
+          <o>两者毫无关系</o>
+          <o>科学就是技术</o>
+          <o>技术不需要科学</o>
+          <o>科学发现原理，技术把原理用于解决问题</o>
+          <note>工程综合运用科学和技术。</note>
+        </q>
+      </topic>
+      <topic id="T-ccf2f83fee389e" name="设计塔台模型" qcount="4">
+        <q id="xiaoma-cns_p209_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p209_q1" license="CC-BY-NC-4.0">
+          <stem>设计塔台模型时，首先要明确什么？</stem>
+          <o>颜色</o>
+          <o>名字</o>
+          <o>高度、承重、材料等要求</o>
+          <o>谁做得最快</o>
+          <note>工程设计先明确要求和限制。</note>
+        </q>
+        <q id="xiaoma-cns_p209_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p209_q2" license="CC-BY-NC-4.0">
+          <stem>设计塔台模型时，方案主要用来做什么？</stem>
+          <o>只用来起一个好听的名字</o>
+          <o>只记录谁先说完想法</o>
+          <o>代替已经做好的模型</o>
+          <o>说明模型打算怎样满足各项要求</o>
+          <note>设计是把想法整理成能对照要求的方案。</note>
+        </q>
+        <q id="xiaoma-cns_p209_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p209_q3" license="CC-BY-NC-4.0">
+          <stem>如果设计方案看起来很难稳稳立住，这时应该怎么做？</stem>
+          <o>按稳固等要求修改设计</o>
+          <o>先不管稳不稳</o>
+          <o>把要求全部删掉</o>
+          <o>只把方案涂上颜色</o>
+          <note>设计阶段就要让方案符合要求。</note>
+        </q>
+        <q id="xiaoma-cns_p209_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p209_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项更属于设计塔台模型？</stem>
+          <o>只给还没做的模型起名字</o>
+          <o>按要求想好模型的样子和结构</o>
+          <o>只比较谁的想法更好听</o>
+          <o>只讨论模型最后放在哪里</o>
+          <note>设计是动手做之前，按要求确定方案。</note>
+        </q>
+      </topic>
+      <topic id="T-0ec1b8ee805165" name="评估改进塔台模型" qcount="4">
+        <q id="xiaoma-cns_p252_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p252_q1" license="CC-BY-NC-4.0">
+          <stem>测试中塔台摇晃得很厉害，可以怎样改进？</stem>
+          <o>把底座变窄</o>
+          <o>加宽底座，增加斜撑</o>
+          <o>把顶部加重</o>
+          <o>减少连接</o>
+          <note>扩大底面和加斜撑能增加稳定性。</note>
+        </q>
+        <q id="xiaoma-cns_p252_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p252_q2" license="CC-BY-NC-4.0">
+          <stem>评估塔台模型时，下面哪一项不是合理的评价标准？</stem>
+          <o>高度是否达标</o>
+          <o>是否稳固</o>
+          <o>制作者的个子高不高</o>
+          <o>是否节约材料</o>
+          <note>评价应针对作品本身。</note>
+        </q>
+        <q id="xiaoma-cns_p252_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p252_q3" license="CC-BY-NC-4.0">
+          <stem>评估塔台模型，主要是在做什么？</stem>
+          <o>只给模型起名字</o>
+          <o>重新发明一种完全不同的建筑</o>
+          <o>只比较谁先举手</o>
+          <o>判断模型哪些地方好、哪些地方还不够</o>
+          <note>评估是判断模型做得怎么样。</note>
+        </q>
+        <q id="xiaoma-cns_p252_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p252_q4" license="CC-BY-NC-4.0">
+          <stem>评估后发现模型有不足，下一步更合适的做法是？</stem>
+          <o>针对不足改进模型</o>
+          <o>把不足藏起来不再看</o>
+          <o>不再做任何改动</o>
+          <o>只把模型换个名字</o>
+          <note>评估之后要按发现的不足去改进。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-2c1082fc9b959c" name="保护生物多样性" qcount="4">
+        <q id="xiaoma-cns_p254_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p254_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物是我国特有的珍稀动物？</stem>
+          <o>袋鼠</o>
+          <o>长颈鹿</o>
+          <o>企鹅</o>
+          <o>大熊猫</o>
+          <note>大熊猫是我国特有物种。</note>
+        </q>
+        <q id="xiaoma-cns_p254_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p254_q2" license="CC-BY-NC-4.0">
+          <stem>保护生物多样性最有效的措施是什么？</stem>
+          <o>建立自然保护区</o>
+          <o>大量捕猎</o>
+          <o>砍伐森林</o>
+          <o>引进大量外来物种</o>
+          <note>就地保护是最有效的方法。</note>
+        </q>
+        <q id="xiaoma-cns_p254_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p254_q3" license="CC-BY-NC-4.0">
+          <stem>一种生物灭绝后会怎样？</stem>
+          <o>很快又会出现</o>
+          <o>无法再生，可能影响其他生物</o>
+          <o>对别的生物没有影响</o>
+          <o>能用机器造出来</o>
+          <note>物种灭绝不可逆，会影响食物网。</note>
+        </q>
+        <q id="xiaoma-cns_p254_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p254_q4" license="CC-BY-NC-4.0">
+          <stem>保护生物多样性，主要是在保护什么？</stem>
+          <o>只保护一种宠物</o>
+          <o>只保护教室里的桌椅</o>
+          <o>多种多样的生物及其生存环境</o>
+          <o>只保护玩具</o>
+          <note>保护生物多样性就是保护丰富的生物和它们生活的环境。</note>
+        </q>
+      </topic>
+      <topic id="T-14e88dd4ec2dea" name="制作校园生物分布图" qcount="4">
+        <q id="xiaoma-cns_p253_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p253_q1" license="CC-BY-NC-4.0">
+          <stem>校园生物分布图主要用来表示什么？</stem>
+          <o>学生的座位</o>
+          <o>老师的办公室</o>
+          <o>各种生物在校园里的分布位置</o>
+          <o>上课时间</o>
+          <note>分布图记录生物生活的位置。</note>
+        </q>
+        <q id="xiaoma-cns_p253_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p253_q2" license="CC-BY-NC-4.0">
+          <stem>制作校园生物分布图，主要依据什么？</stem>
+          <o>学生的考试分数</o>
+          <o>食堂一天的菜单</o>
+          <o>一天的上课铃声</o>
+          <o>调查时记下的生物及其所在位置</o>
+          <note>分布图要依据生物在校园中的位置来制作。</note>
+        </q>
+        <q id="xiaoma-cns_p253_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p253_q3" license="CC-BY-NC-4.0">
+          <stem>校园生物分布图上，主要应该标出什么？</stem>
+          <o>生物出现在校园的哪些地方</o>
+          <o>每位同学的生日</o>
+          <o>教室里的课桌编号</o>
+          <o>放学后的作业</o>
+          <note>分布图要能看出生物在校园中的位置。</note>
+        </q>
+        <q id="xiaoma-cns_p253_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p253_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项更符合「制作校园生物分布图」？</stem>
+          <o>只给生物另起名字</o>
+          <o>把调查到的生物按所在位置画到校园图上</o>
+          <o>只统计全校人数</o>
+          <o>只画出天气符号</o>
+          <note>制作分布图是把生物和它们在校园中的位置对应起来。</note>
+        </q>
+      </topic>
+      <topic id="T-94ac0f4c40398a" name="古代生物的多样性" qcount="4">
+        <q id="xiaoma-cns_p214_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p214_q1" license="CC-BY-NC-4.0">
+          <stem>研究古代生物最重要的证据是什么？</stem>
+          <o>传说</o>
+          <o>动画片</o>
+          <o>玩具</o>
+          <o>化石</o>
+          <note>化石记录了古代生物。</note>
+        </q>
+        <q id="xiaoma-cns_p214_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p214_q2" license="CC-BY-NC-4.0">
+          <stem>化石主要能帮助我们了解什么？</stem>
+          <o>古代生物的种类和特点</o>
+          <o>明天的天气</o>
+          <o>教室座位</o>
+          <o>今天的食谱</o>
+          <note>化石是了解古代生物的重要证据。</note>
+        </q>
+        <q id="xiaoma-cns_p214_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p214_q3" license="CC-BY-NC-4.0">
+          <stem>地层中发现许多不同种类的化石，说明什么？</stem>
+          <o>古代只有一种生物</o>
+          <o>古代生物是多种多样的</o>
+          <o>古代没有生物</o>
+          <o>生物都长得一样</o>
+          <note>不同化石反映古代生物的多样性。</note>
+        </q>
+        <q id="xiaoma-cns_p214_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p214_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项更符合「古代生物的多样性」？</stem>
+          <o>古代只有现在这些生物</o>
+          <o>生物从来没有变化</o>
+          <o>古代生活过许多不同种类的生物</o>
+          <o>只有传说没有证据</o>
+          <note>化石等证据表明古代生物种类很多。</note>
+        </q>
+      </topic>
+      <topic id="T-3162efd7ac1ce8" name="多种多样的动物" qcount="4">
+        <q id="xiaoma-cns_p212_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p212_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物是无脊椎动物？</stem>
+          <o>青蛙</o>
+          <o>蜗牛</o>
+          <o>猫</o>
+          <o>麻雀</o>
+          <note>蜗牛体内没有脊柱。</note>
+        </q>
+        <q id="xiaoma-cns_p212_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p212_q2" license="CC-BY-NC-4.0">
+          <stem>鲸生活在海里，为什么属于哺乳动物而不是鱼？</stem>
+          <o>鲸很大</o>
+          <o>鲸会游泳</o>
+          <o>鲸用肺呼吸、胎生哺乳</o>
+          <o>鲸吃鱼</o>
+          <note>分类看主要特征。</note>
+        </q>
+        <q id="xiaoma-cns_p212_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p212_q3" license="CC-BY-NC-4.0">
+          <stem>青蛙幼体用鳃呼吸，成体主要用肺呼吸，皮肤辅助呼吸，它属于哪类？</stem>
+          <o>鱼类</o>
+          <o>爬行动物</o>
+          <o>哺乳动物</o>
+          <o>两栖动物</o>
+          <note>这是两栖动物的特点。</note>
+        </q>
+        <q id="xiaoma-cns_p212_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p212_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种动物属于爬行动物？</stem>
+          <o>蜥蜴</o>
+          <o>蝾螈</o>
+          <o>蝙蝠</o>
+          <o>海豚</o>
+          <note>蜥蜴体表有鳞片、用肺呼吸、在陆地产卵。</note>
+        </q>
+      </topic>
+      <topic id="T-61115cd1844a75" name="形形色色的植物" qcount="4">
+        <q id="xiaoma-cns_p211_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p211_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种植物不开花？</stem>
+          <o>蕨类植物（如肾蕨）</o>
+          <o>桃树</o>
+          <o>向日葵</o>
+          <o>水稻</o>
+          <note>蕨类用孢子繁殖，不开花。</note>
+        </q>
+        <q id="xiaoma-cns_p211_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p211_q2" license="CC-BY-NC-4.0">
+          <stem>苔藓植物一般生活在什么地方？</stem>
+          <o>干燥的沙漠</o>
+          <o>阴暗潮湿的地方</o>
+          <o>滚烫的岩石</o>
+          <o>深海底</o>
+          <note>苔藓需要湿润的环境。</note>
+        </q>
+        <q id="xiaoma-cns_p211_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p211_q3" license="CC-BY-NC-4.0">
+          <stem>松树的种子外面没有果皮包被，它属于什么植物？</stem>
+          <o>被子植物</o>
+          <o>蕨类植物</o>
+          <o>裸子植物</o>
+          <o>藻类植物</o>
+          <note>种子裸露的是裸子植物。</note>
+        </q>
+        <q id="xiaoma-cns_p211_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p211_q4" license="CC-BY-NC-4.0">
+          <stem>给植物分类，下面哪个标准最科学？</stem>
+          <o>叶子好不好看</o>
+          <o>价格高低</o>
+          <o>名字长短</o>
+          <o>是否开花、有无种子等结构特征</o>
+          <note>分类要根据生物的结构特征。</note>
+        </q>
+      </topic>
+      <topic id="T-1c68bf14d8661f" name="校园生物大搜索" qcount="4">
+        <q id="xiaoma-cns_p210_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p210_q1" license="CC-BY-NC-4.0">
+          <stem>调查校园生物时，下面哪种做法正确？</stem>
+          <o>把动物都捉回家</o>
+          <o>把花草都拔掉</o>
+          <o>踩死昆虫</o>
+          <o>观察记录，不伤害生物</o>
+          <note>调查要爱护生物。</note>
+        </q>
+        <q id="xiaoma-cns_p210_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p210_q2" license="CC-BY-NC-4.0">
+          <stem>在校园阴暗潮湿的墙角，最可能找到什么？</stem>
+          <o>苔藓和鼠妇</o>
+          <o>向日葵</o>
+          <o>仙人掌</o>
+          <o>麻雀巢</o>
+          <note>苔藓、鼠妇喜欢阴湿环境。</note>
+        </q>
+        <q id="xiaoma-cns_p210_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p210_q3" license="CC-BY-NC-4.0">
+          <stem>对不认识的植物，最好的办法是什么？</stem>
+          <o>随便起个名字</o>
+          <o>拍照后查图鉴或请教老师</o>
+          <o>尝一尝</o>
+          <o>不记录</o>
+          <note>借助工具书准确识别。</note>
+        </q>
+        <q id="xiaoma-cns_p210_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p210_q4" license="CC-BY-NC-4.0">
+          <stem>校园生物大搜索主要在做什么？</stem>
+          <o>只清点教室里的桌椅</o>
+          <o>只抄写课程表</o>
+          <o>在校园里寻找并调查有哪些生物</o>
+          <o>只测量操场跑道</o>
+          <note>这一课是调查校园里的生物。</note>
+        </q>
+      </topic>
+      <topic id="T-4118d79e68fafc" name="相貌各异的我们" qcount="4">
+        <q id="xiaoma-cns_p213_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p213_q1" license="CC-BY-NC-4.0">
+          <stem>孩子长得像父母，这种现象叫什么？</stem>
+          <o>变异</o>
+          <o>进化</o>
+          <o>遗传</o>
+          <o>适应</o>
+          <note>亲代特征传给子代叫遗传。</note>
+        </q>
+        <q id="xiaoma-cns_p213_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p213_q2" license="CC-BY-NC-4.0">
+          <stem>兄弟姐妹长得不完全一样，这种现象叫什么？</stem>
+          <o>遗传</o>
+          <o>繁殖</o>
+          <o>冬眠</o>
+          <o>变异</o>
+          <note>子代之间、子代和亲代之间的差异叫变异。</note>
+        </q>
+        <q id="xiaoma-cns_p213_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p213_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一项是可以遗传的特征？</stem>
+          <o>能否卷舌</o>
+          <o>说的方言</o>
+          <o>穿的衣服</o>
+          <o>后天的伤疤</o>
+          <note>卷舌能力由遗传决定。</note>
+        </q>
+        <q id="xiaoma-cns_p213_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p213_q4" license="CC-BY-NC-4.0">
+          <stem>「一母生九子，九子各不同」说明了什么？</stem>
+          <o>没有遗传</o>
+          <o>生物存在变异</o>
+          <o>生物不会繁殖</o>
+          <o>所有孩子一样</o>
+          <note>同一父母的孩子也有差异。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-0a2d757bb221b6" name="八颗行星" qcount="4">
+        <q id="xiaoma-cns_p255_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p255_q1" license="CC-BY-NC-4.0">
+          <stem>太阳系八大行星中，有美丽光环、最容易看到环的是哪颗？</stem>
+          <o>土星</o>
+          <o>水星</o>
+          <o>火星</o>
+          <o>金星</o>
+          <note>土星有明显的光环。</note>
+        </q>
+        <q id="xiaoma-cns_p255_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p255_q2" license="CC-BY-NC-4.0">
+          <stem>被称为「红色星球」的行星是哪一颗？</stem>
+          <o>金星</o>
+          <o>火星</o>
+          <o>木星</o>
+          <o>海王星</o>
+          <note>火星表面富含氧化铁，呈红色。</note>
+        </q>
+        <q id="xiaoma-cns_p255_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p255_q3" license="CC-BY-NC-4.0">
+          <stem>八大行星按离太阳从近到远，排在地球后面的是哪一颗？</stem>
+          <o>金星</o>
+          <o>水星</o>
+          <o>火星</o>
+          <o>土星</o>
+          <note>水、金、地、火、木、土、天王、海王。</note>
+        </q>
+        <q id="xiaoma-cns_p255_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p255_q4" license="CC-BY-NC-4.0">
+          <stem>太阳系一共有几颗行星？</stem>
+          <o>六颗</o>
+          <o>九颗</o>
+          <o>十二颗</o>
+          <o>八颗</o>
+          <note>太阳系有八颗行星。</note>
+        </q>
+      </topic>
+      <topic id="T-c91d2969414478" name="夏季星空" qcount="4">
+        <q id="xiaoma-cns_p256_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p256_q1" license="CC-BY-NC-4.0">
+          <stem>夏季夜空中，织女星、牛郎星、天津四组成的是什么？</stem>
+          <o>北斗七星</o>
+          <o>夏季大三角</o>
+          <o>猎户座腰带</o>
+          <o>冬季大三角</o>
+          <note>它们分别属于天琴座、天鹰座和天鹅座。</note>
+        </q>
+        <q id="xiaoma-cns_p256_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p256_q2" license="CC-BY-NC-4.0">
+          <stem>织女星属于哪个星座？</stem>
+          <o>天鹰座</o>
+          <o>天鹅座</o>
+          <o>天琴座</o>
+          <o>猎户座</o>
+          <note>织女星是天琴座中的亮星。</note>
+        </q>
+        <q id="xiaoma-cns_p256_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p256_q3" license="CC-BY-NC-4.0">
+          <stem>牛郎星属于哪个星座？</stem>
+          <o>天琴座</o>
+          <o>大熊座</o>
+          <o>小熊座</o>
+          <o>天鹰座</o>
+          <note>牛郎星是天鹰座中的亮星。</note>
+        </q>
+        <q id="xiaoma-cns_p256_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p256_q4" license="CC-BY-NC-4.0">
+          <stem>夏季夜空里比较显眼的星座是哪一个？</stem>
+          <o>天蝎座</o>
+          <o>猎户座</o>
+          <o>金牛座</o>
+          <o>双子座</o>
+          <note>天蝎座是夏季夜空中的著名星座。</note>
+        </q>
+      </topic>
+      <topic id="T-65f016445dfff3" name="太阳系大家庭" qcount="4">
+        <q id="xiaoma-cns_p215_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p215_q1" license="CC-BY-NC-4.0">
+          <stem>太阳系的中心天体是什么？</stem>
+          <o>太阳</o>
+          <o>地球</o>
+          <o>月球</o>
+          <o>木星</o>
+          <note>行星都绕太阳转。</note>
+        </q>
+        <q id="xiaoma-cns_p215_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p215_q2" license="CC-BY-NC-4.0">
+          <stem>太阳系这个大家庭里，绕着行星转动的天体一般叫什么？</stem>
+          <o>恒星</o>
+          <o>卫星</o>
+          <o>星座</o>
+          <o>银河</o>
+          <note>卫星绕行星运行，月球就是地球的卫星。</note>
+        </q>
+        <q id="xiaoma-cns_p215_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p215_q3" license="CC-BY-NC-4.0">
+          <stem>太阳系里，除了太阳和行星，还有一类较小的天体也绕太阳运行，它叫什么？</stem>
+          <o>星座</o>
+          <o>银河系</o>
+          <o>小行星</o>
+          <o>北极星</o>
+          <note>小行星是太阳系大家庭的成员。</note>
+        </q>
+        <q id="xiaoma-cns_p215_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p215_q4" license="CC-BY-NC-4.0">
+          <stem>太阳系主要包括哪些成员？</stem>
+          <o>只有地球和月球</o>
+          <o>只有星座和云</o>
+          <o>只有风和雨</o>
+          <o>太阳、行星、卫星和小行星等</o>
+          <note>太阳系由太阳以及绕它运行的行星、卫星、小行星等组成。</note>
+        </q>
+      </topic>
+      <topic id="T-90364f3d5d673d" name="探索宇宙" qcount="4">
+        <q id="xiaoma-cns_p257_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p257_q1" license="CC-BY-NC-4.0">
+          <stem>我国第一位进入太空的航天员是谁？</stem>
+          <o>钱学森</o>
+          <o>袁隆平</o>
+          <o>杨利伟</o>
+          <o>邓稼先</o>
+          <note>2003 年杨利伟乘神舟五号进入太空。</note>
+        </q>
+        <q id="xiaoma-cns_p257_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p257_q2" license="CC-BY-NC-4.0">
+          <stem>我国「嫦娥」系列探测器主要探测的天体是什么？</stem>
+          <o>火星</o>
+          <o>太阳</o>
+          <o>木星</o>
+          <o>月球</o>
+          <note>嫦娥工程是我国的探月工程。</note>
+        </q>
+        <q id="xiaoma-cns_p257_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p257_q3" license="CC-BY-NC-4.0">
+          <stem>人类探索宇宙，常常借助什么？</stem>
+          <o>望远镜和航天器</o>
+          <o>只靠猜测</o>
+          <o>温度计</o>
+          <o>天平</o>
+          <note>观测和探测是探索宇宙的重要方式。</note>
+        </q>
+        <q id="xiaoma-cns_p257_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p257_q4" license="CC-BY-NC-4.0">
+          <stem>航天员乘坐航天器离开地球，主要是在做什么？</stem>
+          <o>测量教室温度</o>
+          <o>探索太空</o>
+          <o>观察校园里的植物</o>
+          <o>称量物体的质量</o>
+          <note>进入太空是人类探索宇宙的一种方式。</note>
+        </q>
+      </topic>
+      <topic id="T-f5e4e9798e6c4d" name="日食" qcount="4">
+        <q id="xiaoma-cns_p216_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p216_q1" license="CC-BY-NC-4.0">
+          <stem>如图，发生日食时，运行到太阳和地球之间、挡住太阳光的天体 X 是什么？</stem>
+          <img src="img/a6a535915db24aa8bd55.svg" />
+          <o>火星</o>
+          <o>月球</o>
+          <o>金星</o>
+          <o>彗星</o>
+          <note>日食时月球运行到太阳和地球之间，挡住了射向地球的太阳光。</note>
+        </q>
+        <q id="xiaoma-cns_p216_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p216_q2" license="CC-BY-NC-4.0">
+          <stem>日食通常发生在农历的哪一天？</stem>
+          <o>十五（满月）</o>
+          <o>初八</o>
+          <o>初一（新月）</o>
+          <o>二十三</o>
+          <note>新月时月球位于日地之间。</note>
+        </q>
+        <q id="xiaoma-cns_p216_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p216_q3" license="CC-BY-NC-4.0">
+          <stem>日全食和日偏食有什么不同？</stem>
+          <o>日全食发生在晚上，日偏食发生在白天</o>
+          <o>日全食是地球挡住太阳，日偏食是云挡住太阳</o>
+          <o>日全食时太阳更亮，日偏食时太阳完全看不见</o>
+          <o>日全食时太阳完全被月球挡住，日偏食时只挡住一部分</o>
+          <note>日全食是月球把太阳完全遮住，日偏食只遮住太阳的一部分。</note>
+        </q>
+        <q id="xiaoma-cns_p216_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p216_q4" license="CC-BY-NC-4.0">
+          <stem>观察日食时，正确的做法是什么？</stem>
+          <o>用专用的日食观测镜</o>
+          <o>用肉眼直视</o>
+          <o>用普通墨镜长时间看</o>
+          <o>用望远镜直接看</o>
+          <note>直视会损伤眼睛。</note>
+        </q>
+      </topic>
+      <topic id="T-99e0c273781c95" name="浩瀚的宇宙" qcount="4">
+        <q id="xiaoma-cns_p218_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p218_q1" license="CC-BY-NC-4.0">
+          <stem>太阳系所在的星系叫什么？</stem>
+          <o>仙女星系</o>
+          <o>太阳星系</o>
+          <o>月亮系</o>
+          <o>银河系</o>
+          <note>太阳系位于银河系中。</note>
+        </q>
+        <q id="xiaoma-cns_p218_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p218_q2" license="CC-BY-NC-4.0">
+          <stem>天文学上常用什么单位表示恒星之间的距离？</stem>
+          <o>光年</o>
+          <o>千米</o>
+          <o>米</o>
+          <o>小时</o>
+          <note>光年是光在一年中走过的距离。</note>
+        </q>
+        <q id="xiaoma-cns_p218_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p218_q3" license="CC-BY-NC-4.0">
+          <stem>和太阳系相比，宇宙怎么样？</stem>
+          <o>差不多一样大</o>
+          <o>广阔得多</o>
+          <o>比太阳系小</o>
+          <o>只有太阳和地球</o>
+          <note>宇宙包含许许多多星系，比太阳系广阔得多。</note>
+        </q>
+        <q id="xiaoma-cns_p218_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p218_q4" license="CC-BY-NC-4.0">
+          <stem>银河系是宇宙的全部吗？</stem>
+          <o>是，宇宙只有银河系</o>
+          <o>是，宇宙只有太阳系</o>
+          <o>不是，宇宙中还有许许多多星系</o>
+          <o>是，宇宙只有地球和月球</o>
+          <note>银河系只是浩瀚宇宙中的一个星系。</note>
+        </q>
+      </topic>
+      <topic id="T-303e7bbef743b6" name="认识星座" qcount="4">
+        <q id="xiaoma-cns_p217_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p217_q1" license="CC-BY-NC-4.0">
+          <stem>北斗七星属于哪个星座？</stem>
+          <o>小熊座</o>
+          <o>猎户座</o>
+          <o>大熊座</o>
+          <o>天鹰座</o>
+          <note>北斗七星是大熊座的一部分。</note>
+        </q>
+        <q id="xiaoma-cns_p217_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p217_q2" license="CC-BY-NC-4.0">
+          <stem>沿北斗七星勺口两颗星的连线延长约 5 倍，可以找到什么？</stem>
+          <o>织女星</o>
+          <o>太阳</o>
+          <o>火星</o>
+          <o>北极星</o>
+          <note>这是寻找北极星的方法。</note>
+        </q>
+        <q id="xiaoma-cns_p217_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p217_q3" license="CC-BY-NC-4.0">
+          <stem>北极星属于哪个星座？</stem>
+          <o>小熊座</o>
+          <o>大熊座</o>
+          <o>猎户座</o>
+          <o>天鹅座</o>
+          <note>北极星是小熊座中的亮星。</note>
+        </q>
+        <q id="xiaoma-cns_p217_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p217_q4" license="CC-BY-NC-4.0">
+          <stem>观察星座时，用什么工具可以帮助我们找星？</stem>
+          <o>温度计</o>
+          <o>活动星图</o>
+          <o>放大镜</o>
+          <o>天平</o>
+          <note>活动星图可以显示当时可见的星空。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第4单元" type="单元">
+      <topic id="T-75505fa3fd3208" name="产生气体的变化" qcount="4">
+        <q id="xiaoma-cns_p220_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p220_q1" license="CC-BY-NC-4.0">
+          <stem>小苏打和白醋混合时会看到什么？</stem>
+          <o>没有变化</o>
+          <o>产生大量气泡</o>
+          <o>变成固体冰块</o>
+          <o>发出强光</o>
+          <note>两者反应产生二氧化碳气体。</note>
+        </q>
+        <q id="xiaoma-cns_p220_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p220_q2" license="CC-BY-NC-4.0">
+          <stem>小苏打和白醋反应产生的气体是什么？</stem>
+          <o>氧气</o>
+          <o>氢气</o>
+          <o>二氧化碳</o>
+          <o>水蒸气</o>
+          <note>生成的气体是二氧化碳。</note>
+        </q>
+        <q id="xiaoma-cns_p220_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p220_q3" license="CC-BY-NC-4.0">
+          <stem>把燃着的小木条伸进装有这种气体的杯中，会怎样？</stem>
+          <o>燃得更旺</o>
+          <o>爆炸</o>
+          <o>没有变化</o>
+          <o>熄灭</o>
+          <note>二氧化碳不支持燃烧。</note>
+        </q>
+        <q id="xiaoma-cns_p220_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p220_q4" license="CC-BY-NC-4.0">
+          <stem>这个反应属于什么变化，为什么？</stem>
+          <o>化学变化，因为产生了新物质二氧化碳</o>
+          <o>物理变化，因为只冒泡</o>
+          <o>物理变化，因为没颜色</o>
+          <o>没有变化</o>
+          <note>产生了新物质就是化学变化。</note>
+        </q>
+      </topic>
+      <topic id="T-d84dcbf0861c18" name="厨房里的物质与变化" qcount="4">
+        <q id="xiaoma-cns_p219_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p219_q1" license="CC-BY-NC-4.0">
+          <stem>把纸撕成碎片，这是什么变化？</stem>
+          <o>物理变化</o>
+          <o>化学变化</o>
+          <o>生命变化</o>
+          <o>没有变化</o>
+          <note>没有产生新物质，是物理变化。</note>
+        </q>
+        <q id="xiaoma-cns_p219_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p219_q2" license="CC-BY-NC-4.0">
+          <stem>把面包烤焦变黑，这是什么变化？</stem>
+          <o>物理变化</o>
+          <o>化学变化</o>
+          <o>状态变化</o>
+          <o>形状变化</o>
+          <note>烤焦产生了新物质（炭）。</note>
+        </q>
+        <q id="xiaoma-cns_p219_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p219_q3" license="CC-BY-NC-4.0">
+          <stem>判断物理变化和化学变化的根本依据是什么？</stem>
+          <o>是否改变了形状</o>
+          <o>是否改变了颜色</o>
+          <o>是否产生了新的物质</o>
+          <o>是否发出了声音</o>
+          <note>有新物质生成的是化学变化。</note>
+        </q>
+        <q id="xiaoma-cns_p219_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p219_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一个是化学变化？</stem>
+          <o>冰化成水</o>
+          <o>把萝卜切丝</o>
+          <o>糖溶解在水里</o>
+          <o>铁锅生锈</o>
+          <note>铁锈是新物质。</note>
+        </q>
+      </topic>
+      <topic id="T-c0733bc72e572e" name="发现变化中的新物质" qcount="4">
+        <q id="xiaoma-cns_p221_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p221_q1" license="CC-BY-NC-4.0">
+          <stem>蜡烛燃烧时，下面哪个现象说明有新物质生成？</stem>
+          <o>蜡烛熔化成液体</o>
+          <o>蜡油凝固</o>
+          <o>罩在火焰上方的干冷玻璃片上出现小水珠</o>
+          <o>蜡烛变短</o>
+          <note>燃烧生成了水和炭黑等新物质。</note>
+        </q>
+        <q id="xiaoma-cns_p221_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p221_q2" license="CC-BY-NC-4.0">
+          <stem>在淀粉上滴碘酒变蓝，属于什么变化？</stem>
+          <o>物理变化</o>
+          <o>状态变化</o>
+          <o>溶解</o>
+          <o>化学变化</o>
+          <note>生成了新的蓝色物质。</note>
+        </q>
+        <q id="xiaoma-cns_p221_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p221_q3" license="CC-BY-NC-4.0">
+          <stem>发现变化中的新物质，主要看什么？</stem>
+          <o>变化后出现了与原来不同的物质</o>
+          <o>只看物体有没有被移动</o>
+          <o>只看形状有没有改变</o>
+          <o>只看有没有发出声音</o>
+          <note>新物质是变化后生成的、与原来不同的物质。</note>
+        </q>
+        <q id="xiaoma-cns_p221_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p221_q4" license="CC-BY-NC-4.0">
+          <stem>铁在潮湿空气中表面出现铁锈，铁锈和原来的铁相比说明什么？</stem>
+          <o>铁锈仍是原来的铁</o>
+          <o>铁锈是变化中生成的新物质</o>
+          <o>铁锈说明铁只改变了形状</o>
+          <o>铁锈说明没有发生变化</o>
+          <note>铁锈的性质和铁不同，是新生成的物质。</note>
+        </q>
+      </topic>
+      <topic id="T-44515b6eee9d7c" name="变化中伴随的现象" qcount="4">
+        <q id="xiaoma-cns_p258_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p258_q1" license="CC-BY-NC-4.0">
+          <stem>化学变化常伴随哪些现象？</stem>
+          <o>只有形状变化</o>
+          <o>什么现象都没有</o>
+          <o>只是位置变化</o>
+          <o>发光发热、变色、产生气体</o>
+          <note>这些现象可帮助判断化学变化。</note>
+        </q>
+        <q id="xiaoma-cns_p258_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p258_q2" license="CC-BY-NC-4.0">
+          <stem>电灯通电发光发热，是化学变化吗？</stem>
+          <o>不是，没有产生新物质</o>
+          <o>是，因为发光</o>
+          <o>是，因为发热</o>
+          <o>是，因为用电</o>
+          <note>有发光发热现象，不一定是化学变化。</note>
+        </q>
+        <q id="xiaoma-cns_p258_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p258_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一项属于变化中常伴随的现象？</stem>
+          <o>只把物体搬到别处</o>
+          <o>变色或产生气体</o>
+          <o>只用尺子量长度</o>
+          <o>只把物品放进柜子</o>
+          <note>变色、产生气体是变化过程中可能一起出现的现象。</note>
+        </q>
+        <q id="xiaoma-cns_p258_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p258_q4" license="CC-BY-NC-4.0">
+          <stem>双手摩擦会发热，但没有产生新物质。这个例子说明什么？</stem>
+          <o>发热就一定产生了新物质</o>
+          <o>摩擦后双手变成了新物质</o>
+          <o>发热不一定是化学变化</o>
+          <o>没有新物质就不可能发热</o>
+          <note>发热是可能伴随的现象，不能单独说明产生了新物质。</note>
+        </q>
+      </topic>
+      <topic id="T-0977ccb7de736b" name="地球家园的化学变化" qcount="4">
+        <q id="xiaoma-cns_p222_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p222_q1" license="CC-BY-NC-4.0">
+          <stem>铁制品在潮湿空气中生锈，属于什么变化？</stem>
+          <o>物理变化</o>
+          <o>只是形状变化</o>
+          <o>没有变化</o>
+          <o>化学变化</o>
+          <note>铁锈是新生成的物质，所以生锈是化学变化。</note>
+        </q>
+        <q id="xiaoma-cns_p222_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p222_q2" license="CC-BY-NC-4.0">
+          <stem>防止铁制品生锈，可以怎样做？</stem>
+          <o>刷油漆或保持干燥</o>
+          <o>经常浸在水里</o>
+          <o>放在潮湿的地方</o>
+          <o>用盐水擦</o>
+          <note>隔绝水和空气可以防锈。</note>
+        </q>
+        <q id="xiaoma-cns_p222_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p222_q3" license="CC-BY-NC-4.0">
+          <stem>木柴在空气中燃烧，属于什么变化？</stem>
+          <o>物理变化</o>
+          <o>化学变化</o>
+          <o>只是位置变化</o>
+          <o>没有变化</o>
+          <note>燃烧生成了与原来不同的新物质。</note>
+        </q>
+        <q id="xiaoma-cns_p222_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p222_q4" license="CC-BY-NC-4.0">
+          <stem>酸雨腐蚀大理石雕像，这是什么变化，造成的影响是？</stem>
+          <o>物理变化，没有影响</o>
+          <o>化学变化，让雕像更漂亮</o>
+          <o>化学变化，会损坏文物和建筑</o>
+          <o>物理变化，让雕像更结实</o>
+          <note>酸雨与大理石发生反应，产生新物质，会损坏文物和建筑。</note>
+        </q>
+      </topic>
+      <topic id="T-0fec52a52c7bad" name="生命体中的化学变化" qcount="4">
+        <q id="xiaoma-cns_p259_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p259_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪个是生命体中的化学变化？</stem>
+          <o>食物在体内被消化分解</o>
+          <o>伸了个懒腰</o>
+          <o>头发被剪短</o>
+          <o>出汗变干</o>
+          <note>消化过程中食物变成新物质。</note>
+        </q>
+        <q id="xiaoma-cns_p259_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p259_q2" license="CC-BY-NC-4.0">
+          <stem>绿色植物的光合作用属于什么变化？</stem>
+          <o>物理变化</o>
+          <o>化学变化</o>
+          <o>状态变化</o>
+          <o>位置变化</o>
+          <note>光合作用中，二氧化碳和水变成了养料和氧气。</note>
+        </q>
+        <q id="xiaoma-cns_p259_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p259_q3" license="CC-BY-NC-4.0">
+          <stem>人呼吸时，身体利用氧气并产生二氧化碳，这属于什么变化？</stem>
+          <o>物理变化</o>
+          <o>只是空气进出</o>
+          <o>化学变化</o>
+          <o>位置变化</o>
+          <note>呼吸过程中物质发生了变化，生成了新的物质。</note>
+        </q>
+        <q id="xiaoma-cns_p259_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p259_q4" license="CC-BY-NC-4.0">
+          <stem>食物在体内被消化后变成能被吸收的物质，这说明什么？</stem>
+          <o>消化只是把食物切碎，没有新物质</o>
+          <o>消化是位置变化</o>
+          <o>消化后食物和原来完全一样</o>
+          <o>消化过程中发生了化学变化</o>
+          <note>消化把食物变成了新的、能被身体利用的物质。</note>
+        </q>
+      </topic>
+      <topic id="T-4d961ed24071e0" name="美丽的化学变化" qcount="4">
+        <q id="xiaoma-cns_p260_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p260_q1" license="CC-BY-NC-4.0">
+          <stem>节日夜空中的烟花绽放，发出彩色的光，这主要是什么变化？</stem>
+          <o>物理变化</o>
+          <o>化学变化</o>
+          <o>只是位置移动</o>
+          <o>没有变化</o>
+          <note>烟花燃烧时产生新物质，并伴随发光、变色。</note>
+        </q>
+        <q id="xiaoma-cns_p260_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p260_q2" license="CC-BY-NC-4.0">
+          <stem>有些化学变化会让物质呈现新的颜色。这种变色说明什么？</stem>
+          <o>一定只是把物体搬了地方</o>
+          <o>颜色变了就一定没有新物质</o>
+          <o>可能生成了新物质</o>
+          <o>变色只说明物体被剪短了</o>
+          <note>变色常常伴随化学变化，提示可能有新物质生成。</note>
+        </q>
+        <q id="xiaoma-cns_p260_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p260_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一种更适合称为美丽的化学变化？</stem>
+          <o>把纸撕成碎片</o>
+          <o>冰融化成水</o>
+          <o>把石块搬到别处</o>
+          <o>烟花在夜空中绽放成彩色</o>
+          <note>烟花燃放既产生新物质，又有美丽的光和颜色。</note>
+        </q>
+        <q id="xiaoma-cns_p260_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p260_q4" license="CC-BY-NC-4.0">
+          <stem>化学变化看起来可以怎样？</stem>
+          <o>也可以很美丽，例如发光、变色</o>
+          <o>只能造成破坏</o>
+          <o>一定没有颜色变化</o>
+          <o>一定不能发光</o>
+          <note>发光、变色等现象可以让化学变化显得美丽。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+</bank>

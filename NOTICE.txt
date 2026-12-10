@@ -1,0 +1,74 @@
+来源与构建说明
+==============
+
+本项目是 Habitica 的离线单机改编版。
+
+上游项目
+--------
+Habitica（原名 HabitRPG）
+https://github.com/HabitRPG/habitica
+版本 5.53.1，提交 7066f807ce73273a5830b9dbc373457c0576c02a（2026-12-01）
+许可证：GNU GPL v3.0（见 LICENSE-GPL-3.0.txt）
+
+本版本做了什么
+--------------
+1. 复用上游 website/common/script 中的游戏规则库（任务打分、属性计算、掉落、
+   技能、成就判定、物品与副本内容数据），通过 esbuild 打包为可在浏览器直接运行的模块。
+2. 复用上游 website/common/locales/zh 的官方中文词条（9264 条）。
+3. 重写界面层与存档层：纯 HTML/CSS/原生 JS，无框架、无网络请求，
+   数据保存于浏览器 localStorage。
+4. 移除全部联网、多人与付费功能：账号、服务器、数据库、组队、公会、聊天、
+   私信、挑战、世界首领、支付、邮件、推送、开放 API、管理后台。
+
+目录结构
+--------
+index.html               单文件应用（样式、脚本、内容数据、中文词条全部内联）
+README.txt               使用说明
+NOTICE.txt               本文件
+LICENSE-GPL-3.0.txt      GPL v3.0 许可证全文
+source/build.mjs         构建脚本（把源码与规则库合并为单文件）
+source/src/*.js          应用源码：核心、任务、角色、商店、副本、成就、设置、外壳
+source/src/style.css     样式
+source/vendor/shared.iife.js   已打包的游戏规则库（由上游 common/script 编译而来）
+source/vendor/locale-zh.json   中文词条（9264 条，取自上游 locales/zh）
+
+重新构建
+--------
+本包已包含重建所需的全部文件，不需要上游仓库，只要装 Node.js：
+
+  cd source
+  node build.mjs
+
+build.mjs 会读取 vendor 下的规则库与词条、src 下的源码与样式，在上一级目录
+生成新的 index.html。整个过程不联网。
+
+若需要从上游源码重新编译规则库，则需：
+  git clone https://github.com/HabitRPG/habitica
+  cd habitica && git checkout 7066f80
+  用 esbuild 打包 website/common/script/index.js 为 IIFE（全局名 HV，
+  format=iife，global-name=HV，platform=browser，并把 ../i18n 指向空实现），
+  输出替换 source/vendor/shared.iife.js 即可。
+
+GPL 合规说明
+------------
+本包分发的是基于 GPL v3.0 程序的衍生作品。本包已附带本版本的全部源码
+（source 目录，含规则库编译产物与中文词条数据）。上游完整源代码可从
+https://github.com/HabitRPG/habitica 按提交 7066f807ce73273a5830b9dbc373457c0576c02a 获取。
+
+素材来源（全部取自原版 Habitica 仓库与其官方素材站，未自行绘制）
+--------------------------------------------------------------
+assets/images/   官方像素素材 10511 张：装备、头像部件（肤色/衣服/发型/刘海/花饰）、
+                 宠物、坐骑、蛋、孵化药水、食物、副本卷轴、首领图、成就徽章。
+                 清单取自官方 spritesmith-main.css（website/client/src/assets/css/sprites）。
+assets/icons/    官方 SVG 图标 183 个：导航、金币、宝石、生命/经验/法力、职业、勾选编辑删除等。
+assets/audio/    官方 15 套音效主题（每套 Plus_Habit / Level_Up / Achievement_Unlocked 等事件），
+                 mp3 格式。wattsTheme/Chat.mp3 在原项目中为空文件，已剔除。
+字体：未内嵌。界面使用系统字体，不联网加载 Google Fonts。
+
+素材版权
+--------
+这些素材归 Habitica 项目及其作者所有，按原仓库声明：
+- 代码：GPL v3.0
+- 素材（HabitRPG 设计部分）：CC-BY-NC-SA 3.0（非商业、相同方式共享）
+- 素材（Mozilla BrowserQuest 设计部分）：CC-BY-SA 3.0
+因此本包仅供个人与非商业用途；分享时请保留本说明与许可证。

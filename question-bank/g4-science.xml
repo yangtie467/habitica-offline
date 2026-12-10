@@ -1,0 +1,1658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bank format="1" subject="science" grade="4" textbook="多来源综合题库">
+  <book term="up" title="四年级上册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-c0dd1f2ce178a5" name="感受空气" qcount="4">
+        <q id="xiaoma-cns_p100_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p100_q1" license="CC-BY-NC-4.0">
+          <stem>空气有颜色和气味吗？</stem>
+          <o>是白色的</o>
+          <o>通常无色无味</o>
+          <o>有甜味</o>
+          <o>是蓝色有香味</o>
+          <note>干净的空气无色、无味、透明。</note>
+        </q>
+        <q id="xiaoma-cns_p100_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p100_q2" license="CC-BY-NC-4.0">
+          <stem>把装满空气的塑料袋口扎紧，用手压一压，感觉到什么？</stem>
+          <o>什么都没有</o>
+          <o>袋子是空的瘪的</o>
+          <o>袋子鼓鼓的，有东西顶着手</o>
+          <o>袋子里有水</o>
+          <note>袋里充满了空气。</note>
+        </q>
+        <q id="xiaoma-cns_p100_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p100_q3" license="CC-BY-NC-4.0">
+          <stem>空气有固定的形状吗？</stem>
+          <o>有，是圆的</o>
+          <o>有，是方的</o>
+          <o>有，像云一样</o>
+          <o>没有，装在什么容器里就是什么形状</o>
+          <note>空气是气体，没有固定形状。</note>
+        </q>
+        <q id="xiaoma-cns_p100_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p100_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一项最能说明空气是会流动的？</stem>
+          <o>打开门，屋里的烟往外飘</o>
+          <o>石头放着不动</o>
+          <o>冰块慢慢化成水</o>
+          <o>铁钉生锈</o>
+          <note>烟随着流动的空气飘出去。</note>
+        </q>
+      </topic>
+      <topic id="T-964e85beb11964" name="我们来做「热气球」" qcount="4">
+        <q id="xiaoma-cns_p105_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p105_q1" license="CC-BY-NC-4.0">
+          <stem>热气球能升空，是因为里面的空气怎样？</stem>
+          <o>被冷却</o>
+          <o>变成水</o>
+          <o>被加热，变轻上升</o>
+          <o>变成固体</o>
+          <note>热空气比冷空气轻，会上升。</note>
+        </q>
+        <q id="xiaoma-cns_p105_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p105_q2" license="CC-BY-NC-4.0">
+          <stem>把塑料袋口朝下放在热水上方，松手后袋子会怎样？</stem>
+          <o>往下掉</o>
+          <o>不动</o>
+          <o>爆炸</o>
+          <o>向上飘</o>
+          <note>袋里的空气受热上升。</note>
+        </q>
+        <q id="xiaoma-cns_p105_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p105_q3" license="CC-BY-NC-4.0">
+          <stem>冷空气和热空气相比，哪个会往下沉？</stem>
+          <o>冷空气</o>
+          <o>热空气</o>
+          <o>一样</o>
+          <o>都不会动</o>
+          <note>冷空气较重，会下沉。</note>
+        </q>
+        <q id="xiaoma-cns_p105_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p105_q4" license="CC-BY-NC-4.0">
+          <stem>孔明灯里的火熄灭后，灯会怎样？</stem>
+          <o>升得更快</o>
+          <o>慢慢下降</o>
+          <o>停在空中不动</o>
+          <o>变大</o>
+          <note>空气冷却后不再上升，灯就下降。</note>
+        </q>
+      </topic>
+      <topic id="T-c958f19ebf7769" name="空气占据的空间会改变吗" qcount="4">
+        <q id="xiaoma-cns_p102_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p102_q1" license="CC-BY-NC-4.0">
+          <stem>用手指堵住注射器口，向里推活塞，会怎样？</stem>
+          <o>一点推不动</o>
+          <o>推到底不弹回</o>
+          <o>注射器会消失</o>
+          <o>能推进一些，松手后活塞弹回</o>
+          <note>空气能被压缩，被压缩后有弹性。</note>
+        </q>
+        <q id="xiaoma-cns_p102_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p102_q2" license="CC-BY-NC-4.0">
+          <stem>空气被压缩后，占据的空间怎样变化？</stem>
+          <o>变小</o>
+          <o>变大</o>
+          <o>不变</o>
+          <o>变成零</o>
+          <note>压缩就是体积变小。</note>
+        </q>
+        <q id="xiaoma-cns_p102_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p102_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪样东西利用了压缩空气？</stem>
+          <o>木头积木</o>
+          <o>打足气的篮球</o>
+          <o>铁锤</o>
+          <o>纸盒</o>
+          <note>球里压缩的空气让球有弹性。</note>
+        </q>
+        <q id="xiaoma-cns_p102_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p102_q4" license="CC-BY-NC-4.0">
+          <stem>打气筒向轮胎打气，每推一次活塞，轮胎里的空气怎样？</stem>
+          <o>越来越少</o>
+          <o>不变</o>
+          <o>越来越多，被压得越来越紧</o>
+          <o>全部跑掉</o>
+          <note>打气筒把空气不断压进轮胎。</note>
+        </q>
+      </topic>
+      <topic id="T-e659c75434ec27" name="空气有质量吗" qcount="4">
+        <q id="xiaoma-cns_p103_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p103_q1" license="CC-BY-NC-4.0">
+          <stem>在平衡的木棍两端各挂一个瘪气球，把一个气球吹大后再挂回，木棍会怎样？</stem>
+          <o>吹大的一端下沉</o>
+          <o>吹大的一端上翘</o>
+          <o>保持平衡</o>
+          <o>木棍断开</o>
+          <note>多了空气，就多了质量。</note>
+        </q>
+        <q id="xiaoma-cns_p103_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p103_q2" license="CC-BY-NC-4.0">
+          <stem>这个实验说明空气怎样？</stem>
+          <o>空气没有质量</o>
+          <o>空气有质量</o>
+          <o>空气是液体</o>
+          <o>空气会变色</o>
+          <note>空气虽轻，但有质量。</note>
+        </q>
+        <q id="xiaoma-cns_p103_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p103_q3" license="CC-BY-NC-4.0">
+          <stem>为了让实验结果更准确，两个气球在开始时应该怎样？</stem>
+          <o>一大一小</o>
+          <o>一个红一个蓝就行</o>
+          <o>一样大小、一样重</o>
+          <o>随便</o>
+          <note>保证只有空气多少不同。</note>
+        </q>
+        <q id="xiaoma-cns_p103_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p103_q4" license="CC-BY-NC-4.0">
+          <stem>一只篮球打足气后放在精密天平上称，比漏气时重了 3 克，这说明什么？</stem>
+          <o>篮球变大了</o>
+          <o>天平坏了</o>
+          <o>篮球吸了水</o>
+          <o>打进去的空气约有 3 克</o>
+          <note>增加的质量来自打进去的空气。</note>
+        </q>
+      </topic>
+      <topic id="T-35b044e78645da" name="空气流动有力量" qcount="4">
+        <q id="xiaoma-cns_p104_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p104_q1" license="CC-BY-NC-4.0">
+          <stem>流动的空气叫什么？</stem>
+          <o>雨</o>
+          <o>风</o>
+          <o>雾</o>
+          <o>雷</o>
+          <note>风就是流动的空气。</note>
+        </q>
+        <q id="xiaoma-cns_p104_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p104_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一样是利用风的力量？</stem>
+          <o>用火烧水</o>
+          <o>用电点灯</o>
+          <o>帆船航行</o>
+          <o>用水浇花</o>
+          <note>帆借风力推动船。</note>
+        </q>
+        <q id="xiaoma-cns_p104_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p104_q3" license="CC-BY-NC-4.0">
+          <stem>吹气球后松手，气球会向哪个方向飞？</stem>
+          <o>和气流同方向</o>
+          <o>原地不动</o>
+          <o>竖直落下</o>
+          <o>和气流喷出相反的方向</o>
+          <note>气流向后喷，气球向前飞。</note>
+        </q>
+        <q id="xiaoma-cns_p104_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p104_q4" license="CC-BY-NC-4.0">
+          <stem>风车转得越快，通常说明什么？</stem>
+          <o>风越大</o>
+          <o>风越小</o>
+          <o>没有风</o>
+          <o>风车越重</o>
+          <note>风力越大，推动风车越快。</note>
+        </q>
+      </topic>
+      <topic id="T-40f078d78b99fd" name="空气能占据空间吗" qcount="4">
+        <q id="xiaoma-cns_p101_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p101_q1" license="CC-BY-NC-4.0">
+          <stem>如图，把塞着纸团的杯子竖直倒扣压入水中，纸团会湿吗？</stem>
+          <img src="img/e0172a8c06384e1d9f1e.svg" />
+          <o>会全湿</o>
+          <o>会变成水</o>
+          <o>不会湿</o>
+          <o>会浮出来</o>
+          <note>杯内的空气占据空间，水进不去。</note>
+        </q>
+        <q id="xiaoma-cns_p101_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p101_q2" license="CC-BY-NC-4.0">
+          <stem>把倒扣在水中的杯子倾斜，会看到什么？</stem>
+          <o>什么也没有</o>
+          <o>杯子变大</o>
+          <o>水变成冰</o>
+          <o>有气泡冒出，水进入杯中</o>
+          <note>空气跑出来，水就进去了。</note>
+        </q>
+        <q id="xiaoma-cns_p101_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p101_q3" license="CC-BY-NC-4.0">
+          <stem>这个实验说明了什么？</stem>
+          <o>空气占据空间</o>
+          <o>空气有颜色</o>
+          <o>水不占空间</o>
+          <o>纸团防水</o>
+          <note>空气虽然看不见，但占据空间。</note>
+        </q>
+        <q id="xiaoma-cns_p101_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p101_q4" license="CC-BY-NC-4.0">
+          <stem>往装满沙子的瓶子里慢慢倒水，会冒出气泡，说明什么？</stem>
+          <o>沙子里有水</o>
+          <o>沙子之间的空隙里有空气</o>
+          <o>瓶子漏了</o>
+          <o>水变成了空气</o>
+          <note>水把沙粒间的空气挤了出来。</note>
+        </q>
+      </topic>
+      <topic id="T-f2bcf60175e6b7" name="自制打气筒" qcount="4">
+        <q id="xiaoma-cns_p224_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p224_q1" license="CC-BY-NC-4.0">
+          <stem>自己做一个打气筒，主要是为了什么？</stem>
+          <o>把空气变成水</o>
+          <o>把空气打进需要充气的东西里</o>
+          <o>让空气消失</o>
+          <o>称出空气的质量</o>
+          <note>打气筒用来给球、轮胎等充气。</note>
+        </q>
+        <q id="xiaoma-cns_p224_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p224_q2" license="CC-BY-NC-4.0">
+          <stem>自制打气筒和压缩空气有什么关系？</stem>
+          <o>打气时空气结成冰</o>
+          <o>打气时空气变成固体</o>
+          <o>打气时空气被压紧，就是在压缩空气</o>
+          <o>打气时空气失去质量</o>
+          <note>空气能被压缩，才能不断打进去。</note>
+        </q>
+        <q id="xiaoma-cns_p224_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p224_q3" license="CC-BY-NC-4.0">
+          <stem>打气筒做好以后，可以用来做什么？</stem>
+          <o>测量体温</o>
+          <o>把水烧开</o>
+          <o>称物体有多重</o>
+          <o>给皮球或自行车轮胎打气</o>
+          <note>充好气的球和轮胎里装着被压进去的空气。</note>
+        </q>
+        <q id="xiaoma-cns_p224_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p224_q4" license="CC-BY-NC-4.0">
+          <stem>做打气筒时，为什么要想到空气能被压缩？</stem>
+          <o>空气能被压紧，才能把更多空气打进去</o>
+          <o>因为空气没有质量</o>
+          <o>因为空气不会流动</o>
+          <o>因为空气有固定形状</o>
+          <note>压缩空气有弹性，打进去的空气才能把轮胎、皮球撑起来。</note>
+        </q>
+      </topic>
+      <topic id="T-3057fa0074f500" name="风的成因" qcount="4">
+        <q id="xiaoma-cns_p106_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p106_q1" license="CC-BY-NC-4.0">
+          <stem>风是怎样形成的？</stem>
+          <o>树摇出来的</o>
+          <o>云推出来的</o>
+          <o>雨带来的</o>
+          <o>冷热不均使空气流动</o>
+          <note>热空气上升，冷空气流过来补充，就形成了风。</note>
+        </q>
+        <q id="xiaoma-cns_p106_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p106_q2" license="CC-BY-NC-4.0">
+          <stem>在风的模拟实验中，蜡烛上方的空气怎样流动？</stem>
+          <o>向上流</o>
+          <o>向下流</o>
+          <o>不流动</o>
+          <o>横着流向冰块</o>
+          <note>热空气上升。</note>
+        </q>
+        <q id="xiaoma-cns_p106_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p106_q3" license="CC-BY-NC-4.0">
+          <stem>白天，海边常吹从海面吹向陆地的风，原因是什么？</stem>
+          <o>海水在推空气</o>
+          <o>陆地升温快，陆地上空的空气上升</o>
+          <o>陆地比海冷</o>
+          <o>鱼在吹气</o>
+          <note>陆地热，空气上升，海面冷空气流向陆地。</note>
+        </q>
+        <q id="xiaoma-cns_p106_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p106_q4" license="CC-BY-NC-4.0">
+          <stem>冬天打开空调暖气，热风口装在房间上方好还是下方好？</stem>
+          <o>上方，热空气留在高处</o>
+          <o>都一样</o>
+          <o>下方，热空气上升能让整个房间变暖</o>
+          <o>装在门外</o>
+          <note>热空气上升，从下方出风更容易让房间整体暖和。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-659e1b64b9e8e5" name="口腔里的消化" qcount="4">
+        <q id="xiaoma-cns_p110_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p110_q1" license="CC-BY-NC-4.0">
+          <stem>口腔里帮助磨碎食物的是什么？</stem>
+          <o>舌头上的味蕾</o>
+          <o>嘴唇</o>
+          <o>鼻子</o>
+          <o>牙齿</o>
+          <note>牙齿切断、撕裂、磨碎食物。</note>
+        </q>
+        <q id="xiaoma-cns_p110_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p110_q2" license="CC-BY-NC-4.0">
+          <stem>馒头在嘴里嚼久了会觉得甜，是因为什么？</stem>
+          <o>唾液把淀粉变成了有甜味的物质</o>
+          <o>馒头里加了糖</o>
+          <o>牙齿是甜的</o>
+          <o>舌头变了</o>
+          <note>唾液能初步分解淀粉。</note>
+        </q>
+        <q id="xiaoma-cns_p110_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p110_q3" license="CC-BY-NC-4.0">
+          <stem>门牙主要用来做什么？</stem>
+          <o>磨碎食物</o>
+          <o>切断食物</o>
+          <o>撕裂食物</o>
+          <o>吞咽食物</o>
+          <note>门牙切断，犬齿撕裂，臼齿磨碎。</note>
+        </q>
+        <q id="xiaoma-cns_p110_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p110_q4" license="CC-BY-NC-4.0">
+          <stem>吃饭时细嚼慢咽有什么好处？</stem>
+          <o>让饭变凉</o>
+          <o>没有好处</o>
+          <o>减轻胃的负担，帮助消化</o>
+          <o>让人吃得更多</o>
+          <note>食物嚼碎后更容易消化。</note>
+        </q>
+      </topic>
+      <topic id="T-503a535e97748f" name="呵护我们的器官" qcount="4">
+        <q id="xiaoma-cns_p113_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p113_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种习惯有利于保护呼吸器官？</stem>
+          <o>在灰尘大的地方大口呼吸</o>
+          <o>经常用嘴呼吸</o>
+          <o>不吸烟，远离二手烟</o>
+          <o>在车多的路边跑步</o>
+          <note>吸烟和烟尘伤害呼吸道和肺。</note>
+        </q>
+        <q id="xiaoma-cns_p113_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p113_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种饮食习惯有利于消化？</stem>
+          <o>饿一顿饱一顿</o>
+          <o>只吃零食</o>
+          <o>吃得越快越好</o>
+          <o>按时吃饭，不暴饮暴食</o>
+          <note>规律饮食有利于胃肠健康。</note>
+        </q>
+        <q id="xiaoma-cns_p113_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p113_q3" license="CC-BY-NC-4.0">
+          <stem>雾霾严重的天气，外出时应该怎样做？</stem>
+          <o>戴好口罩，减少户外运动</o>
+          <o>多在户外跑步</o>
+          <o>张大嘴呼吸</o>
+          <o>不用防护</o>
+          <note>口罩能挡住部分颗粒物。</note>
+        </q>
+        <q id="xiaoma-cns_p113_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p113_q4" license="CC-BY-NC-4.0">
+          <stem>吃饭时说笑打闹为什么危险？</stem>
+          <o>食物会变凉</o>
+          <o>食物可能误入气管引起呛咳</o>
+          <o>会吃不饱</o>
+          <o>没有危险</o>
+          <note>吞咽和说话同时进行，食物可能进入气管。</note>
+        </q>
+      </topic>
+      <topic id="T-1d1aa907f17d04" name="呼吸的变化" qcount="4">
+        <q id="xiaoma-cns_p109_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p109_q1" license="CC-BY-NC-4.0">
+          <stem>跑步后，呼吸会怎样？</stem>
+          <o>变慢</o>
+          <o>停止</o>
+          <o>加快加深</o>
+          <o>不变</o>
+          <note>运动时身体需要更多氧气。</note>
+        </q>
+        <q id="xiaoma-cns_p109_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p109_q2" license="CC-BY-NC-4.0">
+          <stem>测量 1 分钟呼吸次数，最准确的方法是？</stem>
+          <o>只数 5 秒随便估</o>
+          <o>跑步时随便数</o>
+          <o>数心跳</o>
+          <o>安静时数 1 分钟内胸部起伏的次数</o>
+          <note>一起一伏为一次呼吸。</note>
+        </q>
+        <q id="xiaoma-cns_p109_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p109_q3" license="CC-BY-NC-4.0">
+          <stem>比较运动前后的呼吸次数，怎样做才公平？</stem>
+          <o>都数同样长时间里胸部起伏的次数</o>
+          <o>运动前数 1 分钟，运动后只看一眼</o>
+          <o>只听谁喘气声音大</o>
+          <o>只凭感觉不数次数</o>
+          <note>时间一样长，才能比较呼吸次数变了多少。</note>
+        </q>
+        <q id="xiaoma-cns_p109_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p109_q4" license="CC-BY-NC-4.0">
+          <stem>运动后安静休息一会儿，呼吸通常会怎样？</stem>
+          <o>一直越来越快</o>
+          <o>慢慢变慢、变浅一些</o>
+          <o>立刻停止</o>
+          <o>变得比运动时更快</o>
+          <note>休息后身体对氧气的需要减少，呼吸逐渐恢复。</note>
+        </q>
+      </topic>
+      <topic id="T-bc9a58449f7f51" name="我们的呼吸与消化" qcount="4">
+        <q id="xiaoma-cns_p107_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p107_q1" license="CC-BY-NC-4.0">
+          <stem>人吸入的气体中，身体需要的是什么？</stem>
+          <o>氧气</o>
+          <o>二氧化碳</o>
+          <o>水蒸气</o>
+          <o>灰尘</o>
+          <note>人体需要氧气。</note>
+        </q>
+        <q id="xiaoma-cns_p107_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p107_q2" license="CC-BY-NC-4.0">
+          <stem>人呼出的气体中，什么气体比吸入时多？</stem>
+          <o>氧气</o>
+          <o>二氧化碳</o>
+          <o>氮气比原来多很多</o>
+          <o>没有变化</o>
+          <note>呼出气体中二氧化碳增多。</note>
+        </q>
+        <q id="xiaoma-cns_p107_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p107_q3" license="CC-BY-NC-4.0">
+          <stem>消化的作用是什么？</stem>
+          <o>把空气变成食物</o>
+          <o>让身体变重</o>
+          <o>把食物变成身体能吸收的营养</o>
+          <o>把水变成冰</o>
+          <note>消化把食物分解成能被吸收的物质。</note>
+        </q>
+        <q id="xiaoma-cns_p107_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p107_q4" license="CC-BY-NC-4.0">
+          <stem>人几分钟不呼吸就会有生命危险，而几天不吃饭还能坚持，这说明什么？</stem>
+          <o>人不需要食物</o>
+          <o>呼吸不重要</o>
+          <o>吃饭比呼吸更紧迫</o>
+          <o>身体对氧气的需要更加紧迫</o>
+          <note>身体时刻需要氧气，储存很少。</note>
+        </q>
+      </topic>
+      <topic id="T-e204269053caa0" name="测量肺活量" qcount="4">
+        <q id="xiaoma-cns_p225_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p225_q1" license="CC-BY-NC-4.0">
+          <stem>肺活量是指什么？</stem>
+          <o>一次正常呼吸的气体量</o>
+          <o>一分钟呼吸次数</o>
+          <o>尽力吸气后，再尽力呼出的气体量</o>
+          <o>肺的重量</o>
+          <note>这是肺活量的含义。</note>
+        </q>
+        <q id="xiaoma-cns_p225_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p225_q2" license="CC-BY-NC-4.0">
+          <stem>小明三次测肺活量分别是 1800、2000、1900 毫升，他的肺活量通常怎样记录？</stem>
+          <o>取最小值 1800 毫升</o>
+          <o>三个加起来 5700 毫升</o>
+          <o>只记第一次</o>
+          <o>取最大值 2000 毫升</o>
+          <note>肺活量测试一般取几次中的最大值。</note>
+        </q>
+        <q id="xiaoma-cns_p225_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p225_q3" license="CC-BY-NC-4.0">
+          <stem>测量肺活量时，为什么要先尽力吸气？</stem>
+          <o>这样才能把尽量多的气体再呼出来</o>
+          <o>为了数一分钟呼吸多少次</o>
+          <o>为了称出肺有多重</o>
+          <o>为了让心跳变慢</o>
+          <note>先吸足气，再尽力呼出，得到的才是肺活量。</note>
+        </q>
+        <q id="xiaoma-cns_p225_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p225_q4" license="CC-BY-NC-4.0">
+          <stem>两名同学测得的肺活量分别是 1600 毫升和 2100 毫升，哪一个更大？</stem>
+          <o>1600 毫升</o>
+          <o>2100 毫升</o>
+          <o>两个一样大</o>
+          <o>没法比较</o>
+          <note>数字更大，表示一次尽力呼出的气体更多。</note>
+        </q>
+      </topic>
+      <topic id="T-65147f18bdefcf" name="胃和小肠里的消化" qcount="4">
+        <q id="xiaoma-cns_p111_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p111_q1" license="CC-BY-NC-4.0">
+          <stem>食物离开口腔后，经过什么进入胃？</stem>
+          <o>食道</o>
+          <o>气管</o>
+          <o>大肠</o>
+          <o>肺</o>
+          <note>口腔→咽→食道→胃。</note>
+        </q>
+        <q id="xiaoma-cns_p111_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p111_q2" license="CC-BY-NC-4.0">
+          <stem>吸收营养的主要器官是什么？</stem>
+          <o>胃</o>
+          <o>小肠</o>
+          <o>大肠</o>
+          <o>食道</o>
+          <note>小肠很长，内壁有许多皱褶，适合吸收营养。</note>
+        </q>
+        <q id="xiaoma-cns_p111_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p111_q3" license="CC-BY-NC-4.0">
+          <stem>大肠的主要作用是什么？</stem>
+          <o>磨碎食物</o>
+          <o>吸收大部分营养</o>
+          <o>吸收部分水分，形成粪便</o>
+          <o>分泌唾液</o>
+          <note>大肠吸收水分，形成并排出粪便。</note>
+        </q>
+        <q id="xiaoma-cns_p111_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p111_q4" license="CC-BY-NC-4.0">
+          <stem>饭后立即剧烈运动为什么不好？</stem>
+          <o>会让食物变冷</o>
+          <o>会让人长高</o>
+          <o>没有影响</o>
+          <o>会影响胃肠消化，可能引起腹痛</o>
+          <note>饭后剧烈运动会影响消化。</note>
+        </q>
+      </topic>
+      <topic id="T-05133012c3294c" name="认识呼吸器官" qcount="4">
+        <q id="xiaoma-cns_p108_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p108_q1" license="CC-BY-NC-4.0">
+          <stem>人体进行气体交换的主要器官是什么？</stem>
+          <o>胃</o>
+          <o>肺</o>
+          <o>心脏</o>
+          <o>肝</o>
+          <note>肺是气体交换的场所。</note>
+        </q>
+        <q id="xiaoma-cns_p108_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p108_q2" license="CC-BY-NC-4.0">
+          <stem>空气进入肺的顺序是怎样的？</stem>
+          <o>口→胃→肺</o>
+          <o>肺→气管→鼻</o>
+          <o>鼻→咽→喉→气管→支气管→肺</o>
+          <o>鼻→胃→肺</o>
+          <note>这是呼吸道的顺序。</note>
+        </q>
+        <q id="xiaoma-cns_p108_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p108_q3" license="CC-BY-NC-4.0">
+          <stem>为什么用鼻子呼吸比用嘴呼吸好？</stem>
+          <o>鼻子更大</o>
+          <o>嘴不能呼吸</o>
+          <o>鼻子能尝味道</o>
+          <o>鼻腔能温暖、湿润、过滤空气</o>
+          <note>鼻毛和黏液能清洁空气。</note>
+        </q>
+        <q id="xiaoma-cns_p108_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p108_q4" license="CC-BY-NC-4.0">
+          <stem>吸气时，胸腔会怎样变化？</stem>
+          <o>扩大</o>
+          <o>缩小</o>
+          <o>不变</o>
+          <o>下降变小</o>
+          <note>吸气时胸腔扩大，空气进入肺。</note>
+        </q>
+      </topic>
+      <topic id="T-d0b5c11c0eccd4" name="食物在身体里的旅行" qcount="4">
+        <q id="xiaoma-cns_p112_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p112_q1" license="CC-BY-NC-4.0">
+          <stem>食物在消化道里的顺序是哪一种？</stem>
+          <o>口腔→胃→食道→大肠→小肠</o>
+          <o>口腔→食道→胃→小肠→大肠</o>
+          <o>食道→口腔→胃→小肠</o>
+          <o>口腔→小肠→胃→大肠</o>
+          <note>这是消化道的正确顺序。</note>
+        </q>
+        <q id="xiaoma-cns_p112_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p112_q2" license="CC-BY-NC-4.0">
+          <stem>消化道中最长的部分是什么？</stem>
+          <o>食道</o>
+          <o>胃</o>
+          <o>小肠</o>
+          <o>口腔</o>
+          <note>成人小肠长约 5～6 米。</note>
+        </q>
+        <q id="xiaoma-cns_p112_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p112_q3" license="CC-BY-NC-4.0">
+          <stem>用一根长绳和小袋子做消化道模型，「小袋子」最适合代表什么？</stem>
+          <o>牙齿</o>
+          <o>肺</o>
+          <o>心脏</o>
+          <o>胃</o>
+          <note>胃像一个能伸缩的袋子。</note>
+        </q>
+        <q id="xiaoma-cns_p112_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p112_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪一个不是消化道的一部分？</stem>
+          <o>肺</o>
+          <o>胃</o>
+          <o>小肠</o>
+          <o>食道</o>
+          <note>肺属于呼吸系统。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-9d11e65203fdef" name="乐器的声音变化" qcount="4">
+        <q id="xiaoma-cns_p226_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p226_q1" license="CC-BY-NC-4.0">
+          <stem>吸管排箫里，哪根吸管吹出的音最高？</stem>
+          <o>最长的</o>
+          <o>最粗的</o>
+          <o>一样</o>
+          <o>最短的</o>
+          <note>空气柱越短，振动越快，音越高。</note>
+        </q>
+        <q id="xiaoma-cns_p226_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p226_q2" license="CC-BY-NC-4.0">
+          <stem>把一根已经绷在琴上的弦再拧紧一些，发出的声音会怎样？</stem>
+          <o>变高</o>
+          <o>变低</o>
+          <o>消失</o>
+          <o>高低不变</o>
+          <note>弦绷得更紧，振动更快，音更高。</note>
+        </q>
+        <q id="xiaoma-cns_p226_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p226_q3" license="CC-BY-NC-4.0">
+          <stem>粗细不同、松紧相同的两根琴弦，拨动哪根声音更高？</stem>
+          <o>粗的那根</o>
+          <o>细的那根</o>
+          <o>两根一样高</o>
+          <o>两根都不响</o>
+          <note>细弦振动更快，音调更高。</note>
+        </q>
+        <q id="xiaoma-cns_p226_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p226_q4" license="CC-BY-NC-4.0">
+          <stem>敲同一面鼓，想让声音更强、音高变化不大，应该怎样做？</stem>
+          <o>只换鼓的颜色</o>
+          <o>轻轻碰一下</o>
+          <o>用力敲</o>
+          <o>把鼓拿走</o>
+          <note>用力敲振幅大，声音更强。</note>
+        </q>
+      </topic>
+      <topic id="T-24e5a6c17ef0bc" name="保护听力" qcount="4">
+        <q id="xiaoma-cns_p119_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p119_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法会损害听力？</stem>
+          <o>长时间大音量戴耳机</o>
+          <o>远离噪声</o>
+          <o>音量适中</o>
+          <o>在安静的地方读书</o>
+          <note>长时间大音量会伤害耳朵。</note>
+        </q>
+        <q id="xiaoma-cns_p119_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p119_q2" license="CC-BY-NC-4.0">
+          <stem>马路两旁种树、建隔音墙，是为了什么？</stem>
+          <o>让路更宽</o>
+          <o>减弱噪声</o>
+          <o>让车更快</o>
+          <o>为了遮雨</o>
+          <note>树木、隔音墙能阻挡和吸收噪声。</note>
+        </q>
+        <q id="xiaoma-cns_p119_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p119_q3" license="CC-BY-NC-4.0">
+          <stem>图书馆贴着「请保持安静」，是从哪个环节减少噪声？</stem>
+          <o>在传播途中</o>
+          <o>在耳朵处</o>
+          <o>在声源处减少</o>
+          <o>在墙上</o>
+          <note>大家不发出噪声，就是在声源处控制。</note>
+        </q>
+        <q id="xiaoma-cns_p119_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p119_q4" license="CC-BY-NC-4.0">
+          <stem>突然遇到巨大爆炸声时，怎样保护耳朵？</stem>
+          <o>紧闭嘴巴屏住呼吸</o>
+          <o>靠近声音</o>
+          <o>什么都不做</o>
+          <o>张开嘴或捂住耳朵</o>
+          <note>张嘴或捂耳能减轻对鼓膜的冲击。</note>
+        </q>
+      </topic>
+      <topic id="T-6dd8ea076472ee" name="声音是怎样产生的" qcount="4">
+        <q id="xiaoma-cns_p114_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p114_q1" license="CC-BY-NC-4.0">
+          <stem>声音是怎样产生的？</stem>
+          <o>物体静止产生的</o>
+          <o>光照产生的</o>
+          <o>风吹产生的，与振动无关</o>
+          <o>物体振动产生的</o>
+          <note>所有声音都来自物体振动。</note>
+        </q>
+        <q id="xiaoma-cns_p114_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p114_q2" license="CC-BY-NC-4.0">
+          <stem>敲鼓时，在鼓面上放些小纸屑，会看到什么？</stem>
+          <o>纸屑跳动</o>
+          <o>纸屑不动</o>
+          <o>纸屑变色</o>
+          <o>纸屑消失</o>
+          <note>鼓面振动，带动纸屑跳动。</note>
+        </q>
+        <q id="xiaoma-cns_p114_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p114_q3" license="CC-BY-NC-4.0">
+          <stem>用手按住正在响的音叉，声音会怎样？</stem>
+          <o>变大</o>
+          <o>停止</o>
+          <o>变高</o>
+          <o>不变</o>
+          <note>振动停止，发声也停止。</note>
+        </q>
+        <q id="xiaoma-cns_p114_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p114_q4" license="CC-BY-NC-4.0">
+          <stem>我们说话时用手摸喉咙，会感到什么？</stem>
+          <o>喉咙很冷</o>
+          <o>什么也感觉不到</o>
+          <o>喉咙在振动</o>
+          <o>喉咙在流水</o>
+          <note>声带振动发出声音。</note>
+        </q>
+      </topic>
+      <topic id="T-9fd872d1ebd6b3" name="声音的传播" qcount="4">
+        <q id="xiaoma-cns_p118_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p118_q1" license="CC-BY-NC-4.0">
+          <stem>我们平时听到的声音主要通过什么传到耳朵？</stem>
+          <o>真空</o>
+          <o>光</o>
+          <o>电</o>
+          <o>空气</o>
+          <note>声音通过空气传播。</note>
+        </q>
+        <q id="xiaoma-cns_p118_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p118_q2" license="CC-BY-NC-4.0">
+          <stem>把耳朵贴在桌面上，同学轻敲桌子另一端，你听到的声音怎样？</stem>
+          <o>比在空气中听到的更清楚</o>
+          <o>听不到</o>
+          <o>比空气中更小</o>
+          <o>完全一样</o>
+          <note>固体传声效果比空气好。</note>
+        </q>
+        <q id="xiaoma-cns_p118_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p118_q3" license="CC-BY-NC-4.0">
+          <stem>宇航员在太空中为什么要用无线电交谈？</stem>
+          <o>太空太吵</o>
+          <o>太空接近真空，不能传播声音</o>
+          <o>宇航员不会说话</o>
+          <o>太空空气太多</o>
+          <note>声音不能在真空中传播。</note>
+        </q>
+        <q id="xiaoma-cns_p118_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p118_q4" license="CC-BY-NC-4.0">
+          <stem>用两个纸杯和一根拉紧的棉线做「土电话」，主要靠什么传声？</stem>
+          <o>手的力气</o>
+          <o>纸杯的颜色</o>
+          <o>棉线</o>
+          <o>手</o>
+          <note>声音通过拉紧的线（固体）传播。</note>
+        </q>
+      </topic>
+      <topic id="T-a91ab587f1bf2f" name="声音的强弱" qcount="4">
+        <q id="xiaoma-cns_p115_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p115_q1" license="CC-BY-NC-4.0">
+          <stem>轻轻敲鼓和用力敲鼓，哪种声音更响？</stem>
+          <o>用力敲</o>
+          <o>轻轻敲</o>
+          <o>一样响</o>
+          <o>都不响</o>
+          <note>用力敲振幅大，声音强。</note>
+        </q>
+        <q id="xiaoma-cns_p115_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p115_q2" license="CC-BY-NC-4.0">
+          <stem>声音的强弱与什么有关？</stem>
+          <o>物体的颜色</o>
+          <o>物体振动的幅度</o>
+          <o>物体的名字</o>
+          <o>物体的价格</o>
+          <note>振幅越大，声音越强。</note>
+        </q>
+        <q id="xiaoma-cns_p115_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p115_q3" license="CC-BY-NC-4.0">
+          <stem>离声源越远，听到的声音怎样？</stem>
+          <o>越强</o>
+          <o>不变</o>
+          <o>越弱</o>
+          <o>变高</o>
+          <note>声音传得越远越弱。</note>
+        </q>
+        <q id="xiaoma-cns_p115_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p115_q4" license="CC-BY-NC-4.0">
+          <stem>用力敲鼓时，鼓面上的纸屑跳得怎样？</stem>
+          <o>更低</o>
+          <o>不跳</o>
+          <o>一样高</o>
+          <o>更高</o>
+          <note>振幅大，纸屑跳得高。</note>
+        </q>
+      </topic>
+      <topic id="T-6bffced36e02b7" name="声音的高低" qcount="4">
+        <q id="xiaoma-cns_p116_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p116_q1" license="CC-BY-NC-4.0">
+          <stem>声音的高低与什么有关？</stem>
+          <o>振动的幅度</o>
+          <o>振动的快慢</o>
+          <o>物体的颜色</o>
+          <o>声音的距离</o>
+          <note>振动越快，声音越高。</note>
+        </q>
+        <q id="xiaoma-cns_p116_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p116_q2" license="CC-BY-NC-4.0">
+          <stem>用同样的力拨动一根钢尺，伸出桌面越短，声音怎样？</stem>
+          <o>越低</o>
+          <o>不变</o>
+          <o>越高</o>
+          <o>越响</o>
+          <note>伸出越短，振动越快，音越高。</note>
+        </q>
+        <q id="xiaoma-cns_p116_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p116_q3" license="CC-BY-NC-4.0">
+          <stem>粗细不同、松紧相同的橡皮筋，拨动哪根发出的声音更高？</stem>
+          <o>粗的</o>
+          <o>一样</o>
+          <o>都不响</o>
+          <o>细的</o>
+          <note>细的振动快，音调高。</note>
+        </q>
+        <q id="xiaoma-cns_p116_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p116_q4" license="CC-BY-NC-4.0">
+          <stem>如图，甲、乙、丙、丁四个相同的玻璃瓶装了不同量的水，用小棒敲瓶身，哪个瓶声音最高？</stem>
+          <img src="img/24271693c79d317ee373.svg" />
+          <o>甲瓶（水最少）</o>
+          <o>丁瓶（水最多）</o>
+          <o>四个一样高</o>
+          <o>丙瓶</o>
+          <note>敲瓶身时，水越少，瓶子振动越快，音越高。</note>
+        </q>
+      </topic>
+      <topic id="T-fb96dc61c20147" name="改进我们的乐器" qcount="4">
+        <q id="xiaoma-cns_p227_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p227_q1" license="CC-BY-NC-4.0">
+          <stem>自制乐器声音太小，可以怎样改进？</stem>
+          <o>加一个能共鸣的空盒子</o>
+          <o>把盒子换成实心木块</o>
+          <o>把琴弦拿掉</o>
+          <o>弹得更轻</o>
+          <note>空盒能共鸣，放大声音。</note>
+        </q>
+        <q id="xiaoma-cns_p227_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p227_q2" license="CC-BY-NC-4.0">
+          <stem>评价一件自制乐器，下面哪一项最重要？</stem>
+          <o>颜色是否鲜艳</o>
+          <o>能否发出几个清楚的高低不同的音</o>
+          <o>用了多少胶带</o>
+          <o>是不是最贵</o>
+          <note>乐器的核心是能演奏出不同的音。</note>
+        </q>
+        <q id="xiaoma-cns_p227_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p227_q3" license="CC-BY-NC-4.0">
+          <stem>试奏时鼓面声音发闷、振动不明显，比较合适的改进是什么？</stem>
+          <o>在鼓面上贴厚布盖住</o>
+          <o>把鼓填实</o>
+          <o>把鼓面绷紧</o>
+          <o>换一种颜料涂鼓面</o>
+          <note>鼓面绷紧后更容易振动，声音更清楚。</note>
+        </q>
+        <q id="xiaoma-cns_p227_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p227_q4" license="CC-BY-NC-4.0">
+          <stem>改进后再次试奏，发现还能稳定地弹出几个高低不同的音，说明什么？</stem>
+          <o>必须把乐器拆掉重做颜色</o>
+          <o>声音大小已经无法再听</o>
+          <o>只能说明胶带用多了</o>
+          <o>这次改进是有效的</o>
+          <note>能发出清楚、不同的音，说明改进达到了目的。</note>
+        </q>
+      </topic>
+      <topic id="T-2105cd46560081" name="设计我们的乐器" qcount="4">
+        <q id="xiaoma-cns_p117_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p117_q1" license="CC-BY-NC-4.0">
+          <stem>想让自制的橡皮筋琴发出高低不同的音，可以怎么做？</stem>
+          <o>全部用一样的橡皮筋</o>
+          <o>换一种颜色的盒子</o>
+          <o>用粗细或松紧不同的橡皮筋</o>
+          <o>把橡皮筋剪断</o>
+          <note>粗细、松紧不同，音高不同。</note>
+        </q>
+        <q id="xiaoma-cns_p117_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p117_q2" license="CC-BY-NC-4.0">
+          <stem>设计一支能吹出高低不同音的吸管乐器，吸管应该怎样准备？</stem>
+          <o>全部剪得一样长</o>
+          <o>只留一根</o>
+          <o>把吸管捏扁堵住</o>
+          <o>剪成不同的长短</o>
+          <note>长短不同，空气柱振动快慢不同。</note>
+        </q>
+        <q id="xiaoma-cns_p117_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p117_q3" license="CC-BY-NC-4.0">
+          <stem>设计一件敲击乐器，想敲出几个不同的音，比较合适的做法是什么？</stem>
+          <o>准备几个大小不同的发声部分</o>
+          <o>只用一个完全相同的杯子</o>
+          <o>把发声部分粘死不能振动</o>
+          <o>只改变油漆颜色</o>
+          <note>大小不同，振动快慢不同，音高就不同。</note>
+        </q>
+        <q id="xiaoma-cns_p117_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p117_q4" license="CC-BY-NC-4.0">
+          <stem>设计橡皮筋琴时，为什么要把几根橡皮筋拉开固定在盒子上？</stem>
+          <o>为了挡住盒子不让它响</o>
+          <o>让每根弦都能振动发声</o>
+          <o>为了把盒子装满</o>
+          <o>为了改变盒子的颜色</o>
+          <note>弦振动才能发出声音。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+  <book term="down" title="四年级下册">
+    <unit name="第1单元" type="单元">
+      <topic id="T-3f551e9b3a1b01" name="凤仙花开花了" qcount="4">
+        <q id="xiaoma-cns_p123_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p123_q1" license="CC-BY-NC-4.0">
+          <stem>一朵完全花一般由哪几部分组成？</stem>
+          <o>萼片、花瓣、雄蕊、雌蕊</o>
+          <o>根、茎、叶、果</o>
+          <o>种皮、胚、子叶</o>
+          <o>树皮、树枝、树根</o>
+          <note>这是花的四个部分。</note>
+        </q>
+        <q id="xiaoma-cns_p123_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p123_q2" license="CC-BY-NC-4.0">
+          <stem>雄蕊顶端产生的是什么？</stem>
+          <o>种子</o>
+          <o>花粉</o>
+          <o>花蜜</o>
+          <o>果实</o>
+          <note>雄蕊的花药产生花粉。</note>
+        </q>
+        <q id="xiaoma-cns_p123_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p123_q3" license="CC-BY-NC-4.0">
+          <stem>花粉落到雌蕊柱头上的过程叫什么？</stem>
+          <o>发芽</o>
+          <o>落叶</o>
+          <o>传粉</o>
+          <o>蒸发</o>
+          <note>传粉是结出果实的前提。</note>
+        </q>
+        <q id="xiaoma-cns_p123_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p123_q4" license="CC-BY-NC-4.0">
+          <stem>蜜蜂在花间采蜜，对植物有什么好处？</stem>
+          <o>吃掉花朵</o>
+          <o>让花凋谢</o>
+          <o>没有好处</o>
+          <o>帮助植物传粉</o>
+          <note>昆虫带着花粉飞到别的花上，帮助传粉。</note>
+        </q>
+      </topic>
+      <topic id="T-9b2f6c12ec4269" name="凤仙花的一生" qcount="4">
+        <q id="xiaoma-cns_p126_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p126_q1" license="CC-BY-NC-4.0">
+          <stem>凤仙花一生的正确顺序是？</stem>
+          <o>开花→种子→幼苗→结果</o>
+          <o>幼苗→种子→死亡→开花</o>
+          <o>结果→开花→种子→幼苗</o>
+          <o>种子→幼苗→开花→结果→死亡</o>
+          <note>这是开花植物的生命周期。</note>
+        </q>
+        <q id="xiaoma-cns_p126_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p126_q2" license="CC-BY-NC-4.0">
+          <stem>凤仙花从播种到结出种子大约需要多久？</stem>
+          <o>几个月</o>
+          <o>一天</o>
+          <o>一周</o>
+          <o>十年</o>
+          <note>凤仙花一年生，几个月完成一生。</note>
+        </q>
+        <q id="xiaoma-cns_p126_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p126_q3" license="CC-BY-NC-4.0">
+          <stem>植物结出种子对它有什么意义？</stem>
+          <o>让叶子变多</o>
+          <o>繁殖后代</o>
+          <o>变得更高</o>
+          <o>没有意义</o>
+          <note>种子能长出新植物。</note>
+        </q>
+        <q id="xiaoma-cns_p126_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p126_q4" license="CC-BY-NC-4.0">
+          <stem>种凤仙花时，每天浇大量的水，结果根烂了，原因是什么？</stem>
+          <o>水太少</o>
+          <o>阳光太多</o>
+          <o>水太多，根缺少空气</o>
+          <o>土太少</o>
+          <note>根也需要呼吸，积水会让根腐烂。</note>
+        </q>
+      </topic>
+      <topic id="T-dcccb4903afa48" name="果实和种子" qcount="4">
+        <q id="xiaoma-cns_p124_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p124_q1" license="CC-BY-NC-4.0">
+          <stem>如图是一朵花的结构，将来发育成果实的是哪一部分？</stem>
+          <img src="img/5bd70ea9d0046d0c19b3.svg" />
+          <o>① 花瓣</o>
+          <o>④ 子房</o>
+          <o>② 雄蕊</o>
+          <o>⑤ 萼片</o>
+          <note>子房发育成果实。</note>
+        </q>
+        <q id="xiaoma-cns_p124_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p124_q2" license="CC-BY-NC-4.0">
+          <stem>种子是由什么发育来的？</stem>
+          <o>花粉</o>
+          <o>花瓣</o>
+          <o>胚珠</o>
+          <o>叶子</o>
+          <note>胚珠发育成种子。</note>
+        </q>
+        <q id="xiaoma-cns_p124_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p124_q3" license="CC-BY-NC-4.0">
+          <stem>下面哪一样是果实？</stem>
+          <o>白菜叶</o>
+          <o>土豆</o>
+          <o>藕</o>
+          <o>番茄</o>
+          <note>番茄由子房发育而来，是果实。</note>
+        </q>
+        <q id="xiaoma-cns_p124_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p124_q4" license="CC-BY-NC-4.0">
+          <stem>一个西瓜里有很多种子，说明它的子房里原来有什么？</stem>
+          <o>很多胚珠</o>
+          <o>很多子房</o>
+          <o>很多花瓣</o>
+          <o>很多叶子</o>
+          <note>一个胚珠发育成一粒种子。</note>
+        </q>
+      </topic>
+      <topic id="T-c9ed34f41fd39f" name="种子的传播" qcount="4">
+        <q id="xiaoma-cns_p125_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p125_q1" license="CC-BY-NC-4.0">
+          <stem>蒲公英的种子靠什么传播？</stem>
+          <o>水</o>
+          <o>弹射</o>
+          <o>风</o>
+          <o>人工种植</o>
+          <note>蒲公英种子有绒毛，能随风飘。</note>
+        </q>
+        <q id="xiaoma-cns_p125_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p125_q2" license="CC-BY-NC-4.0">
+          <stem>苍耳的果实上有钩刺，它靠什么传播？</stem>
+          <o>风</o>
+          <o>水</o>
+          <o>自己走</o>
+          <o>动物</o>
+          <note>钩刺挂在动物毛上被带走。</note>
+        </q>
+        <q id="xiaoma-cns_p125_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p125_q3" license="CC-BY-NC-4.0">
+          <stem>椰子能漂到很远的海岛上生长，它靠什么传播？</stem>
+          <o>水</o>
+          <o>风</o>
+          <o>鸟类</o>
+          <o>弹射</o>
+          <note>椰子果实能漂浮在水上。</note>
+        </q>
+        <q id="xiaoma-cns_p125_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p125_q4" license="CC-BY-NC-4.0">
+          <stem>凤仙花的果实成熟后一碰就裂开，把种子弹出去，这是什么传播方式？</stem>
+          <o>风力传播</o>
+          <o>弹射传播</o>
+          <o>水力传播</o>
+          <o>动物传播</o>
+          <note>果皮裂开把种子弹出。</note>
+        </q>
+      </topic>
+      <topic id="T-e72b0a2f4ff87e" name="种子里孕育着新生命" qcount="4">
+        <q id="xiaoma-cns_p120_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p120_q1" license="CC-BY-NC-4.0">
+          <stem>一粒蚕豆种子最外面那层叫什么？</stem>
+          <o>胚根</o>
+          <o>种皮</o>
+          <o>子叶</o>
+          <o>果皮</o>
+          <note>种皮保护种子内部。</note>
+        </q>
+        <q id="xiaoma-cns_p120_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p120_q2" license="CC-BY-NC-4.0">
+          <stem>种子里能发育成新植物的部分是什么？</stem>
+          <o>种皮</o>
+          <o>泥土</o>
+          <o>胚</o>
+          <o>水分</o>
+          <note>胚是幼小的生命体。</note>
+        </q>
+        <q id="xiaoma-cns_p120_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p120_q3" license="CC-BY-NC-4.0">
+          <stem>如图是剥开的蚕豆种子，储存营养的是哪部分？</stem>
+          <img src="img/72619f9d3ad5b3049d91.svg" />
+          <o>① 种皮</o>
+          <o>② 胚根</o>
+          <o>④ 胚芽</o>
+          <o>③ 子叶</o>
+          <note>蚕豆的营养储存在两片子叶里。</note>
+        </q>
+        <q id="xiaoma-cns_p120_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p120_q4" license="CC-BY-NC-4.0">
+          <stem>种子萌发需要哪些条件？</stem>
+          <o>适量的水、适宜的温度和充足的空气</o>
+          <o>只要阳光</o>
+          <o>只要泥土</o>
+          <o>只要肥料</o>
+          <note>这是种子萌发的基本条件。</note>
+        </q>
+      </topic>
+      <topic id="T-807447337d52a4" name="种子长出了根" qcount="4">
+        <q id="xiaoma-cns_p121_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p121_q1" license="CC-BY-NC-4.0">
+          <stem>种子萌发时，最先长出来的是什么？</stem>
+          <o>花</o>
+          <o>叶</o>
+          <o>根</o>
+          <o>果实</o>
+          <note>胚根最先突破种皮。</note>
+        </q>
+        <q id="xiaoma-cns_p121_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p121_q2" license="CC-BY-NC-4.0">
+          <stem>根总是向哪个方向生长？</stem>
+          <o>向上</o>
+          <o>向左</o>
+          <o>没有方向</o>
+          <o>向下（向地生长）</o>
+          <note>根有向地性，往下长。</note>
+        </q>
+        <q id="xiaoma-cns_p121_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p121_q3" license="CC-BY-NC-4.0">
+          <stem>根尖上一层细细的白毛叫什么？</stem>
+          <o>根毛</o>
+          <o>叶脉</o>
+          <o>花粉</o>
+          <o>绒毛叶</o>
+          <note>根毛能增大吸水面积。</note>
+        </q>
+        <q id="xiaoma-cns_p121_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p121_q4" license="CC-BY-NC-4.0">
+          <stem>把发芽的种子倒过来放几天，根会怎样？</stem>
+          <o>向上长</o>
+          <o>弯曲后继续向下长</o>
+          <o>停止生长</o>
+          <o>消失</o>
+          <note>根会重新朝向地面生长。</note>
+        </q>
+      </topic>
+      <topic id="T-f6d20a6768e86b" name="种植凤仙花" qcount="4">
+        <q id="xiaoma-cns_p228_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p228_q1" license="CC-BY-NC-4.0">
+          <stem>科学课里种植凤仙花，主要是为了什么？</stem>
+          <o>把花卖掉</o>
+          <o>观察植物怎样生长变化</o>
+          <o>拿种子当食物</o>
+          <o>比谁浇的水多</o>
+          <note>种凤仙花是为了亲眼看见植物的生长变化。</note>
+        </q>
+        <q id="xiaoma-cns_p228_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p228_q2" license="CC-BY-NC-4.0">
+          <stem>照顾刚种下的凤仙花，浇水要注意什么？</stem>
+          <o>把花盆灌满水</o>
+          <o>一直不浇水</o>
+          <o>浇适量的水，土壤湿润但不积水</o>
+          <o>用开水浇</o>
+          <note>水太多或太少都不利于生长，积水还容易让根缺少空气。</note>
+        </q>
+        <q id="xiaoma-cns_p228_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p228_q3" license="CC-BY-NC-4.0">
+          <stem>凤仙花的花盆宜放在哪里？</stem>
+          <o>永远不见光的柜子里</o>
+          <o>泡在水桶里</o>
+          <o>密封的袋子里</o>
+          <o>有阳光、又方便经常照看的地方</o>
+          <note>植物生长需要阳光，也要便于日常照顾。</note>
+        </q>
+        <q id="xiaoma-cns_p228_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p228_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法适合照顾凤仙花？</stem>
+          <o>经常观察它的变化，并按需要适量浇水</o>
+          <o>种下后就再也不管</o>
+          <o>天天把根挖出来看</o>
+          <o>用大量盐水浇</o>
+          <note>观察和适量浇水有助于植物正常生长。</note>
+        </q>
+      </topic>
+      <topic id="T-812c19233ed79f" name="茎和叶" qcount="4">
+        <q id="xiaoma-cns_p122_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p122_q1" license="CC-BY-NC-4.0">
+          <stem>把芹菜插入红墨水中，一段时间后茎会怎样？</stem>
+          <o>什么都不变</o>
+          <o>叶子变蓝</o>
+          <o>茎变短</o>
+          <o>茎里变红</o>
+          <note>茎能把水分向上运输。</note>
+        </q>
+        <q id="xiaoma-cns_p122_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p122_q2" license="CC-BY-NC-4.0">
+          <stem>植物的叶能利用阳光制造什么？</stem>
+          <o>养料（有机物）</o>
+          <o>石头</o>
+          <o>电</o>
+          <o>盐</o>
+          <note>叶通过光合作用制造养料。</note>
+        </q>
+        <q id="xiaoma-cns_p122_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p122_q3" license="CC-BY-NC-4.0">
+          <stem>植物的茎有什么作用？</stem>
+          <o>吸收阳光的全部能量</o>
+          <o>运输水分和养料，支撑植物</o>
+          <o>开花</o>
+          <o>储存种子</o>
+          <note>茎有运输和支撑作用。</note>
+        </q>
+        <q id="xiaoma-cns_p122_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p122_q4" license="CC-BY-NC-4.0">
+          <stem>植物叶子通常朝着哪个方向？</stem>
+          <o>朝向地面</o>
+          <o>朝向墙壁背光处</o>
+          <o>朝向有光的方向</o>
+          <o>完全随机</o>
+          <note>叶子要接受阳光进行光合作用。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第2单元" type="单元">
+      <topic id="T-7460b0c1935b2b" name="导体和绝缘体" qcount="4">
+        <q id="xiaoma-cns_p131_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p131_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种材料是导体？</stem>
+          <o>铜丝</o>
+          <o>橡皮</o>
+          <o>塑料</o>
+          <o>木头</o>
+          <note>金属容易导电。</note>
+        </q>
+        <q id="xiaoma-cns_p131_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p131_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种材料是绝缘体？</stem>
+          <o>铁钉</o>
+          <o>塑料</o>
+          <o>铝片</o>
+          <o>铜丝</o>
+          <note>塑料不易导电。</note>
+        </q>
+        <q id="xiaoma-cns_p131_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p131_q3" license="CC-BY-NC-4.0">
+          <stem>电线外面为什么要包一层塑料皮？</stem>
+          <o>为了好看</o>
+          <o>让电跑得更快</o>
+          <o>塑料是绝缘体，能防止触电</o>
+          <o>塑料能发电</o>
+          <note>绝缘外皮能保护人的安全。</note>
+        </q>
+        <q id="xiaoma-cns_p131_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p131_q4" license="CC-BY-NC-4.0">
+          <stem>自来水通常是导体还是绝缘体？</stem>
+          <o>是绝缘体</o>
+          <o>完全不导电</o>
+          <o>只有在冬天导电</o>
+          <o>是导体，所以湿手不能碰电器</o>
+          <note>生活中的水含有杂质，能导电。</note>
+        </q>
+      </topic>
+      <topic id="T-5456a4bdb1ddd3" name="模拟安装照明电路" qcount="4">
+        <q id="xiaoma-cns_p230_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p230_q1" license="CC-BY-NC-4.0">
+          <stem>要让两个灯泡各由一个开关单独控制，应该怎样连接？（右图是一种连法）</stem>
+          <img src="img/57224c74a64ee4289b53.svg" />
+          <o>串联，只装一个开关</o>
+          <o>不装开关</o>
+          <o>把两个灯泡并在一个接线柱上不接开关</o>
+          <o>并联，每条支路上各装一个开关</o>
+          <note>并联电路中各支路互不影响。</note>
+        </q>
+        <q id="xiaoma-cns_p230_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p230_q2" license="CC-BY-NC-4.0">
+          <stem>家里的电灯一盏坏了其他照常亮，说明家里电灯怎样连接？</stem>
+          <o>并联</o>
+          <o>串联</o>
+          <o>没有连接</o>
+          <o>用磁铁连接</o>
+          <note>并联电路一条支路断开不影响其他支路。</note>
+        </q>
+        <q id="xiaoma-cns_p230_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p230_q3" license="CC-BY-NC-4.0">
+          <stem>模拟安装照明电路时，开关应该接在哪里？</stem>
+          <o>电路外随便一处</o>
+          <o>所控制的灯泡所在的那条电路上</o>
+          <o>不用接</o>
+          <o>接在另一盏灯的支路上</o>
+          <note>开关要和它控制的灯串联在一起。</note>
+        </q>
+        <q id="xiaoma-cns_p230_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p230_q4" license="CC-BY-NC-4.0">
+          <stem>模拟安装照明电路时，要让电灯亮起来，电路应该怎样？</stem>
+          <o>只接开关不接电源</o>
+          <o>开关和电灯互不连接</o>
+          <o>电源、开关和电灯连成闭合回路</o>
+          <o>电灯接在电路外面</o>
+          <note>照明电路也要形成闭合回路，灯才会亮。</note>
+        </q>
+      </topic>
+      <topic id="T-d9030789b89c2c" name="点亮小灯泡" qcount="4">
+        <q id="xiaoma-cns_p128_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p128_q1" license="CC-BY-NC-4.0">
+          <stem>点亮小灯泡需要什么？</stem>
+          <o>只要灯泡</o>
+          <o>电池、导线和灯泡连成闭合回路</o>
+          <o>只要电池</o>
+          <o>只要导线</o>
+          <note>电流需要完整的通路。</note>
+        </q>
+        <q id="xiaoma-cns_p128_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p128_q2" license="CC-BY-NC-4.0">
+          <stem>电池的两端分别叫什么？</stem>
+          <o>东极和西极</o>
+          <o>N 极和 S 极</o>
+          <o>正极和负极</o>
+          <o>上极和下极</o>
+          <note>电池有正极（+）和负极（−）。</note>
+        </q>
+        <q id="xiaoma-cns_p128_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p128_q3" license="CC-BY-NC-4.0">
+          <stem>小灯泡要接通电流，导线要连在灯泡的哪里？</stem>
+          <o>只连玻璃泡</o>
+          <o>只连螺纹</o>
+          <o>两根都接在锡粒上</o>
+          <o>螺纹和底部的锡粒两个连接点</o>
+          <note>灯泡有两个连接点，分别接到电池两极。</note>
+        </q>
+        <q id="xiaoma-cns_p128_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p128_q4" license="CC-BY-NC-4.0">
+          <stem>如图，用导线把电池正负极直接连起来，会怎样？</stem>
+          <img src="img/1dd0949eb703fdf97d90.svg" />
+          <o>发生短路，电池发热，很危险</o>
+          <o>灯泡会更亮</o>
+          <o>什么都不发生</o>
+          <o>电池会充电</o>
+          <note>短路会让电池迅速发热，甚至损坏。</note>
+        </q>
+      </topic>
+      <topic id="T-f369e137a55cdc" name="电和我们的生活" qcount="4">
+        <q id="xiaoma-cns_p127_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p127_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪个电器把电能主要转化为光？</stem>
+          <o>电灯</o>
+          <o>电风扇</o>
+          <o>电饭锅</o>
+          <o>洗衣机</o>
+          <note>电灯发光。</note>
+        </q>
+        <q id="xiaoma-cns_p127_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p127_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法符合安全用电？</stem>
+          <o>用湿布擦插座</o>
+          <o>不用湿手碰开关</o>
+          <o>把手指伸进插座</o>
+          <o>在电线上晾衣服</o>
+          <note>湿手容易导电，可能触电。</note>
+        </q>
+        <q id="xiaoma-cns_p127_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p127_q3" license="CC-BY-NC-4.0">
+          <stem>家庭电路的电压很高，所以绝对不能做什么？</stem>
+          <o>使用电池做实验</o>
+          <o>关掉电灯</o>
+          <o>直接触碰家用电路</o>
+          <o>拔下充电器</o>
+          <note>220 伏的家用电对人有危险。</note>
+        </q>
+        <q id="xiaoma-cns_p127_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p127_q4" license="CC-BY-NC-4.0">
+          <stem>发现有人触电，应该先怎么做？</stem>
+          <o>直接用手拉他</o>
+          <o>用湿毛巾去拉</o>
+          <o>在旁边大喊不行动</o>
+          <o>立即切断电源，或用干木棍挑开电线</o>
+          <note>直接拉触电者，自己也会触电。</note>
+        </q>
+      </topic>
+      <topic id="T-76aa441233e80b" name="电路中的开关" qcount="4">
+        <q id="xiaoma-cns_p229_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p229_q1" license="CC-BY-NC-4.0">
+          <stem>开关在电路中的作用是什么？</stem>
+          <o>产生电</o>
+          <o>让灯泡更亮</o>
+          <o>控制电路的接通和断开</o>
+          <o>储存电</o>
+          <note>开关断开时，电路不通。</note>
+        </q>
+        <q id="xiaoma-cns_p229_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p229_q2" license="CC-BY-NC-4.0">
+          <stem>电路中断开开关后，灯泡会怎样？</stem>
+          <o>更亮</o>
+          <o>不变</o>
+          <o>闪烁</o>
+          <o>熄灭</o>
+          <note>电路断开，没有电流。</note>
+        </q>
+        <q id="xiaoma-cns_p229_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p229_q3" license="CC-BY-NC-4.0">
+          <stem>闭合开关后，电路会怎样？</stem>
+          <o>接通，电流可以通过</o>
+          <o>仍然断开</o>
+          <o>产生新的电</o>
+          <o>把电储存起来</o>
+          <note>开关闭合，电路接通。</note>
+        </q>
+        <q id="xiaoma-cns_p229_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p229_q4" license="CC-BY-NC-4.0">
+          <stem>开关断开和闭合，分别表示电路怎样？</stem>
+          <o>断开是接通，闭合是不通</o>
+          <o>断开是不通，闭合是接通</o>
+          <o>两种都在发电</o>
+          <o>两种都在储电</o>
+          <note>开关控制的是电路通还是断。</note>
+        </q>
+      </topic>
+      <topic id="T-da72282627099d" name="电路出故障了" qcount="4">
+        <q id="xiaoma-cns_p130_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p130_q1" license="CC-BY-NC-4.0">
+          <stem>组装好的电路灯泡不亮，可能的原因是？</stem>
+          <o>灯泡颜色不对</o>
+          <o>桌子太矮</o>
+          <o>天太黑</o>
+          <o>导线松脱或灯泡坏了</o>
+          <note>电路某处断开或元件损坏都会不亮。</note>
+        </q>
+        <q id="xiaoma-cns_p130_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p130_q2" license="CC-BY-NC-4.0">
+          <stem>电路检测器是用来做什么的？</stem>
+          <o>检测电路或元件是否接通</o>
+          <o>测量温度</o>
+          <o>测量长度</o>
+          <o>称重</o>
+          <note>它能帮我们找出断路的位置。</note>
+        </q>
+        <q id="xiaoma-cns_p130_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p130_q3" license="CC-BY-NC-4.0">
+          <stem>用检测器检测一只小灯泡，检测器的灯不亮，说明什么？</stem>
+          <o>这只灯泡是好的</o>
+          <o>这只灯泡是断的（坏了）</o>
+          <o>检测器更亮了</o>
+          <o>无法判断</o>
+          <note>被检测的部分不通，检测器的灯就不亮。</note>
+        </q>
+        <q id="xiaoma-cns_p130_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p130_q4" license="CC-BY-NC-4.0">
+          <stem>使用检测器前，第一步应该做什么？</stem>
+          <o>直接检测</o>
+          <o>先拆电池</o>
+          <o>先把检测器两端碰一下，确认它自己是好的</o>
+          <o>把它放进水里</o>
+          <note>检测器本身正常，结果才可信。</note>
+        </q>
+      </topic>
+      <topic id="T-08b9a4502f5db3" name="简易电路" qcount="4">
+        <q id="xiaoma-cns_p129_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p129_q1" license="CC-BY-NC-4.0">
+          <stem>组装简易电路时，电池盒、灯座和导线要怎样连接，小灯泡才会亮？</stem>
+          <o>只把电池放进电池盒</o>
+          <o>导线只接在灯座的一边</o>
+          <o>连成闭合回路</o>
+          <o>电池盒和灯座互不连接</o>
+          <note>电流只有在闭合回路里才能通过灯泡。</note>
+        </q>
+        <q id="xiaoma-cns_p129_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p129_q2" license="CC-BY-NC-4.0">
+          <stem>简易电路里，小灯泡要持续发光，这条回路必须怎样？</stem>
+          <o>是断开的</o>
+          <o>只有电池没有导线</o>
+          <o>只有灯泡没有电源</o>
+          <o>是闭合的</o>
+          <note>闭合回路才能让电流通过灯泡。</note>
+        </q>
+        <q id="xiaoma-cns_p129_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p129_q3" license="CC-BY-NC-4.0">
+          <stem>一个电路里，电池提供的是什么？</stem>
+          <o>电能</o>
+          <o>光能</o>
+          <o>声音</o>
+          <o>空气</o>
+          <note>电池是电源，提供电能。</note>
+        </q>
+        <q id="xiaoma-cns_p129_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p129_q4" license="CC-BY-NC-4.0">
+          <stem>如图，两个灯泡串联在一起，拧下其中一个，另一个会怎样？</stem>
+          <img src="img/c4c38da4da8bc54a1151.svg" />
+          <o>更亮</o>
+          <o>也熄灭</o>
+          <o>不变</o>
+          <o>变暗一点但还亮</o>
+          <note>串联电路只有一条通路，一处断开全部熄灭。</note>
+        </q>
+      </topic>
+      <topic id="T-01ee29d16a1041" name="里面是怎样连接的" qcount="4">
+        <q id="xiaoma-cns_p132_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p132_q1" license="CC-BY-NC-4.0">
+          <stem>一个盒子外有接线柱，用检测器连接 A、B 时灯亮，说明什么？</stem>
+          <o>A、B 之间断开</o>
+          <o>A、B 之间在盒内是连通的</o>
+          <o>盒子里一定有电池</o>
+          <o>检测器坏了</o>
+          <note>检测器灯亮说明两点之间连通。</note>
+        </q>
+        <q id="xiaoma-cns_p132_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p132_q2" license="CC-BY-NC-4.0">
+          <stem>用检测器连接盒子上的两个接线柱，灯不亮，说明什么？</stem>
+          <o>这两个接线柱在盒内一定连通</o>
+          <o>盒子里一定没有导线</o>
+          <o>这两个接线柱在盒内没有连通</o>
+          <o>检测器一定坏了</o>
+          <note>检测器灯不亮，说明所测两点之间不通。</note>
+        </q>
+        <q id="xiaoma-cns_p132_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p132_q3" license="CC-BY-NC-4.0">
+          <stem>盒子上有 A、B、C 三个接线柱。检测器接 A、B 时灯亮，接 A、C 时灯不亮，说明什么？</stem>
+          <o>三个接线柱都连通</o>
+          <o>三个接线柱都不连通</o>
+          <o>只有 B 和 C 连通</o>
+          <o>A 和 B 在盒内连通，A 和 C 在盒内不连通</o>
+          <note>灯亮表示所测两点连通，灯不亮表示所测两点不通。</note>
+        </q>
+        <q id="xiaoma-cns_p132_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p132_q4" license="CC-BY-NC-4.0">
+          <stem>要推测盒子里面是怎样连接的，可以用什么方法？</stem>
+          <o>用电路检测器分别检测接线柱之间是否连通</o>
+          <o>只看盒子外形</o>
+          <o>用手摸盒子外面</o>
+          <o>把盒子放进水里</o>
+          <note>检测器亮或不亮，能帮助判断盒内哪些点是连通的。</note>
+        </q>
+      </topic>
+    </unit>
+    <unit name="第3单元" type="单元">
+      <topic id="T-56727f57aede17" name="制作岩石和矿物标本" qcount="4">
+        <q id="xiaoma-cns_p232_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p232_q1" license="CC-BY-NC-4.0">
+          <stem>制作岩石和矿物标本，主要是为了什么？</stem>
+          <o>把它们变成土壤</o>
+          <o>把收集到的岩石和矿物整理好，方便以后观察和比较</o>
+          <o>把它们当成食物</o>
+          <o>让它们消失</o>
+          <note>标本是为了保存样品，便于反复观察和比较。</note>
+        </q>
+        <q id="xiaoma-cns_p232_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p232_q2" license="CC-BY-NC-4.0">
+          <stem>收集岩石和矿物做标本时，比较合适的做法是什么？</stem>
+          <o>全部混在一起，不写名称</o>
+          <o>只收集塑料玩具</o>
+          <o>按种类分类收集，并贴上标签</o>
+          <o>把已经写好的标签撕掉</o>
+          <note>分类并贴标签，以后才容易找到和辨认。</note>
+        </q>
+        <q id="xiaoma-cns_p232_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p232_q3" license="CC-BY-NC-4.0">
+          <stem>给岩石和矿物标本贴标签有什么用？</stem>
+          <o>标签是为了让标本变重</o>
+          <o>有了标签就不用再观察</o>
+          <o>标签能把矿物变成岩石</o>
+          <o>写清名称等信息，以后更容易辨认和比较</o>
+          <note>标签帮助我们记住每件标本是什么。</note>
+        </q>
+        <q id="xiaoma-cns_p232_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p232_q4" license="CC-BY-NC-4.0">
+          <stem>做好的岩石和矿物标本，适合用来做什么？</stem>
+          <o>对照观察、比较不同岩石和矿物的特征</o>
+          <o>拿来品尝味道</o>
+          <o>放进火里烧</o>
+          <o>用力摔碎比谁碎得快</o>
+          <note>标本用来安全地观察和比较，而不是破坏或品尝。</note>
+        </q>
+      </topic>
+      <topic id="T-6fbb7314b49876" name="岩石、土壤和我们" qcount="4">
+        <q id="xiaoma-cns_p233_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p233_q1" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法能保护土壤？</stem>
+          <o>大量乱砍树木</o>
+          <o>把废电池埋进土里</o>
+          <o>植树种草，回收废电池</o>
+          <o>过度放牧</o>
+          <note>植被能防止水土流失，废电池会污染土壤。</note>
+        </q>
+        <q id="xiaoma-cns_p233_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p233_q2" license="CC-BY-NC-4.0">
+          <stem>岩石和人类生活有什么关系？</stem>
+          <o>岩石只能用来吃</o>
+          <o>岩石会代替空气</o>
+          <o>岩石和人的生活没有关系</o>
+          <o>房屋、道路等常常用到岩石或石材</o>
+          <note>岩石是生活中常见的建筑和铺路材料。</note>
+        </q>
+        <q id="xiaoma-cns_p233_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p233_q3" license="CC-BY-NC-4.0">
+          <stem>土壤对人类生活有什么作用？</stem>
+          <o>土壤能生长庄稼和植物，提供食物和木材</o>
+          <o>土壤不能生长植物</o>
+          <o>土壤只能用来玩耍，没有别的用处</o>
+          <o>土壤和人的生活无关</o>
+          <note>土壤支撑植物生长，生活离不开它。</note>
+        </q>
+        <q id="xiaoma-cns_p233_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p233_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪种做法有利于保护土壤？</stem>
+          <o>把垃圾埋进农田</o>
+          <o>合理种植，减少乱扔会污染土壤的垃圾</o>
+          <o>把地表植物全部清除</o>
+          <o>在坡地上过度开垦</o>
+          <note>合理利用土地、少污染，才能让土壤继续为我们服务。</note>
+        </q>
+      </topic>
+      <topic id="T-bce572b2113c27" name="岩石、沙和黏土" qcount="4">
+        <q id="xiaoma-cns_p135_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p135_q1" license="CC-BY-NC-4.0">
+          <stem>沙和黏土主要是怎样形成的？</stem>
+          <o>岩石经过长期风化破碎形成</o>
+          <o>人工制造</o>
+          <o>从天上掉下来</o>
+          <o>植物长出来</o>
+          <note>岩石风化变成小颗粒。</note>
+        </q>
+        <q id="xiaoma-cns_p135_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p135_q2" license="CC-BY-NC-4.0">
+          <stem>沙和黏土相比，谁的颗粒更大？</stem>
+          <o>黏土</o>
+          <o>沙</o>
+          <o>一样大</o>
+          <o>都没有颗粒</o>
+          <note>沙粒较大，黏土颗粒非常细。</note>
+        </q>
+        <q id="xiaoma-cns_p135_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p135_q3" license="CC-BY-NC-4.0">
+          <stem>往装沙和装黏土的漏斗里同时倒水，哪个渗水更快？</stem>
+          <o>黏土</o>
+          <o>一样</o>
+          <o>沙</o>
+          <o>都不渗</o>
+          <note>沙粒间空隙大，渗水快。</note>
+        </q>
+        <q id="xiaoma-cns_p135_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p135_q4" license="CC-BY-NC-4.0">
+          <stem>加水后能捏成形状、不容易散开的是什么？</stem>
+          <o>沙</o>
+          <o>小石子</o>
+          <o>干树叶</o>
+          <o>黏土</o>
+          <note>黏土黏性大，可塑性强。</note>
+        </q>
+      </topic>
+      <topic id="T-280f931500937a" name="岩石与土壤的故事" qcount="4">
+        <q id="xiaoma-cns_p231_q1" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p231_q1" license="CC-BY-NC-4.0">
+          <stem>「岩石与土壤的故事」主要想让我们了解什么？</stem>
+          <o>岩石、土壤和我们的生活有怎样的联系</o>
+          <o>只讲天气预报怎么形成</o>
+          <o>只讲电灯电路怎样连接</o>
+          <o>只讲呼吸器官有哪些</o>
+          <note>这一课围绕岩石、土壤与生活的关系。</note>
+        </q>
+        <q id="xiaoma-cns_p231_q2" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p231_q2" license="CC-BY-NC-4.0">
+          <stem>下面哪一项属于岩石和我们生活的联系？</stem>
+          <o>岩石能代替一日三餐</o>
+          <o>房子、道路常常要用到岩石或石材</o>
+          <o>岩石自己会呼吸</o>
+          <o>岩石会变成空气</o>
+          <note>岩石是常见的建筑和铺路材料，和生活密切相关。</note>
+        </q>
+        <q id="xiaoma-cns_p231_q3" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p231_q3" license="CC-BY-NC-4.0">
+          <stem>土壤和我们的生活有什么关系？</stem>
+          <o>土壤只能用来玩耍，没有别的用处</o>
+          <o>土壤里不能生长任何植物</o>
+          <o>许多植物在土壤里生长，给我们食物和木材</o>
+          <o>土壤和人的生活没有关系</o>
+          <note>土壤支撑植物生长，是生活离不开的一部分。</note>
+        </q>
+        <q id="xiaoma-cns_p231_q4" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p231_q4" license="CC-BY-NC-4.0">
+          <stem>想了解岩石和土壤的故事，比较合适的做法是什么？</stem>
+          <o>只讲天气怎样变化</o>
+          <o>编一个没有根据的人物情节</o>
+          <o>只数电灯有几盏</o>
+          <o>联系生活，想想岩石和土壤在哪里帮到了我们</o>
+          <note>从生活中的联系去认识岩石和土壤，就是在读它们的故事。</note>
+        </q>
+      </topic>
+      <topic id="T-6bf02e80dbc803" name="岩石的组成" qcount="4">
+        <q id="xiaoma-cns_p134_q1" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p134_q1" license="CC-BY-NC-4.0">
+          <stem>岩石是由什么组成的？</stem>
+          <o>土壤</o>
+          <o>植物</o>
+          <o>水</o>
+          <o>一种或几种矿物</o>
+          <note>矿物是组成岩石的基本单位。</note>
+        </q>
+        <q id="xiaoma-cns_p134_q2" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p134_q2" license="CC-BY-NC-4.0">
+          <stem>花岗岩里主要含有哪些矿物？</stem>
+          <o>石英、长石、云母</o>
+          <o>铁、铜、金</o>
+          <o>钻石、红宝石</o>
+          <o>盐和糖</o>
+          <note>这三种是花岗岩的主要矿物。</note>
+        </q>
+        <q id="xiaoma-cns_p134_q3" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p134_q3" license="CC-BY-NC-4.0">
+          <stem>矿物在白瓷板上划出的颜色叫什么？</stem>
+          <o>光泽</o>
+          <o>条痕</o>
+          <o>硬度</o>
+          <o>形状</o>
+          <note>条痕颜色可以帮助鉴别矿物。</note>
+        </q>
+        <q id="xiaoma-cns_p134_q4" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p134_q4" license="CC-BY-NC-4.0">
+          <stem>用指甲刻不动、用小刀能刻出痕迹的矿物，硬度怎样？</stem>
+          <o>比小刀硬</o>
+          <o>比指甲软</o>
+          <o>比指甲硬，比小刀软</o>
+          <o>无法判断</o>
+          <note>根据能否被刻划比较硬度。</note>
+        </q>
+      </topic>
+      <topic id="T-c5f98cc509a978" name="比较不同的土壤" qcount="4">
+        <q id="xiaoma-cns_p137_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p137_q1" license="CC-BY-NC-4.0">
+          <stem>哪种土壤最适合大多数植物生长？</stem>
+          <o>沙质土</o>
+          <o>黏质土</o>
+          <o>壤土</o>
+          <o>纯沙子</o>
+          <note>壤土通气、保水能力适中。</note>
+        </q>
+        <q id="xiaoma-cns_p137_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p137_q2" license="CC-BY-NC-4.0">
+          <stem>渗水最快、保水最差的土壤是哪种？</stem>
+          <o>黏质土</o>
+          <o>壤土</o>
+          <o>都一样</o>
+          <o>沙质土</o>
+          <note>沙质土颗粒大，渗水快。</note>
+        </q>
+        <q id="xiaoma-cns_p137_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p137_q3" license="CC-BY-NC-4.0">
+          <stem>比较三种土壤的渗水性，下面哪个做法公平？</stem>
+          <o>取等量土壤，倒入等量的水，同时开始计时</o>
+          <o>土壤一多一少</o>
+          <o>倒水量不同</o>
+          <o>先后不同时间开始</o>
+          <note>只改变土壤种类，其他条件相同。</note>
+        </q>
+        <q id="xiaoma-cns_p137_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p137_q4" license="CC-BY-NC-4.0">
+          <stem>同样浇水后，哪种土壤通常渗得更慢、保水更好？</stem>
+          <o>沙质土</o>
+          <o>黏质土</o>
+          <o>纯沙子</o>
+          <o>碎石</o>
+          <note>黏质土颗粒细，空隙小，水不容易很快渗走。</note>
+        </q>
+      </topic>
+      <topic id="T-a3cb7540169163" name="观察土壤" qcount="4">
+        <q id="xiaoma-cns_p136_q1" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p136_q1" license="CC-BY-NC-4.0">
+          <stem>把土壤放进水中搅拌，静置后最下层是什么？</stem>
+          <o>腐殖质</o>
+          <o>较大的沙石颗粒</o>
+          <o>水</o>
+          <o>空气</o>
+          <note>较重的颗粒最先沉到底。</note>
+        </q>
+        <q id="xiaoma-cns_p136_q2" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p136_q2" license="CC-BY-NC-4.0">
+          <stem>土壤中由动植物残体腐烂形成的物质叫什么？</stem>
+          <o>沙子</o>
+          <o>黏土</o>
+          <o>腐殖质</o>
+          <o>岩石</o>
+          <note>腐殖质给植物提供养料。</note>
+        </q>
+        <q id="xiaoma-cns_p136_q3" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p136_q3" license="CC-BY-NC-4.0">
+          <stem>把一块土放入水中会冒出气泡，说明土壤中有什么？</stem>
+          <o>石油</o>
+          <o>金属</o>
+          <o>盐</o>
+          <o>空气</o>
+          <note>土壤颗粒间有空气。</note>
+        </q>
+        <q id="xiaoma-cns_p136_q4" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p136_q4" license="CC-BY-NC-4.0">
+          <stem>下面哪些生物常在土壤里生活？</stem>
+          <o>蚯蚓和蚂蚁</o>
+          <o>金鱼和虾</o>
+          <o>麻雀和老鹰</o>
+          <o>海豚和鲸</o>
+          <note>土壤中生活着很多小动物。</note>
+        </q>
+      </topic>
+      <topic id="T-1c9a496f245abe" name="认识几种常见的岩石" qcount="4">
+        <q id="xiaoma-cns_p133_q1" ans="3" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p133_q1" license="CC-BY-NC-4.0">
+          <stem>花岗岩上常能看到什么？</stem>
+          <o>一层层的薄层</o>
+          <o>许多小孔像海绵</o>
+          <o>大小不同的颗粒（晶体）</o>
+          <o>透明得像玻璃</o>
+          <note>花岗岩由颗粒较粗的矿物组成。</note>
+        </q>
+        <q id="xiaoma-cns_p133_q2" ans="4" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p133_q2" license="CC-BY-NC-4.0">
+          <stem>用稀盐酸滴在哪种岩石上会冒气泡？</stem>
+          <o>花岗岩</o>
+          <o>砂岩</o>
+          <o>页岩</o>
+          <o>大理岩</o>
+          <note>大理岩含碳酸钙，遇酸冒气泡。</note>
+        </q>
+        <q id="xiaoma-cns_p133_q3" ans="1" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p133_q3" license="CC-BY-NC-4.0">
+          <stem>能看到一层层薄薄的层理，容易剥开的是哪种岩石？</stem>
+          <o>页岩</o>
+          <o>花岗岩</o>
+          <o>大理岩</o>
+          <o>玄武岩</o>
+          <note>页岩有明显的薄层。</note>
+        </q>
+        <q id="xiaoma-cns_p133_q4" ans="2" review="unchecked" source="xiaoma-taxonomy" sourceId="cns_p133_q4" license="CC-BY-NC-4.0">
+          <stem>观察岩石时，可以用哪些方法？</stem>
+          <o>用嘴尝味道</o>
+          <o>看颜色、用放大镜看颗粒、用小刀刻划比硬度</o>
+          <o>放进火里烧</o>
+          <o>使劲摔</o>
+          <note>安全、有序地观察岩石特征。</note>
+        </q>
+      </topic>
+    </unit>
+  </book>
+</bank>

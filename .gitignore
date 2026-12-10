@@ -1,0 +1,15 @@
+# Local play data and private GM credential
+# Ignore everything under data/ except the safe example config.
+/data/*
+!/data/gm-config.example.json
+
+# User-uploaded real-reward icons may contain personal or unlicensed images
+/assets/rewards/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
