@@ -51,4 +51,4 @@ ${js}
 
 const out = path.join(root, 'index.html');
 fs.writeFileSync(out, html, 'utf8');
-console.log('written', out, (html.length / 1048576).toFixed(2) + ' MB', 'images', images.length, 'icons', icons.length);
+console.log('written', out, (Buffer.byteLength(html, 'utf8') / 1048576).toFixed(2) + ' MB', 'images', images.length, 'icons', icons.length);

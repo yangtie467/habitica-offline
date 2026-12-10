@@ -1,26 +1,81 @@
 教学题库来源与许可
 ==================
 
-本题库由以下开放数据筛选并转换为本应用 XML 格式。改动限于字段映射、显式选项前缀清理、分级归组、稳定 ID 命名，以及为可安全使用的 SVG 补全固有尺寸；所有导入题均标记 review="unchecked"，尚未逐题人工核实。
+本题库由以下开放数据筛选并转换为本应用 XML 格式。改动限于字段映射、显式选项前缀清理、分级归组、稳定 ID 命名、安全 SVG 尺寸补全，以及把部分情境/解答题侧载为独立应用题。所有导入题均标记 review="unchecked"，尚未逐题人工核实；机器结构与来源检查不等于教师审题。
 
-1. K12 题库工厂（小学语文、数学、英语；本次新增一年级、二年级英语）
+当前规模
+--------
+- 活动题库：24 个 XML 模块，91,902 道四选一题。
+  - K12 题库工厂：87,767 道（语文、数学、英语）。
+  - 小马错题本/taxonomy：4,135 道（语文、数学、科学、英语）。
+- 独立应用题：597 道（206 道主观解答 + 391 道情境填空），存于
+  application-problems.json，不计入活动题库、教学进度或宝石奖励。
+- 所有活动题 review="unchecked"；不能据此宣称已由教师逐题审定。
+- 详细全量核查见项目根目录「题库导入审阅/全量题库深度核查报告.md」。
+
+1. K12 题库工厂（小学语文、数学、英语；含一、二年级英语）
    来源：https://github.com/mtvtopcom/k12-question-bank
    许可：CC BY 4.0（署名 4.0 国际）
-   署名：本题库含取自「K12 题库工厂」（https://github.com/mtvtopcom/k12-question-bank）的题目，按 CC BY 4.0 许可使用。
+   许可全文：../LICENSES/CC-BY-4.0.txt
+   官方页面：https://creativecommons.org/licenses/by/4.0/
+   署名：本题库含取自「K12 题库工厂」
+   （https://github.com/mtvtopcom/k12-question-bank）的题目，按 CC BY 4.0
+   许可使用。
+   修改：字段映射；清理选项前缀；按年级、学期、单元、知识点归组；分配稳定
+   题目 ID；为可安全使用的 SVG 补全固有尺寸；对无法满足四选一、唯一答案、
+   四个非空且不重复选项等条件的题目不予导入。
+   注意：CC BY 4.0 允许商业使用，但本项目整包因其他 NC 组件仍按非商业处理；
+   再分发时须保留署名、许可链接和修改说明。
 
 2. 小马错题本共享题库 / taxonomy（小学语文、数学、英语、科学）
    来源：https://github.com/margrop/wrong-notebook-question-bank
-   上游题库来源：https://github.com/xiaoyang111222/cn-math-taxonomy
+   上游题库：https://github.com/xiaoyang111222/cn-math-taxonomy
    许可：CC BY-NC 4.0；仅限非商业使用，商业用途需另行取得授权。
-   导入的科学题包含上游安全检查通过的 SVG 配图，文件位于 img/。本次另选取 11 道原库标注为三年级、基础难度的小学英语题作为一年级、二年级启蒙拓展；XML 题目以 sourceGrade="3" 明示源年级，逐题许可仍为 CC BY-NC 4.0。
+   许可全文：../LICENSES/CC-BY-NC-4.0.txt
+   官方页面：https://creativecommons.org/licenses/by-nc/4.0/
+   署名：本题库含取自「小马错题本共享题库」
+   （https://github.com/margrop/wrong-notebook-question-bank）及
+   cn-math-taxonomy（https://github.com/xiaoyang111222/cn-math-taxonomy）
+   的题目，按 CC BY-NC 4.0 许可使用。
+   修改：筛选四个非空且互不重复选项、答案字母有效的 single_choice；字段映射；
+   按年级/学期/单元/知识点归组；分配稳定 ID；对 SVG 做安全白名单检查和尺寸
+   补全；不把高年级题降级到低年级。本次另选取 11 道原库标注为三年级、基础
+   难度的小学英语题作为一年级、二年级启蒙拓展；XML 以 sourceGrade="3" 明示
+   源年级，逐题许可仍为 CC BY-NC 4.0。
+   导入的科学题包含上游安全检查通过的 SVG 配图，文件位于 img/。
+   注意：CC BY-NC 4.0 含非商业限制；未经权利人授权，不得将含这些题目的
+   整包用于商业目的。
 
 3. 独立数学应用题（侧载数据）
-   来源：小马错题本共享题库 / taxonomy（小学数学）及小马错题本共享题库·AI数学思维。
-   上游来源：https://github.com/margrop/wrong-notebook-question-bank ；https://github.com/xiaoyang111222/cn-math-taxonomy
+   来源：小马错题本共享题库 / taxonomy（小学数学）及小马错题本共享题库·
+   AI数学思维。
+   上游来源：https://github.com/margrop/wrong-notebook-question-bank ；
+   https://github.com/xiaoyang111222/cn-math-taxonomy
    许可：CC BY-NC 4.0；仅限非商业使用，商业用途需另行取得授权。
-   数据文件：`question-bank/application-problems.json`。现收录 597 题：原“主观解答题”206 题，以及从“填空题”中筛选的情境应用题 391 题（1–6 年级分别为 85、78、66、44、48、70）。填空题保留原标注年级；其中 388 题来自常规共享题库，3 题来自明确标注为应用/经济问题的 AI 数学思维来源。纯计算、数序/规律、图形性质记忆及多数奥数推理题不纳入，继续留在审阅清单。
-   此侧载数据保持独立，不写入 `g{年级}-math.xml`、`progress-index.xml` 或教学进度；不参与总进度、掌握计数及宝石奖励。每题保留来源文件和许可字段。
+   许可全文：../LICENSES/CC-BY-NC-4.0.txt
+   官方页面：https://creativecommons.org/licenses/by-nc/4.0/
+   数据文件：application-problems.json。现收录 597 题：原“主观解答题”206 题，
+   以及从“填空题”中筛选的情境应用题 391 题（1–6 年级分别为 85、78、66、
+   44、48、70）。填空题保留原标注年级；其中 388 题来自常规共享题库，3 题
+   来自明确标注为应用/经济问题的 AI 数学思维来源。纯计算、数序/规律、图形
+   性质记忆及多数奥数推理题不纳入，继续留在审阅清单。
+   修改：情境筛选、字段整理、题干/答案/解析适配、TeX 公式渲染适配；不把
+   高年级题降级到低年级。
+   隔离：不写入 g{年级}-math.xml、progress-index.xml、教学进度或宝石奖励；
+   不参与总进度、掌握计数及宝石奖励。
+   注意：仍可能存在内容、答案、解析、单位、公式或年级适配问题；不作为正式
+   测评或学生能力诊断。
 
-重要：当前 XML 与独立应用题侧载数据含 CC BY 4.0 与 CC BY-NC 4.0 内容。整合分发时必须保留本说明和对应题目来源/许可信息；由于含 CC BY-NC 4.0 题目，整合题库应按非商业用途处理，未经授权不得用于商业用途。
+许可与再分发
+------------
+重要：当前 XML 与独立应用题侧载数据含 CC BY 4.0 与 CC BY-NC 4.0 内容。
+整合分发时必须保留本说明、../ATTRIBUTION.md、../LICENSES/ 及对应题目的
+source/sourceId/license 信息；由于含 CC BY-NC 4.0 题目，整合题库应按非商业
+用途处理，未经授权不得用于商业用途。GPL-3.0 代码许可不适用于题库数据；
+题库数据也不因与 GPL 代码聚合而改为 GPL。
 
-题库由自动格式筛选生成，不代表题目内容、答案或解析已由教师审定。人工审阅前不要把 review="unchecked" 改成已核验状态。当前未导入题目及原因见项目目录「题库导入审阅/待审阅题目-最新版.jsonl」；导入前原始审阅清单保留为「待审阅题目.jsonl」。
+题库由自动格式筛选生成，不代表题目内容、答案或解析已由教师审定。人工审阅
+前不要把 review="unchecked" 改成已核验状态。当前未导入题目及原因见项目目录
+「题库导入审阅/待审阅题目-最新版.jsonl」；导入前原始审阅清单保留为
+「待审阅题目.jsonl」。如你是权利人并认为某题使用不当，请通过仓库 Issues
+联系：https://github.com/yangtie467/habitica-offline/issues 。

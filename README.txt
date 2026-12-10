@@ -1,6 +1,9 @@
 本项目的最新版使用说明、功能清单、运行方式、数据保护和 Git 发布检查已迁移至 README.md。
 
 免责声明与使用条款：免责声明与使用条款.md
+逐项署名、来源与修改说明：ATTRIBUTION.md
+第三方许可全文：LICENSES/
+项目代码许可：LICENSE
 完整功能说明：功能说明-全部功能清单.md
 题库来源及许可：question-bank/SOURCES.txt
 Habitica 来源与构建说明：NOTICE.txt

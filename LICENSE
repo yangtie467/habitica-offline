@@ -1,0 +1,35 @@
+习惯冒险 · 离线单机版（habitica-offline）
+Copyright (C) 2026 yangtie467 and contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+The full GPL-3.0 text is provided in LICENSE-GPL-3.0.txt.
+
+Scope of this GPL grant
+-----------------------
+- The original code in source/src/*.js, source/src/style.css and
+  source/build.mjs, and the code portions of index.html, are licensed
+  under GPL-3.0.
+- Upstream Habitica code, rules and locale data in source/vendor/ are
+  licensed under GPL-3.0 by their respective copyright holders.
+- Third-party art, audio and question-bank data are NOT licensed under
+  this GPL grant. They remain under the CC licenses recorded in
+  ATTRIBUTION.md, LICENSES/ and question-bank/SOURCES.txt.
+- Original documentation is licensed under CC BY 4.0 unless otherwise
+  stated. This does not apply to third-party documents or data.
+- The repository as a whole is not offered under a single license.
+
+This is an unofficial, non-commercial project. It is not affiliated with,
+endorsed by, or sponsored by Habitica, Mozilla BrowserQuest, K12 题库工厂,
+小马错题本 or any school or education authority.
