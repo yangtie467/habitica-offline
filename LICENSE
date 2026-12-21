@@ -26,10 +26,17 @@ Scope of this GPL grant
 - Third-party art, audio and question-bank data are NOT licensed under
   this GPL grant. They remain under the CC licenses recorded in
   ATTRIBUTION.md, LICENSES/ and question-bank/SOURCES.txt.
+- Game-hall assets have separate terms and are NOT covered by this GPL
+  grant: assets/zuma/ (upstream has no LICENSE file; attribution only),
+  assets/flip/ (image rights unconfirmed), and assets/tank/ (upstream
+  battle-city is MIT; bundled React/PixiJS/zustand are MIT; Battle City
+  original IP belongs to NAMCO / Bandai Namco). See the CREDITS.txt files
+  under assets/zuma/, assets/flip/ and assets/tank/ and LICENSES/MIT-*.txt.
 - Original documentation is licensed under CC BY 4.0 unless otherwise
   stated. This does not apply to third-party documents or data.
 - The repository as a whole is not offered under a single license.
 
 This is an unofficial, non-commercial project. It is not affiliated with,
 endorsed by, or sponsored by Habitica, Mozilla BrowserQuest, K12 题库工厂,
-小马错题本 or any school or education authority.
+小马错题本, the Zuma author, feichao93/battle-city, NAMCO / Bandai Namco,
+PEP textbook publishers, or any school or education authority.

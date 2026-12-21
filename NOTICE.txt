@@ -2,6 +2,8 @@
 ==============
 
 本项目是 Habitica 的离线单机改编版，非 Habitica 官方产品，也未获得其背书。
+项目同时包含游戏厅（拼音祖玛、小学英语单词翻翻乐、90 坦克 · 分解数大作战）
+等第三方素材或同人内容，详见下方“游戏厅素材”与各 CREDITS.txt。
 
 上游项目
 --------
@@ -22,8 +24,10 @@ https://github.com/HabitRPG/habitica
    logs/）。
 4. 移除全部联网、多人与付费功能：账号、服务器、数据库、组队、公会、聊天、
    私信、挑战、世界首领、支付、邮件、推送、开放 API、管理后台。
-5. 新增小学 1–6 年级四科教学题库、597 道独立数学应用题、实物奖励记录、
-   GM 工具、日志面板与本地备份/恢复界面。
+5. 新增小学 1–6 年级四科教学题库（24 个模块、103,458 道选择题）、597 道独立
+   数学应用题、实物奖励记录、GM 工具、日志面板与本地备份/恢复界面。
+6. 新增游戏厅（教学与角色之间）：拼音祖玛、小学英语单词翻翻乐、90 坦克 ·
+   分解数大作战；均为离线运行，不发放游戏内奖励、不写入教学进度。
 
 目录结构
 --------
@@ -32,18 +36,27 @@ README.md                使用说明、运行方式、数据保护与发布检�
 README.txt               旧版入口，指向 README.md
 免责声明与使用条款.md     风险提示、责任限制与使用边界
 ATTRIBUTION.md           逐项署名、来源与修改说明
-LICENSES/                第三方许可全文（CC BY-NC-SA 3.0 / CC BY-SA 3.0 /
-                         CC BY 4.0 / CC BY-NC 4.0）
+LICENSES/                第三方许可全文：
+                         CC BY-NC-SA 3.0 / CC BY-SA 3.0 / CC BY 4.0 /
+                         CC BY-NC 4.0 / MIT-battle-city.txt /
+                         MIT-runtime-deps.txt
 LICENSE                 本项目原创代码的 GPL-3.0 声明与适用范围
 LICENSE-GPL-3.0.txt      GPL v3.0 许可证全文
 source/build.mjs         构建脚本（把源码与规则库合并为单文件）
 source/src/*.js          应用源码：核心、任务、角色、商店、副本、成就、设置、
-                         教学、GM、日志、实物奖励、备份界面、外壳
+                         教学、游戏厅（flip-data/flip/game）、GM、日志、
+                         实物奖励、备份界面、外壳
 source/src/style.css     样式
 source/vendor/shared.iife.js   已打包的游戏规则库（由上游 common/script 编译）
 source/vendor/locale-zh.json   中文词条（9,264 条，取自上游 locales/zh）
 question-bank/           24 个 XML 题库模块、597 道独立应用题、来源说明
-assets/                  图片、图标、音效（许可见 ATTRIBUTION.md）
+assets/images/           图片素材（Habitica，许可见 ATTRIBUTION.md）
+assets/icons/            图标素材（Habitica）
+assets/audio/            音效主题（Habitica）
+assets/zuma/             拼音祖玛 SVG 素材（CREDITS.txt）
+assets/flip/             翻翻乐 546 张单词配图（CREDITS.txt）
+assets/tank/             90 坦克预构建产物（CREDITS.txt）
+assets/rewards/          用户上传的实物奖励图片（已忽略，不进仓库）
 
 重新构建
 --------
@@ -68,21 +81,36 @@ GPL 合规说明
 （source 目录，含规则库编译产物与中文词条数据）。上游完整源代码可从
 https://github.com/HabitRPG/habitica 按提交
 7066f807ce73273a5830b9dbc373457c0576c02a 获取。
-本项目的原创代码许可与适用范围见 LICENSE；第三方素材、题库不在 GPL 授权
-范围内，按各自 CC 许可使用。
+本项目的原创代码许可与适用范围见 LICENSE；第三方素材、题库、游戏厅资源
+不在 GPL 授权范围内，按各自许可或权利状态使用。
 
 素材来源
 --------
-assets/images/   官方像素素材 10,515 张：装备、头像部件（肤色/衣服/发型/刘海/
+assets/images/   官方像素素材 10,287 张：装备、头像部件（肤色/衣服/发型/刘海/
                  花饰）、宠物、坐骑、蛋、孵化药水、食物、副本卷轴、首领图、
                  成就徽章。清单取自官方 spritesmith-main.css
                  （website/client/src/assets/css/sprites）。
-assets/icons/    官方 SVG 图标 186 个：导航、金币、宝石、生命/经验/法力、职业、
-                 勾选编辑删除等。
+assets/icons/    官方 SVG 图标 22 个：导航、金币、宝石、生命/经验/法力、职业、
+                 勾选编辑删除等（未使用的旧图标已清理）。
 assets/audio/    官方 15 套音效主题（每套 Plus_Habit / Level_Up /
-                 Achievement_Unlocked 等事件），mp3 格式。
+                 Achievement_Unlocked 等事件），mp3 格式，共 135 个文件。
                  wattsTheme/Chat.mp3 在原项目中为空文件，已剔除。
 字体：未内嵌。界面使用系统字体，不联网加载 Google Fonts。
+
+游戏厅素材
+----------
+- assets/zuma/（9 个 SVG）：来自 https://github.com/lin-ting-yu/Zuma ，
+  原作者 lin-ting-yu；原仓库未附 LICENSE，本项目仅保留出处署名，版权状态
+  待确认。详见 assets/zuma/CREDITS.txt。
+- assets/flip/（546 张 PNG）：从作者独立项目「小学英语单词翻翻乐」合并，
+  对应 PEP 小学英语 1–5 年级 546 个常见词汇；原项目未注明配图作者与许可，
+  权利状态待确认。详见 assets/flip/CREDITS.txt。
+- assets/tank/：基于 feichao93/battle-city 0.4.0（commit 86c41c8，MIT，
+  LICENSE 见 LICENSES/MIT-battle-city.txt）改造的「90 坦克 · 分解数大作战」
+  预构建产物；内置 React/ReactDOM/scheduler、PixiJS、zustand（MIT，
+  见 LICENSES/MIT-runtime-deps.txt）。改造内容与版权/商标提示见
+  assets/tank/CREDITS.txt。原作《Battle City / 坦克大战》名称、角色与美术
+  权利属 NAMCO / 万代南梦宫，本项目为非官方同人复刻，不主张相关权利。
 
 素材与题库版权
 --------------
@@ -90,17 +118,22 @@ assets/audio/    官方 15 套音效主题（每套 Plus_Habit / Level_Up /
 - Habitica 设计素材（HabitRPG 部分）：CC BY-NC-SA 3.0（非商业、相同方式共享）。
 - Mozilla BrowserQuest 设计素材（如包含）：CC BY-SA 3.0。
 - K12 题库工厂题目：CC BY 4.0。
+- CSQ 中文小学科学题目：CC BY 4.0（上游脚本代码 Apache-2.0，未随本仓库分发）。
 - 小马错题本/taxonomy 题目及 597 道独立应用题：CC BY-NC 4.0（非商业）。
+- 拼音祖玛 SVG：原仓库未附许可，仅保留出处；翻翻乐配图：许可待确认；
+  90 坦克：上游 MIT + 内置库 MIT，原作 IP 属 NAMCO / 万代南梦宫。
 - 逐项署名、修改说明和许可全文见 ATTRIBUTION.md、LICENSES/、
-  question-bank/SOURCES.txt。
+  assets/*/CREDITS.txt、question-bank/SOURCES.txt。
 
 重要
 ----
 由于包含 CC BY-NC-SA 3.0 素材与 CC BY-NC 4.0 题目，**整包应按非商业用途
 处理**；未经相应权利人授权，不得将整包用于商业目的。GPL-3.0 代码本身不
 禁止商业使用，但商业使用整包会触发上述 NC 限制；如要商用，必须取得
-Habitica 素材权利人和小马题库权利人的授权，或移除相应内容。
+Habitica 素材权利人和小马题库权利人的授权，或移除相应内容。游戏厅的
+Zuma 素材、翻翻乐配图与 90 坦克同人内容同样不得用于商业用途。
 
 分享时请保留本说明、LICENSE、LICENSE-GPL-3.0.txt、ATTRIBUTION.md、
-LICENSES/ 和 question-bank/SOURCES.txt。本说明不是许可证；如与许可证
-冲突，以许可证全文为准。
+LICENSES/（含 MIT 许可文本）、assets/*/CREDITS.txt 和
+question-bank/SOURCES.txt。本说明不是许可证；如与许可证冲突，以许可证
+全文为准。

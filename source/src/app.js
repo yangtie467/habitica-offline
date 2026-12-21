@@ -6,6 +6,7 @@
   const TABS = [
     ['tasks', '任务', 'checklist'],
     ['teaching', '教学', 'teaching-quiz'],
+    ['game', '游戏厅', 'stars-purple'],
     ['character', '角色', 'user'],
     ['inventory', '背包', 'gift'],
     ['shop', '商店', 'gold'],
@@ -92,9 +93,17 @@
     // 会把旧页的滚动位置带到新页，再被 switchTab 滚回顶部，出现一次可见的跳动。
     const keepScroll = lastRenderedTab === tab ? window.scrollY : 0;
     lastRenderedTab = tab;
+    if (tab === 'game' && A.gameBusy && A.gameBusy()) {
+      // 教学/存档等异步回调也会重绘；不要销毁正在运行的 canvas，只刷新状态栏。
+      const bar = document.querySelector('.topbar-inner');
+      if (bar) bar.innerHTML = `${brand()}` + hud();
+      A.applyDensity();
+      return;
+    }
     let html = '';
     if (tab === 'tasks') html = A.renderTasks();
     else if (tab === 'teaching') html = A.renderTeaching();
+    else if (tab === 'game') html = A.renderGame();
     else if (tab === 'character') html = A.renderCharacter();
     else if (tab === 'inventory') html = A.renderInventory();
     else if (tab === 'shop') html = A.renderShop();
@@ -117,6 +126,7 @@
   A.switchTab = function (tab) {
     const currentTab = A.state.ui.tab || 'tasks';
     if (A.isProtectedGMTab && A.isProtectedGMTab(tab) && !A.hasGMTabAuthorization(tab)) {
+      if (A.state.ui.tab === 'game' && typeof A.gameBusy === 'function') A.gameBusy(false);
       const label = tab === 'gm' ? 'GM' : (tab === 'settings' ? '设置' : '日志');
       A.requireGMAuth('进入' + label + '模块').then(ok => {
         if (!ok) return;
@@ -134,6 +144,11 @@
     if (A.state.ui.tab === 'teaching' && tab !== 'teaching' && typeof A.teachSaveProgress === 'function') {
       A.teachSaveProgress(true);
     }
+    if (A.state.ui.tab === 'game' && tab !== 'game' && typeof A.gameBusy === 'function' && A.gameBusy()) {
+      A.gameBusy(false);
+    }
+    // 顶部“游戏厅”按钮始终回游戏大厅，不能恢复刚才暂停/正在进行的游戏。
+    if (tab === 'game' && typeof A.gameHome === 'function') A.gameHome();
     A.state.ui.tab = tab;
     A.save();
     A.render();
@@ -243,7 +258,7 @@
     A.startSync();
     // 每 30 秒刷新一次顶栏进度，并在跨天时自动结算
     setInterval(() => {
-      if (A.missedDays() > 0) { A.runCron(false); A.render(); }
+      if (A.missedDays() > 0 && !(A.gameBusy && A.gameBusy())) { A.runCron(false); A.render(); }
       else {
         const bar = document.querySelector('.topbar-inner');
         if (bar) bar.innerHTML = `${brand()}` + hud();

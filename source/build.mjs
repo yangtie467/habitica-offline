@@ -18,7 +18,7 @@ const images = fs.readdirSync(path.join(root, 'assets/images')).sort();
 const icons = fs.readdirSync(path.join(root, 'assets/icons')).sort();
 
 // 模块顺序：素材层先于业务模块，业务模块依赖 App 全局对象
-const files = ['core.js', 'gm-core.js', 'log.js', 'assets.js', 'tasks.js', 'character.js', 'shop.js', 'realgoods.js', 'quests.js', 'achievements.js', 'settings.js', 'storage-ui.js', 'teaching.js', 'gm.js', 'instrument.js', 'app.js'];
+const files = ['core.js', 'gm-core.js', 'log.js', 'assets.js', 'tasks.js', 'character.js', 'shop.js', 'realgoods.js', 'quests.js', 'achievements.js', 'settings.js', 'storage-ui.js', 'teaching.js', 'flip-data.js', 'flip.js', 'game.js', 'gm.js', 'instrument.js', 'app.js'];
 const js = files.map(f => '/* --- ' + f + ' --- */\n' + read(path.join('src', f))).join('\n');
 
 const html = `<!DOCTYPE html>

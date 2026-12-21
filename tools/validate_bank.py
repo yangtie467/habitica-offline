@@ -33,6 +33,8 @@ SUBJECTS = {'chinese', 'math', 'science', 'english'}
 REVIEWS = {'ok', 'unchecked', 'fix'}
 QID_RE = re.compile(r'^[CMS E][1-6][ad]-U\d{1,2}-\d{2}-\d{3}$'.replace(' ', ''))
 TID_RE = re.compile(r'^[CMSE][1-6][ad]-U\d{1,2}-\d{2}$')
+# CSQ 科学补充题库占用 U90–U94 段（见 tools/import_csq_science.py），不对应教材目录骨架
+CSQ_TOPIC_RE = re.compile(r'^S[1-6][ad]-U9[0-4]-\d{2}$')
 
 FATAL, ERROR, WARN = '致命', '错误', '警告'
 
@@ -130,7 +132,7 @@ def check_file(path, rep, catalog_topics):
                 if tid in seen_topic_id:
                     rep.add(FATAL, loc, 'topic id 重复（另一处：%s）' % seen_topic_id[tid])
                 seen_topic_id[tid] = tname
-                if tid not in catalog_topics:
+                if tid not in catalog_topics and not CSQ_TOPIC_RE.match(tid):
                     rep.add(ERROR, loc, 'topic id 不在目录骨架里（%s）' % tname)
 
                 qs = tp.findall('q')
@@ -171,12 +173,11 @@ def check_questions(topics, rep, where):
             seen_qid[qid] = True
 
             ans = q.get('ans')
-            if ans is None or not ans.isdigit() or not 1 <= int(ans) <= 4:
-                rep.add(FATAL, loc, 'ans 必须是 1-4，实际 %r' % ans)
+            if ans is None or not ans.isdigit():
+                rep.add(FATAL, loc, 'ans 必须是数字，实际 %r' % ans)
                 ans_i = None
             else:
                 ans_i = int(ans)
-                ans_positions.append(ans_i)
 
             review = q.get('review')
             if review not in REVIEWS:
@@ -190,8 +191,14 @@ def check_questions(topics, rep, where):
                 stem_index[re.sub(r'\s+', '', stem_text)].append(qid)
 
             opts = [ (o.text or '').strip() for o in q.findall('o') ]
-            if len(opts) != 4:
-                rep.add(FATAL, loc, '选项必须是 4 个，实际 %d' % len(opts))
+            # 应用渲染与判题支持 2–4 个选项：CSQ 科学题含判断题（2 项）与三选一，
+            # 教材生成题库仍统一为四选一。此处按实际能力校验，不再硬性要求 4 个。
+            if not 2 <= len(opts) <= 4:
+                rep.add(FATAL, loc, '选项必须是 2–4 个，实际 %d' % len(opts))
+            if ans_i is not None and not 1 <= ans_i <= len(opts):
+                rep.add(FATAL, loc, 'ans=%d 超出选项范围（共 %d 项）' % (ans_i, len(opts)))
+            if ans_i is not None and 1 <= ans_i <= len(opts):
+                ans_positions.append((ans_i, len(opts)))
             if len(set(opts)) != len(opts):
                 rep.add(ERROR, loc, '存在重复选项')
             if any(x == '' for x in opts):
@@ -222,11 +229,12 @@ def check_questions(topics, rep, where):
                 if not os.path.exists(full):
                     rep.add(ERROR, loc, 'img 文件不存在: %s' % src)
 
-        # 答案位置分布
-        if len(ans_positions) >= 10:
-            c = Counter(ans_positions)
+        # 答案位置分布：只对四选一题检查（2–3 选项的题没有 1–4 的均衡口径）
+        four_positions = [a for a, n_opt in ans_positions if n_opt == 4]
+        if len(four_positions) >= 10:
+            c = Counter(four_positions)
             for pos in (1, 2, 3, 4):
-                ratio = c[pos] / len(ans_positions)
+                ratio = c[pos] / len(four_positions)
                 if abs(ratio - 0.25) > 0.15:
                     rep.add(WARN, t['loc'], '答案位置 %d 占比 %.0f%%（应约 25%%）' % (pos, ratio * 100))
 

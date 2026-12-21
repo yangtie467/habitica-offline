@@ -88,9 +88,11 @@
         本页面是 Habitica 的单机离线改编版，保留任务、角色养成、商店货币、副本首领、成就与部分界面设置，
         移除了所有联网、组队、公会、聊天与支付功能。游戏数值与内容数据来自 Habitica 开源项目；
         <b>代码与规则库按 GPL-3.0</b>，Habitica 图片/图标/音频按 <b>CC BY-NC-SA 3.0</b>，
-        题库来自 K12 题库工厂（CC BY 4.0）与小马错题本/taxonomy（CC BY-NC 4.0）。
-        逐项署名、来源、修改说明与许可全文见仓库的 <b>ATTRIBUTION.md</b>、<b>LICENSES/</b> 与
-        <b>免责声明与使用条款.md</b>。
+        题库来自 K12 题库工厂（CC BY 4.0）、CSQ 中文小学科学（CC BY 4.0）与小马错题本/taxonomy（CC BY-NC 4.0）。
+        游戏厅中的 90 坦克基于 feichao93/battle-city（MIT，内置 React/PixiJS/zustand 亦为 MIT），
+        拼音祖玛 SVG 与翻翻乐配图的许可状态尚未确认；《Battle City》原作权利属 NAMCO / 万代南梦宫，本项目为非官方同人复刻。
+        逐项署名、来源、修改说明与许可全文见仓库的 <b>ATTRIBUTION.md</b>、<b>LICENSES/</b>、
+        <b>assets/*/CREDITS.txt</b> 与 <b>免责声明与使用条款.md</b>。
         <br>
         本项目为非官方、个人非商业项目，按“现状”提供，不保证题库/答案/存档完全正确或可恢复；
         由于含 CC BY-NC 内容，<b>整包不得用于商业目的</b>。

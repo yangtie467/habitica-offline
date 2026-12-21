@@ -1,6 +1,6 @@
 # 习惯冒险 · 离线单机版
 
-一个以日常任务和学习练习为核心的本地单机网页应用。它基于 Habitica 开源项目的部分规则、内容和素材，并加入本地存档、教学题库、独立应用题及实物奖励记录等功能。本项目按个人/家庭非商业用途维护，源代码公开；公开仓库不等于授权商业使用。使用或再分发前请先阅读[免责声明与使用条款](免责声明与使用条款.md)、[ATTRIBUTION.md](ATTRIBUTION.md)、[LICENSES/](LICENSES/README.md) 及下文的许可说明。
+一个以日常任务和学习练习为核心的本地单机网页应用。它基于 Habitica 开源项目的部分规则、内容和素材，并加入本地存档、教学题库、独立应用题、实物奖励记录及游戏厅（拼音祖玛、小学英语单词翻翻乐、90 坦克 · 分解数大作战）等功能。本项目按个人/家庭非商业用途维护，源代码公开；公开仓库不等于授权商业使用。使用或再分发前请先阅读[免责声明与使用条款](免责声明与使用条款.md)、[ATTRIBUTION.md](ATTRIBUTION.md)、[LICENSES/](LICENSES/README.md) 及下文的许可说明。
 
 > **重要：**本项目包含多种不同来源和许可的代码、图片、声音及题目数据，**不是单一许可项目**。README 中“个人非商业使用”是用途声明，不取代各文件适用的第三方许可。公开仓库或提供下载会构成分发，请先逐项核对 `ATTRIBUTION.md`、`LICENSES/`、`NOTICE.txt` 和 `question-bank/SOURCES.txt`；如无法满足相应许可条件，请保持仓库私有或移除相关组件。
 
@@ -36,6 +36,10 @@ node build.mjs
 - **成就：**根据本地游戏行为检查并显示成就进度与解锁奖励。
 - **本地实物奖励记录：**可在商店定义奖励项目、以游戏币兑换，并在背包记录核销。它只记录用户自己定义的兑换，不提供真实商品、配送或支付服务。新增/删除奖励定义及核销需要 GM 口令。
 - **小学教学练习：**提供 1–6 年级语文、数学、科学、英语共 24 个学科模块。选择题连续答对 3 次记为掌握；掌握进度独立保存，每掌握 10 道活动题奖励 1 颗游戏宝石。教学模块卡片按掌握比例从左向右显示分级颜色进度；数学下的应用题为独立浏览，不计入教学进度或游戏奖励。
+- **游戏厅：**在教学与角色之间提供 3 款离线小游戏，均不发放游戏内奖励、不写入教学进度：
+  - **拼音祖玛：**声母/韵母配对射击。螺旋轨道上球链持续前进，射入球附近的声母与韵母组成合法音节即消除并支持连锁；含 7 关、换球、暂停、鼠标/触屏操作与本地进度，字母池保证每关声韵均可配对。素材来自 Zuma 原项目（未附许可，仅保留出处，详见 `assets/zuma/CREDITS.txt`）。
+  - **小学英语单词翻翻乐：**1–5 年级共 546 词、22 个主题的图片 × 英文单词配对记忆游戏，每局 8 对，支持年级/主题筛选、发音、计时与星级结算；词库与配图来自作者独立项目合并，配图许可待确认（详见 `assets/flip/CREDITS.txt`）。
+  - **90 坦克 · 分解数大作战：**单人 35 关的分解质因数坦克游戏。敌方坦克显示 2–199 之间质因数只含 2/3/5/7/11 的数，WASD 移动，H/N/J/K/L 发射 2/3/5/7/11 号子弹，整除才分解、分解到 1 才击毁；支持同屏敌人 1–6 设置、五角星一次除尽、虚拟按键、失焦自动暂停。基于 feichao93/battle-city（MIT）改造，见 `assets/tank/CREDITS.txt`。
 - **设置、存档和诊断：**调整音效、界面密度、每日切换时间；导入/导出存档、立即备份、恢复或重新开始；查看并导出本地日志。
 - **GM 工具：**用于单机调试和管理游戏时间/资源。GM、设置、日志模块，以及部分实物奖励操作受本地口令验证保护；应用内没有修改口令的入口。
 
@@ -62,7 +66,7 @@ node build.mjs
 
 ## 教学题库现状与限制
 
-截至 2026-12-09，活动题库包含 **24 个 XML 模块、91,902 道四选一题**，覆盖小学一至六年级语文、数学、科学、英语；一年级和二年级英语按启蒙内容组织。另有 **597 道数学应用题**（206 道解答题及 391 道筛选改编的情境填空题），存放于 `question-bank/application-problems.json`，必须从对应数学模块的“应用题”入口浏览。
+截至 2026-12-09，活动题库包含 **24 个 XML 模块、103,458 道选择题**（含判断题与三选一，均为单选；K12 题库工厂 87,767 道、小马错题本/taxonomy 4,135 道、CSQ 中文小学科学 11,556 道），覆盖小学一至六年级语文、数学、科学、英语；一年级和二年级英语按启蒙内容组织。另有 **597 道数学应用题**（206 道解答题及 391 道筛选改编的情境填空题），存放于 `question-bank/application-problems.json`，必须从对应数学模块的“应用题”入口浏览。
 
 应用题没有选择项，点击“查看答案”才显示参考答案和解题过程。它不写入活动题库、教学进度索引、答题记录、总进度或宝石奖励。未纳入的题目审阅清单位于 `题库导入审阅/待审阅题目-最新版.jsonl`。
 
@@ -74,11 +78,14 @@ node build.mjs
 
 本项目**不是所有内容都能用一个统一许可再许可**。提交前请逐项检查：
 
-1. 保留 `LICENSE-GPL-3.0.txt`、`NOTICE.txt`、题库来源说明、各题目记录中的 `source`、`sourceId`、`license` 等信息；如果分发 GPL 覆盖作品，遵守 GPL-3.0 对源代码、修改标记和许可文本等要求。
-2. 核查 Habitica 图片/声音、BrowserQuest 来源素材、题库以及自己添加的每个图片/字体/音效的许可和署名。非商业条款可能限制公开传播、改编或素材再使用；仅声明“个人使用”不能代替许可。
-3. 确认仓库为私有还是公开。将代码推送至公开仓库也会使他人能够取得副本；如不确定素材再分发授权，请先不要公开包含这些素材的仓库，或先取得权利人授权。
-4. 确认 `.gitignore` 已生效，不要提交 `data/habitica-save.xml`、`data/teaching-progress.xml`、`data/gm-config.json`、`data/backups/`、`data/logs/`、`assets/rewards/` 中的个人资料、凭据、日志或自定义图片。若口令曾进入 Git 历史，仅删除当前文件不足以撤销泄露，应立即更换口令并按托管平台流程处理历史记录。
-5. 公开仓库前检查截图、演示存档、调试报告和题库导出物是否含个人信息或未获许可的内容。
+1. 保留 `LICENSE`、`LICENSE-GPL-3.0.txt`、`NOTICE.txt`、`ATTRIBUTION.md`、`LICENSES/`（含 `MIT-battle-city.txt`、`MIT-runtime-deps.txt`）、`assets/zuma/CREDITS.txt`、`assets/flip/CREDITS.txt`、`assets/tank/CREDITS.txt`、`question-bank/SOURCES.txt`；如果分发 GPL 覆盖作品，遵守 GPL-3.0 对源代码、修改标记和许可文本等要求。
+2. 核查 Habitica 图片/声音、BrowserQuest 来源素材、题库以及游戏厅素材（Zuma SVG、翻翻乐 546 张配图、90 坦克构建产物）的许可和署名。非商业条款可能限制公开传播、改编或素材再使用；仅声明“个人使用”不能代替许可。
+3. 特别提示：`assets/zuma/` 的上游仓库未附 LICENSE；`assets/flip/` 的 546 张配图来源与许可尚未确认；`assets/tank/` 虽以上游 MIT 许可分发，但《Battle City / 坦克大战》原作名称、角色与美术权利属于 NAMCO / 万代南梦宫，本项目仅为非官方同人复刻。**如无法确认这些素材的再分发权利，请保持仓库私有，或在公开前替换/移除相应素材。**
+4. 确认仓库为私有还是公开。将代码推送至公开仓库也会使他人能够取得副本；如不确定素材再分发授权，请先不要公开包含这些素材的仓库，或先取得权利人授权。
+5. 确认 `.gitignore` 已生效，不要提交 `data/habitica-save.xml`、`data/teaching-progress.xml`、`data/gm-config.json`、`data/backups/`、`data/logs/`、`assets/rewards/` 中的个人资料、凭据、日志或自定义图片。若口令曾进入 Git 历史，仅删除当前文件不足以撤销泄露，应立即更换口令并按托管平台流程处理历史记录。
+6. 公开仓库前检查截图、演示存档、调试报告和题库导出物是否含个人信息或未获许可的内容。
+7. 本仓库体积较大：`assets/` 约 182 MB（其中 `assets/flip/` 127 MB、`assets/images/` 44 MB、`assets/audio/` 11 MB）、`question-bank/` 约 63 MB，单文件均小于 100 MB。提交前请确认网络与托管平台容量；如需减小体积，可考虑 Git LFS 或压缩图片，但不要删除署名与许可文件。
+8. 提交时请留意工作区中已有大量素材增删（旧图标/音频/图片的删除，以及 `assets/flip/`、`assets/tank/`、`assets/zuma/`、`source/src/flip*.js`、`source/src/game.js` 等新增），用 `git status` 核对后再提交，避免把 `data/`、`assets/rewards/` 或个人文件带进去。
 
 > 本项目仅供个人非商业使用的说明，不构成对第三方许可的修改、权利保证或法律意见。请先阅读[免责声明与使用条款](免责声明与使用条款.md)。
 
@@ -93,7 +100,11 @@ node build.mjs
 | Habitica 图片/图标/音频 | CC BY-NC-SA 3.0 | 非商业、相同方式共享；不能按 GPL 使用 |
 | BrowserQuest 来源素材（如包含） | CC BY-SA 3.0 | 署名 + 相同方式共享 |
 | K12 题库工厂题目 | CC BY 4.0 | 署名、许可链接、修改说明 |
+| CSQ 中文小学科学题目 | CC BY 4.0 | 数据 CC BY 4.0；上游脚本代码 Apache-2.0，未随本仓库分发 |
 | 小马错题本/taxonomy 题目与 597 道应用题 | CC BY-NC 4.0 | 非商业 |
+| 拼音祖玛 SVG 素材（`assets/zuma/`） | 上游未附 LICENSE | 仅保留出处（原作者 lin-ting-yu），版权状态待权利人确认；公开前建议替换或取得许可 |
+| 翻翻乐词库与配图（`source/src/flip-data.js`、`assets/flip/`） | 词库为常见 PEP 词汇整理；546 张配图来源与许可未确认 | 来自作者独立项目合并，详见 `assets/flip/CREDITS.txt`；公开前需确认配图权利或替换 |
+| 90 坦克（`assets/tank/`） | 上游 battle-city 为 MIT（feichao93）；内置 React/PixiJS/zustand 为 MIT | 见 `LICENSES/MIT-battle-city.txt`、`LICENSES/MIT-runtime-deps.txt`、`assets/tank/CREDITS.txt`；原作《Battle City》名称/角色/美术权利属 NAMCO / 万代南梦宫，本项目为非官方同人复刻，不主张相关权利 |
 | 本项目原创文档 | CC BY 4.0 | 除非文件内另有说明 |
 
 - **逐项署名、来源和修改说明**：见 [ATTRIBUTION.md](ATTRIBUTION.md)。
@@ -103,17 +114,19 @@ node build.mjs
 
 ### 公开分发前必须保留
 
-1. `LICENSE`、`LICENSE-GPL-3.0.txt`、`NOTICE.txt`、`ATTRIBUTION.md`、`LICENSES/`、`question-bank/SOURCES.txt`。
+1. `LICENSE`、`LICENSE-GPL-3.0.txt`、`NOTICE.txt`、`ATTRIBUTION.md`、`LICENSES/`（含 `MIT-battle-city.txt`、`MIT-runtime-deps.txt`）、`assets/zuma/CREDITS.txt`、`assets/flip/CREDITS.txt`、`assets/tank/CREDITS.txt`、`question-bank/SOURCES.txt`。
 2. 题目记录中的 `source`、`sourceId`、`license` 字段。
 3. 对代码/素材/题库所做修改的说明。
 4. GPL-3.0 对应的完整源码与构建说明（本仓库已包含 `source/`）。
 5. CC BY-SA 3.0 / CC BY-NC-SA 3.0 改编部分的相同方式共享声明。
+6. 90 坦克上游 MIT 版权声明与内置运行库（React / PixiJS / zustand）的 MIT 声明。
 
 ### 商业使用与公开边界
 
 - 由于含 **CC BY-NC-SA 3.0** 素材和 **CC BY-NC 4.0** 题目，**整包应按非商业用途处理**；未经权利人授权，不得将整包用于商业目的。
 - GPL-3.0 代码本身不禁止商业使用；但商业使用整包会触发上述 NC 限制。如要商用，必须取得 Habitica 素材权利人和小马题库权利人的授权，或移除相应内容。
-- 本项目与 Habitica、Mozilla BrowserQuest、K12 题库工厂、小马错题本及任何学校/教育机构没有隶属、合作、赞助或背书关系；不授予商标、名称、角色形象许可。
+- 游戏厅的 Zuma 素材与翻翻乐配图权利状态尚未确认，90 坦克为 NAMCO《Battle City》的非官方同人复刻；公开仓库或再分发前请先确认权利，或移除/替换对应素材。
+- 本项目与 Habitica、Mozilla BrowserQuest、K12 题库工厂、小马错题本、Zuma 原作者、feichao93/battle-city、NAMCO / 万代南梦宫、人教版教材出版方及任何学校/教育机构没有隶属、合作、赞助或背书关系；不授予商标、名称、角色形象许可。
 - GPL-3.0 与 CC BY-NC-SA 3.0 的组合涉及复杂的许可兼容/聚合问题。本项目按文件分别标注许可，不主张一个覆盖全部文件的“总许可”；公开分发或商用前建议咨询专业律师。
 
 ### 权利人联系

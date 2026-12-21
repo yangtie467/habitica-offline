@@ -252,6 +252,7 @@
     s.tags = Array.isArray(s.tags) ? s.tags : [];
     s.settings = Object.assign({}, d.settings, s.settings || {});
     s.ui = Object.assign({}, d.ui, s.ui || {});
+    if (typeof App.arcadeNormalize === 'function') App.arcadeNormalize(s);
     s.user = Object.assign(defaultUser(), s.user || {});
     s.user.stats = Object.assign(defaultUser().stats, s.user.stats || {});
     s.user.items = Object.assign(defaultUser().items, s.user.items || {});
@@ -804,6 +805,7 @@
   App.restoreFromBackup = async function (name, fromCorrupt) {
     const st = await App.readBackup(name);
     await App.applyState(st, fromCorrupt ? 'corrupt' : 'restore', { moveCurrent: !!fromCorrupt });
+    if (App.arcadeResetRuntime) App.arcadeResetRuntime();
     if (App.log) App.log.info('存档', '已从备份恢复', { name: name });
     if (fromCorrupt) { location.reload(); return st; }
     App.render();
@@ -828,6 +830,7 @@
       st = normalizeState(o);
     }
     await App.applyState(st, 'import');
+    if (App.arcadeResetRuntime) App.arcadeResetRuntime();
     App.runCron(false);
     App.render();
     return st;

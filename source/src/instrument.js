@@ -14,6 +14,7 @@
   const SKIP = new Set([
     'render', 'renderTasks', 'renderCharacter', 'renderInventory', 'renderShop', 'renderQuests',
     'renderAchievements', 'renderSettings', 'renderGM', 'renderLog', 'applyDensity',
+    'renderGame', 'renderFlip', 'flipStartGrade', 'flipLeave', 'flipBusy', 'arcadeNormalize', 'pinyinPairOK', 'pinyinSyllable', 'gameBusy', 'gameDebug',
     'todayStats', 'gmOffset', 'gmSimulatedNow', 'gmFormatTime', 'gmParseLocal', 'log',
     'img', 'icon', 'partImg', 'partName', 'avatarHTML', 'avatarSVG', 'petSVG', 'safeText',
     'esc', 'num', 'gems', 'gp', 'uid', 'hasImg', 'currentQuest', 'questComplete',

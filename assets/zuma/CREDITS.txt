@@ -1,0 +1,24 @@
+Zuma 素材出处
+==============
+
+本目录（assets/zuma/）中的 SVG 文件来自原作者的开源演示项目，本项目未做绘制修改，仅按离线应用目录重组：
+
+  来源：https://github.com/lin-ting-yu/Zuma
+  在线演示：https://lin-ting-yu.github.io/Zuma/
+  原作者：lin-ting-yu（GitHub 用户名；提交记录中亦显示 louis-lintingyou）
+
+包含文件（均取自原仓库 image/ 目录，未修改内容）：
+  frog.svg        青蛙发射器
+  bg.svg          游戏背景
+  bg-leaf.svg     背景叶片大图
+  leaf-01.svg ~ leaf-06.svg   六片装饰叶片
+
+本项目对这些素材的使用方式：
+  - 仅本地加载、随应用整体分发；
+  - 由 source/src/game.js 引用青蛙发射器、由 source/src/style.css 引用背景与叶片装饰；
+  - 原作的轨道运动、球链与射击机制思路在 source/src/game.js 中重新实现，
+    游戏规则（声母/韵母配对消除、连锁、关卡、存档）为本项目新增。
+
+版权说明：原仓库未附带 LICENSE 文件。本项目按「保留出处、版权问题暂缓」的
+方式记录原作者与来源；再分发本项目时应保留本文件及上述来源信息。
+如原作者提出要求，请联系仓库所有者处理（移除或替换素材）。
